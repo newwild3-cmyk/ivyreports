@@ -2,13 +2,13 @@
  "bot": "news_us",
  "export_version": "1.0",
  "bot_version": "1.7.0",
- "asof": "2026-11-29 06:46",
- "edition": "2026-11-29",
+ "asof": "2026-11-30 06:48",
+ "edition": "2026-11-30",
  "run_location": "gh",
  "kpis": [
   [
    "후보 기사",
-   "204건"
+   "222건"
   ],
   [
    "게재 종목",
@@ -31,128 +31,128 @@
   [
    "테슬라 NASDAQ:TSLA",
    "$400.00 ▲5.22% · 11/27",
-   "★★",
-   "Elon Musk’s SpaceX Could Fall Below $100 on Tesla Merger, Former Goldman Sachs CIO Warn",
-   "전 골드만삭스 CIO이자 퓨처 펀드의 매니징 파트너인 게리 블랙은 스페이스X와 테슬라의 합병 가능성을 언급하며 스페이스X 주가가 100달러 아래로 떨어질 때까지 기다려야 한다고 조언했다.",
-   "Yahoo Finance",
-   "https://news.google.com/rss/articles/CBMilwFBVV95cUxNamdvY3VveEZ5NkswYVdlcW9zWGJ1M1dqOEx1RVZRN05OSEVGazBjSlgyckI3ejNzZXJrRnhBd0djbDhiVl9TUXpKR0pfWUlJY0JCN0U2d1ZDREVvaDlMUGdMMzZoNG1FUTdCTkQ2Nm92cDdaSEFfSlJfczZfdzE1TWpMUzhZd2RTR183cFpDNHZjZE1HbnVJ?oc=5"
+   "★★★",
+   "SpaceX and Tesla Close In on Merger to Consolidate Musk’s Empire",
+   "일론 머스크의 사업 제국을 통합하기 위해 테슬라와 스페이스X가 합병을 추진하고 있다.",
+   "WSJ",
+   "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQc2NFWU1YaFdlSFctdzRrUHY3RXJfMlNZSTBxTDd1YU1sMWVXUElScklVMUpqcHp0enJIdkhDbktNd0syUFdONEpxNjdXTnpfdWdLZHl6WVR1eHV4R1pJWFIxRGcySWM2Y0NXUmo5SHN6X1AtMTNXNlY5bi1Rem5uWWg0eGhrZnFPb3BEdlgtSTZtaXVMSHJVaFFndnZqUldrNnV2WlBTcHZ0bDg?oc=5"
   ],
   [
    "테슬라 NASDAQ:TSLA",
    "$400.00 ▲5.22% · 11/27",
-   "★",
-   "Not sold on Tesla Powerwall? There are great battery alternatives out there [update]",
-   "테슬라의 가정용 에너지 저장 장치인 파워월(Powerwall) 외에도 시장에는 우수한 성능을 갖춘 다양한 배터리 대안 제품들이 존재한다.",
-   "Electrek",
-   "https://news.google.com/rss/articles/CBMitwFBVV95cUxPOUlZVlNEeTluMTYtSkRySVk3TDdZeExId3N2UVEwcmhfaDhFWGp1R1hNT1F4aUVoTlJrMk82U3BjOTdCb1VCWGE1YVdXTi1PNVR6T244WFJjLVdwZ05xZXlrM3Vsd3g3X1VWdkN6WjJCcGdma2wwMDc1Q1QxblRNN3ZDMG1uRktPX19xT1diZlhCMVNwbjBmRmxnYUxmUTJhekZ4U01PN1RDWWhQV3R1THZ2dlUzWkE?oc=5"
+   "★★",
+   "Tesla’s Annual Meeting Is This Week. What Investors Should Know.",
+   "테슬라의 연례 주주총회가 이번 주 개최될 예정이며, 투자자들은 주요 의제와 경영진의 향후 전략 발표에 주목하고 있다.",
+   "Barron's",
+   "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPZFNnRTliTlctSi15ZExkUDlLREtJbGhvSVhXZTFXM2kzVUxvWURjZEx5eDNWRmhoNWZIOHFDRkMzUEVITTExUHZ1dm9MM3pNOU1QZjFzY0hoOWhNZ3NWWE5uR1VQbExjYmwzQm94RS13WC0zYVBFSFFDTDJ5d1VjdE1ObFFUVHda?oc=5"
   ],
   [
    "서클 NYSE:CRCL",
    "$49.29 ▲2.11% · 11/27",
-   "★",
-   "Ark Invest Snaps Up $17M in Circle, $20M in SpaceX After Q2 Results",
-   "Ark Invest가 2분기 실적 발표 이후 Circle 주식 1,700만 달러어치와 SpaceX 주식 2,000만 달러어치를 각각 매입했다.",
-   "CoinMarketCap",
-   "https://news.google.com/rss/articles/CBMiugFBVV95cUxOc2NqUzVNNkhOZ2lpSjVjTUlMNjB0aHlKRDFjQVh2UV9Eb01ZNTlSVE0wVURrRVNiQ3Z5eUdqX1N3WktBTnh1LU5zSVZCRElSSmFIUnE0eS1HRUV1VnFJSVpKaWRiTGstaDFZczJsSURFUjBhTkw2WHdNekUyY2tvMW02d2cyeVFIOURfal9ibHhIYzZkcEppWlpPUHJuR2xBYVdfb1RHc1JlY3VhWWE0cVdvVGhNRFNHcnc?oc=5"
+   "·",
+   "Binance Unlocks Over 1,000 Hong Kong Stocks for Global USDC Trading",
+   "바이낸스가 1,000개 이상의 홍콩 주식을 글로벌 USDC 거래가 가능하도록 지원하기로 했다.",
+   "Bitcoin News",
+   "https://news.google.com/rss/articles/CBMipAFBVV95cUxNMldObG9ZeXNXZFhPUkZJeDVWcmQxQjBnSmJRZ1BiaW5QVGU0a1lqMEs2R3VCeExMc2tPUmtTbmdnRldTR2FDWlM3M1BJMVhyaTJTNnpRclpWU3poYWlGbXJGVUY1Mzc3bnVKTFB5R0VDdXhpdDhiQVpsNzlyd284UkY4RWZwNGJNODlZMWF0VkZURFlCYWtNV1NUMzlqV3ZESzNFSg?oc=5"
   ],
   [
    "더치 브로스 NYSE:BROS",
    "$36.29 ▲0.55% · 11/27",
    "·",
-   "Dutch Bros Inc. (BROS)",
-   "Dutch Bros Inc.(BROS)에 대한 기업 정보 및 시장 현황을 다루고 있다.",
-   "Milk Road",
-   "https://news.google.com/rss/articles/CBMiSEFVX3lxTFBDWXo2TmVWcE1zQkc0a2hCU1JZVkpDRnBCUlFLNllpRmZiRDEteXpSa2JFRHQ3bjZZZk5ySThrd1VLZVVCQlpFSw?oc=5"
+   "Dutch Bros expected to open Santa Ana location before year’s end",
+   "더치 브로스(Dutch Bros)가 올해 말 이전에 산타아나 지역에 신규 매장을 오픈할 예정이다.",
+   "New Santa Ana",
+   "https://news.google.com/rss/articles/CBMikgFBVV95cUxOWDJHZWRtbTRjUVgyLTVTTmV5b0hKZlp3MjRjR3BsWjZuTWZIU2dUY0NwOXA2ZUZ5NWsza09RR2NJQ2hFYXh1TllxcFZmZWlnRHA4aDFtdUZSd2NCT05xdXFZVm96MXdZNkJZRzNZbkZ6MWdVNjkyZ0FRNUpZOU5fRlFLVkgxdkFpb3lielE2anUxUQ?oc=5"
   ],
   [
    "메타 NASDAQ:META",
    "$628.96 ▲3.13% · 11/27",
-   "★★",
-   "Does Retailer Deals Change The Bull Case For Meta (META)?",
-   "메타(META)의 리테일러 거래가 기업 가치에 미칠 영향에 대한 분석이 제기되었다.",
+   "★",
+   "WhatsApp and Verizon team up to fix a costly travel headache",
+   "메타의 왓츠앱이 버라이즌과 협력하여 여행객의 로밍 비용 부담을 줄이는 새로운 기능을 도입했다.",
    "Yahoo Finance",
-   "https://finance.yahoo.com/markets/stocks/articles/does-retailer-deals-change-bull-170936205.html?.tsrc=rss"
+   "https://www.thestreet.com/travel/whatsapp-and-verizon-team-up-to-fix-a-costly-travel-headache?.tsrc=rss"
   ],
   [
    "메타 NASDAQ:META",
    "$628.96 ▲3.13% · 11/27",
    "★",
-   "Zuckerberg Over Bruce Lee? Sonnen Claims Meta CEO ‘Not An Easy Fight’",
-   "채엘 소넨(Chael Sonnen)은 메타의 CEO 마크 저커버그가 격투기 대결에서 이소룡보다 상대하기 까다로운 인물일 수 있다는 주장을 제기했다.",
-   "Yahoo Sports",
-   "https://news.google.com/rss/articles/CBMijgFBVV95cUxONDJ0X1gySlVJUlpSWlpKZS1xbzJXbUcxYy1xWUFtRDBuV2tHcEJaa1Y2STEwbHdKUTJ4MHc5QmlBRm5wQmxST2V1VFRjLU04MDhBckNJczEyUF90cjdjM0w5TVRfV3ZvdFdiSmhCZE5DdXA2eGhvallPajFOeFlvT2M5TzIxQzNsRG1wN2lB?oc=5"
-  ],
-  [
-   "알파벳 NASDAQ:GOOGL",
-   "$274.96 ▲0.68% · 11/27",
-   "★",
-   "School district sues Meta, Snap, TikTok and Google under racketeering law",
-   "미국의 한 교육구가 랙티어링(조직적 불법 행위) 방지법을 근거로 메타, 스냅, 틱톡, 구글을 상대로 소송을 제기했다.",
+   "Meta shareholder sues Zuckerberg and 25 others after $17bn teen safety deal",
+   "메타 주주들이 170억 달러 규모의 십대 안전 관련 합의와 관련하여 마크 저커버그 CEO를 포함한 26명을 상대로 소송을 제기했다.",
    "PPC Land",
-   "https://news.google.com/rss/articles/CBMikwFBVV95cUxNYjhZNFREbThEbjFPTXlaQ2c0TFM3UW9ubmJQSGtRUmdxTlRNdlhwWEp3UHdoNTdPNllFenpZQlA4VWRqOHVRQ0FvZkM1cjVqeW9aeHFJcE1MMGZ3NUszay1GWUg1TXhtYjBwQ3k3U3hVZWFhVE1mVTFQOV9TYU1OZTZfQXpnNjR6a0R3OXEtOUNENWs?oc=5"
+   "https://news.google.com/rss/articles/CBMilwFBVV95cUxOd3dnUVNUNElJQXYzUWFnUk1KcEtUNk5KRUNITzQ5M0xvUDdfM0pTYnZJSzN0eWkyNlY2RXFfTG9xSl9tcDB1ZnZ0STZKVjdYNWRmUFNNQ2pTTnB6ZWJnbGhURjN0WXJBRE5DZEc0RGpZTy02eXdadGtjZTJBRHRSdHl1d0xMRTdjb2k2SzU3NTNLa2hST21R?oc=5"
   ],
   [
    "알파벳 NASDAQ:GOOGL",
    "$274.96 ▲0.68% · 11/27",
-   "★",
-   "LA school district blocks Google’s AI search on school devices and considers shutting down deal with company",
-   "LA 교육구가 학교 기기에서 구글의 AI 검색 기능 사용을 차단하고 구글과의 기존 계약 종료를 검토하고 있다.",
-   "Washington Examiner",
-   "https://news.google.com/rss/articles/CBMipAFBVV95cUxQalB4YXI0MUlub3lXUjhOQm9uQi1INW9iOUhYUS1YMzhidllyamk2VHNmVHVnREM3enJra3lGQ3BENEtua2tkdFJ5VE41d05jdVlxV1BuWlNMMWRGdUQ3Mm9iQUYyTUdxUGpsMzhobEh0RWRyelcwOHAtRWlXWk5ULUJ0NGx1YXhXandVUloyYzhUSnhRLXhsdjZCVUVzV3pkYm9odA?oc=5"
+   "★★★",
+   "GOOGL UPCOMING DEADLINE: Faruqi & Faruqi, LLP Reminds Alphabet Investors of Securities Class Action Lawsuit Deadline on November 30, 2026",
+   "법무법인 파루키 앤 파루키는 알파벳(GOOGL) 투자자들을 대상으로 하는 증권 집단소송의 참여 마감 기한이 2026년 11월 30일임을 재차 공지했다.",
+   "PR Newswire",
+   "https://news.google.com/rss/articles/CBMimAJBVV95cUxPYkVWMW9ZbC1XZTFwbFJETTktblpQY2w4aERPdnpaVXA4U1Q1clpzOXBSSV95UnBHYnZSbjBvVUF0R25xU3hNbC1jUmFzMmtZamc0NTZuTldNektMMjJFVFVpQnJDaVJ1V3NTOWtUTVlWbzBkekE1eWhMNldmUDRhOVZLRTRzWXhlaWNiREh0RWdLNXpXTmo5ZTZJNFhua2NGN05UR09QVkhDRXNhemF4RWpwSnM4ckEwNzRmVFNyRllkUW0zNVVyWVpNSHVITU5rN1VfVTBWMlNzT0tUQzdHb3pxREVXRlNNVjZwZ2NUSzRZOUd3WU1FS1NHUDY5Q1J1cFpqLTJYcXVWSnJQY1VxcjJYLWpIQWph?oc=5"
+  ],
+  [
+   "알파벳 NASDAQ:GOOGL",
+   "$274.96 ▲0.68% · 11/27",
+   "★★",
+   "Apple, Microsoft, and Google share their best Cyber Monday deals",
+   "애플, 마이크로소프트, 구글이 사이버 먼데이 할인 행사를 진행하며 소비자들을 공략하고 있다.",
+   "Yahoo Finance",
+   "https://www.thestreet.com/retail/apple-microsoft-and-google-share-their-best-cyber-monday-deals?.tsrc=rss"
   ],
   [
    "코인베이스 NASDAQ:COIN",
    "$107.04 ▲3.20% · 11/27",
-   "★★",
-   "Coinbase CEO Brian Armstrong Scales Back Bitcoin Prediction, Still Sees Nearly 7x Upside By 2030",
-   "코인베이스(COIN)의 CEO 브라이언 암스트롱이 비트코인 가격 전망치를 하향 조정했으나, 여전히 2030년까지 현재 대비 약 7배 상승할 것이라는 낙관론을 유지했다.",
-   "Yahoo Finance",
-   "https://stocktwits.com/news-articles/markets/cryptocurrency/coinbase-ceo-brian-armstrong-scales-back-bitcoin-prediction-still-sees-nearly-7x-upside-by-2030/cNRRYbqR9Vo?.tsrc=rss"
+   "★",
+   "Coinbase says AI poses no immediate threat to crypto security (COIN:NASDAQ)",
+   "코인베이스는 최근 인공지능 기술이 현재 사용 중인 암호화폐 보안 체계에 즉각적인 위협이 되지 않는다는 입장을 밝혔다.",
+   "Seeking Alpha",
+   "https://news.google.com/rss/articles/CBMioAFBVV95cUxOUDAwYkY4dmFES1VZUlNKWjAyYjJSMnFDSG94UXEtbDBpWVBEaTVrcjBrWElyeUFXajczQmRLQTEyV3dZTEJnVkZVRzMwSTJrZEZYbUphaEVTWkYtUmZ4am8xbjM1Nm1mYmZVdzEtbW5SdTFkMVU3VlV3QkVEeUhnV2pGLXBrQ0huQTJ2WWh6Y05GOGU3ZDduZ01oS0JSOFBt?oc=5"
   ],
   [
    "코인베이스 NASDAQ:COIN",
    "$107.04 ▲3.20% · 11/27",
    "★",
-   "Coinbase Global (COIN) Is Scanning All Production Code With AI",
-   "코인베이스(Coinbase)가 자사의 모든 프로덕션 코드를 인공지능(AI)을 활용해 스캔하고 검사하는 시스템을 도입했다.",
-   "Yahoo Finance",
-   "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNQ3hJcVFJSXV0X2NQa2FXaVFoTDRDbDRhNk0tTUZOeDdWLUtLWF9OaW9VQ04xZ2Rva01BUTRMYThFT01ia0xwSTREc0lUektmaVBkclpoS212SldlTER3dWZhbjh6UTJ0TE9mMUljdDZCdFRfTGlVMmdqR1hDVXdrVno4VG41Rjg3UGxuOE1Xa3ZvYzJJMVBBV1RRelpOZXJVSW5xdjRkRC0?oc=5"
+   "Coinbase CEO predicts Bitcoin could hit $400,00...",
+   "코인베이스 CEO가 비트코인 가격이 40만 달러에 도달할 수 있다는 전망을 제시했다.",
+   "Pluang",
+   "https://news.google.com/rss/articles/CBMiigFBVV95cUxQSTRqT2czeGlUMjJQSVZrcUZ4Q2NydmY0OTlYZkx4NEtlYzZ5ajE4c08wd1czc2hpa1BGS2RtdGc2LV8zNXFFTWlvZzF2bkM0SlM2c3dLS25KTUUyWTlIZ0NQVlIyTnhHMkpLSVk5ME9LeWtzZVZ1SWw3UGlpOXplQmhjRVlKM0daeVE?oc=5"
   ],
   [
-   "나비타스 NASDAQ:NVTS",
-   "$7.26 ▲6.76% · 11/27",
-   "★★",
-   "NVTS 8-K & SEC Filings",
-   "나비타스(Navitas, NVTS)와 관련된 8-K 서류 및 미국 증권거래위원회(SEC) 공시 내용이 발표되었다.",
-   "Yahoo Finance",
-   "https://news.google.com/rss/articles/CBMiekFVX3lxTE1QYjVqTTExa3M3VWNIckVsaURZQk90c3dlZlV0RjM3Z2FfRnZneUdzTVNoYUJlSk82LW1ESXJUMDc0emthOXFDWXFQeXM1X1lId0dTTjhVcVRWbkVpZktiTDc4X3hsRjU5UHloLUVDcndYTDFqVG91S3Jn?oc=5"
+   "어플라이드 옵토일렉트로닉스 NASDAQ:AAOI",
+   "$40.90 ▲10.48% · 11/27",
+   "·",
+   "Trading the Move, Not the Narrative: (AAOI) Edition",
+   "어플라이드 옵토일렉트로닉스(AAOI)의 주가 움직임에 기반한 기술적 매매 전략을 다루고 있다.",
+   "Stock Traders Daily",
+   "https://news.google.com/rss/articles/CBMiyAFBVV95cUxORlEydzFZWHhWWEFCdGpYQlBLUWxMMzZzMm00QkZRRkhodGRNOTg1cXNJTDh2WldmbDR6Ry1VZFNod0R3UG5lLTJtMUwzSUI3OTJ2SlQ1U1hNWGJHc2t4SHJXajZDb1JlMG5Pc3BuYUwzRlp5bFFLcDJzMnJYTExSMkEwTXQwVHpDM3VHQ005QkZUWGVwVXVQSkltaXpSazFyVE5qSVFST1NMUzJPQ2VpZ3BfQTNyYURnbVdxZ1loR21aLWtlbV9LTA?oc=5"
   ],
   [
    "로빈후드 NASDAQ:HOOD",
    "$67.92 ▲3.25% · 11/27",
-   "·",
-   "Robinhood Stock Notches Worst Losing Streak on Record Amid Crypto Winter: Will it Rebound?",
-   "암호화폐 시장의 침체기인 '크립토 윈터'가 지속되면서 Robinhood의 주가가 사상 최장 기간 하락세를 기록했다.",
-   "The Market Periodical",
-   "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOSDV1cmtINmlyWjkyMHhPMUNYdGowN19mdE9VUlRNMFFJR0NWWUFtd2tySmUxbEQwbnJUTk9OQkIwSUllbmQ4RGx5U29Dd3otZ2hkbDRESWg2c2lnaXBRdUtpdDBUZ01yekNGdFgyV2R3VWs0MlByQ296UldJNFAxZlQ1azlmU09NMkEyaERyYU5rYVlCZDVvWHZpZzJiLUJQeUpYUEtmNHlUUV9NMzFaMFpjQkEtLVBBUng0cDhJYjFCQQ?oc=5"
-  ],
-  [
-   "인텔 NASDAQ:INTC",
-   "$57.40 ▲5.38% · 11/27",
-   "★★",
-   "Intel (INTC) Expands Foundry Deal With A Major Cloud Customer",
-   "인텔이 주요 클라우드 고객사를 대상으로 파운드리 사업 협력을 확대하는 계약을 체결했다.",
+   "★",
+   "Robinhood Is the Real Winner in Musk’s SpaceX Share Gift to “Tens of Millions” of Kids",
+   "SpaceX가 11월 25일 모든 활성 트럼프 계좌에 신규 발행 주식 1주를 증여하고, 일론 머스크 CEO가 개인적으로 1주를 추가 매칭하겠다고 발표했다.",
    "Yahoo Finance",
-   "https://news.google.com/rss/articles/CBMilwFBVV95cUxNZEJYS2otUnpjZVZDNWprOUhyUU5kOFRUWWNpem9XaHY1U3c1OHdGSER1V0Uta1g1MzBFUF9OOHNLRDlweXlBNExpOUJldUNIYkNiYkRWa3pmcHpxNjVES2pHV3V0bVY1VDliSlJuQWRMcWk0aGdueHk1QTNVd3VDU1BvcXFKNWtKWkpJa2lBdEoxczhSMmx3?oc=5"
+   "https://news.google.com/rss/articles/CBMinwFBVV95cUxPdV9iVkRiOFh3YlZzUVhkRkpVVWVxTE9JbnNIMTdiWE9oZTc1cS0wSTc4SGp0QVBjOFhLQ01SSExvZU5YNVRnaUFCaWttbllvZjFyeFJMZUZIRDFTSWhydzQ2OXVfUEpTSjJ5RmdqeERwN0tTckd4UV9qRXpQVXhxemcyOC1QazhxS2VxTl9qcWZkRUotdmRtaHRDa0JQX2M?oc=5"
   ],
   [
    "인텔 NASDAQ:INTC",
    "$57.40 ▲5.38% · 11/27",
    "★",
-   "Watch What Happened to JFK-Era Intel Records?",
-   "과거 존 F. 케네디 대통령 시대부터 이어져 온 인텔의 역사적인 기록물들이 현재 어떻게 관리되고 있는지에 대한 의문이 제기되었다.",
-   "Bloomberg.com",
-   "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQblNBbXhtbWFSVFVvMDVkQ1lSUk5XZU5kVlFRVjdsdHcxb3ZMY1JOTWJ1NXcyTkw3OUFOdHViaWtqaFVRdExzd2pmVHhQVW84SkNHYXJoQWxnVjgweVEzclJTYnRMTElaeWVOUFNPLWQ5QmFmUy1WLXRhLXhQNmZWVDhfV2VaSzhUcC1HQ0tJZFVjVzRmOUMwX0hfQ18tT1RDZW9RZzVuM3d0RWc?oc=5"
+   "Intel’s government stake and grants: deal terms",
+   "인텔(INTC)의 정부 지분 보유 및 보조금 지급과 관련된 계약 조건에 대한 논의가 진행되고 있다.",
+   "NeoTeo",
+   "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQcFNSZ3g2N09Kdl9kOThYZkM2dTNFYW1TMmNYWU03TTg1bm9KTUNaa2ppQk1fWV81dzRSTkstb2E3eEN2RHFBWWtGb2pHUFZySjM5MktsNXZ1X2RzcTlDYldLcV9aN3ZOcWNnWTFGM21sa1NYMWR3bzBWVEg3N1B5dTJET3p6OF9EVjZv?oc=5"
+  ],
+  [
+   "인텔 NASDAQ:INTC",
+   "$57.40 ▲5.38% · 11/27",
+   "★",
+   "The fantasy football intel you need to win Week 12",
+   "판타지 풋볼 12주차 승리를 위한 인텔(INTC) 관련 정보가 제공되었다.",
+   "The New York Times",
+   "https://news.google.com/rss/articles/CBMikAFBVV95cUxPbmhLMkJQZDJGczZ3UDJKeFgtTUJYS1o0a3paZThNRFFvZ0tfSlIyVGVqOXNpd2NzSHpvXzhvVmNkNDdQSGNLeTZieVJCY2NRaUllbGdtUkxCVmIyMVBLQmtqcEhOeEpBU2Z0VzNPM3Y0MVR2S0M1X183cFFvbFloMDU0UDhUbmlJR2JmdUoyZS0?oc=5"
   ]
  ],
  "note": "투자 참고용. 최종 판단은 본인 책임"
