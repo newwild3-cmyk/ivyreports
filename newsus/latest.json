@@ -2,21 +2,21 @@
  "bot": "news_us",
  "export_version": "1.0",
  "bot_version": "1.7.0",
- "asof": "2026-12-06 06:47",
- "edition": "2026-12-06",
+ "asof": "2026-12-07 06:46",
+ "edition": "2026-12-07",
  "run_location": "gh",
  "kpis": [
   [
    "후보 기사",
-   "252건"
+   "222건"
   ],
   [
    "게재 종목",
-   "10개"
+   "8개"
   ],
   [
    "게재 기사",
-   "19건"
+   "14건"
   ]
  ],
  "cols": [
@@ -32,172 +32,127 @@
    "테슬라 NASDAQ:TSLA",
    "$410.65 ▼3.32% · 12/04",
    "★★★",
-   "US rejects petition seeking recall of 2.2 million Tesla vehicles over acceleration claims",
-   "미국 도로교통안전국(NHTSA)이 급가속 문제를 이유로 제기된 테슬라 차량 220만 대에 대한 리콜 청원을 기각했다.",
-   "Reuters",
-   "https://news.google.com/rss/articles/CBMi3AFBVV95cUxONF9sZVVzTlktMDRmdWc2OTYteFh1Ui1ubG53bUpHRmFsbkJzTUt2bW1BdXNtaTF3OGg1VWhaQ1U0SmlfZ1dmbEtsdHVEVmNSaDFJT0dFZmtlUWZUOWhXVU93bkhUNVpZaHpsX1hUNFVISkZscXFmY0RicDdSSU1UcjNBdkladmEtOHlFUmRzRkJQVFVCbkMtd1FIWnlaazNjT3VYei1lbDU3UWkzcUstblRfV0FzX3p5Um52Q29fQjI5NDJSQjd4N0RPNXNLRWRvUTNJWDZ5Y0xGanJy?oc=5"
+   "Tesla Owners Have a New Holiday Deal to Consider—From SpaceX",
+   "테슬라가 스페이스X와 협력하여 자사 차량 소유주들을 대상으로 스타링크 위성 인터넷 서비스를 제공하는 새로운 홀리데이 프로모션을 진행한다.",
+   "Barron's",
+   "https://news.google.com/rss/articles/CBMigwFBVV95cUxOZVpHRlFDZnpweF9NSUlvWUNlQmg0Yk5sNk5adDZpdVJuQVA0SHliaTZNdk13WHlmY3VCYnE2S0hJMG9BWWtObEtJV2hsanE0Qk9RSXZ0TUlERTFDYWg5aXg0VXlaMElaaGpaZ2NWdTlTcEFycFJ3RWoxQVlJYW5BWlVoRQ?oc=5"
   ],
   [
    "테슬라 NASDAQ:TSLA",
    "$410.65 ▼3.32% · 12/04",
    "★★",
-   "Tesla Stayed Quiet on SpaceX at Its Annual Meeting. Reports Say a Merger Could Come by Christmas",
-   "테슬라 연례 주주총회에서 스페이스X와의 합병 논의가 공식적으로 언급되지 않았으나, 양사가 크리스마스 이전 합의를 목표로 치열한 협상을 진행 중이라는 보도가 나왔다.",
+   "Here's When Betting Markets Expect a SpaceX-Tesla Merger to Happen",
+   "최근 시장 일각에서 스페이스X와 테슬라의 합병 가능성에 대한 추측이 제기되면서 투자자들의 관심이 쏠리고 있다.",
    "Yahoo Finance",
-   "https://www.tikr.com/blog/tesla-stayed-quiet-on-spacex-at-its-annual-meeting-reports-say-a-merger-could-come-by-christmas?ref=yahoofinance&tlnk=yf-261205-8qvvfmx8&.tsrc=rss"
+   "https://news.google.com/rss/articles/CBMiogFBVV95cUxQZlRXMnNZOVl0aUhoSEIwdkotNlhmR3E3MXdOUmtsQzlQOHNGLWxybkFxWkZCbmdoZUlma2t4ZEtSSnI3WkVnT2RvZUxOVjh0cGlpTzJxT0otR1NOYV9zT1h2cXJUQmd4MW5VeHV6SVdwZWRjcGNRYkhDTWhiVE9uZkFWemphVGo4cjhncWp6MFgydkp6aXBEVC01WE9Ud0Q2aEE?oc=5"
   ],
   [
    "서클 NYSE:CRCL",
    "$44.70 ▼2.00% · 12/04",
    "★",
-   "Is Circle Internet Group (CRCL) A Bargain Following Quantum Encryption Risk Warnings?",
-   "서클 인터넷 그룹(CRCL)이 양자 암호화 위험에 대한 경고가 제기된 이후 투자 매력도에 대한 시장의 의구심을 사고 있다.",
+   "Circle (CRCL) Has a $41 Billion Payments Opportunity; Can It Reduce Its Reliance on Reserve Income?",
+   "서클(Circle)이 410억 달러 규모의 결제 시장 기회를 확보한 가운데, 준비금 이자 수익에 대한 의존도를 낮출 수 있을지 여부가 주목된다.",
    "Yahoo Finance",
-   "https://finance.yahoo.com/markets/crypto/articles/circle-internet-group-crcl-bargain-171818729.html?.tsrc=rss"
-  ],
-  [
-   "서클 NYSE:CRCL",
-   "$44.70 ▼2.00% · 12/04",
-   "★",
-   "Circle Internet Group CFO sells $5.39 million in common stock By Investing.com",
-   "서클 인터넷 그룹(CRCL)의 최고재무책임자(CFO)가 539만 달러 규모의 보통주를 매각했다.",
-   "Investing.com Australia",
-   "https://news.google.com/rss/articles/CBMivAFBVV95cUxNdTc3RXd2YktaTk9MWU5UUG5CS1VYWUtkMkdJbGlJanhrRHVwS0FWZ0RPZktyOE54SVNnQ1JlbER0VFVITkV5dFBLNUhFUzdILTljUDNQOExVejV1TGg4QWk3eGJJY2cwMlcyVENFTXNoazJ1ci16U0poSlA1VGZ2MlloTThJcXc1VHBGSFdBaGJNU0l3NU9hYnVqUXMzYW5ObXcwTHhpcE1Da3V2c1hOTzY5SnhtVjluajVTYg?oc=5"
+   "https://news.google.com/rss/articles/CBMinAFBVV95cUxQR0dRdnVkaWNKb01oVGNqNVE3Y1g2Q3BFMDdIM0h6R1VZSTlPZ25OS2kyenhmd215U2FHYmNtUC0xSnJ0c3FNbzdNQzZDc2NQOHBESkh3RXlJa2VTc29wSW1LMTBzZE9QSVl0QnFGdHhPNnpOaHdpVVVsdGpsVW43Mm5oeG4xWTROMXZWYlBWY1psNTFFVDlTdHB0Tms?oc=5"
   ],
   [
    "더치 브로스 NYSE:BROS",
    "$35.36 ▼2.94% · 12/04",
-   "★",
-   "Dutch Bros' Loyalty Program Now Drives 74% of Visits",
-   "더치 브로스(Dutch Bros)의 로열티 프로그램이 전체 매장 방문의 74%를 견인하고 있는 것으로 나타났다.",
-   "Yahoo Finance",
-   "https://news.google.com/rss/articles/CBMimwFBVV95cUxPSF9Yd1BiSDhwMVNHdlhlbzVWRDIwcTRYeERFRWxvRXotbGpmNWszOVd3cklFc1YxTk05U1F0bFkxMThnTTJsZVFPbldrdE9FY1Y5XzJXbmJ2NFFHZmRYaTVvRGRWc2VVbzJTaTBpNWh2cEYtUWd5b1dBLUtDZHFWSHBaUkJhNGRHOGxpdTdSSm50NU1FalFmX01Haw?oc=5"
-  ],
-  [
-   "더치 브로스 NYSE:BROS",
-   "$35.36 ▼2.94% · 12/04",
-   "★",
-   "Dutch Bros (BROS) Stock Dropped, What Is Behind The Latest Attention?",
-   "더치 브로스(Dutch Bros, BROS)의 주가가 최근 하락세를 보이면서 투자자들의 주목을 받고 있다.",
-   "Yahoo Finance",
-   "https://finance.yahoo.com/markets/stocks/articles/dutch-bros-bros-stock-dropped-051525779.html?.tsrc=rss"
+   "·",
+   "2026 OSSAA SUPER SMASH BROS ULTIMATE Esports Championship Semis/Finals - 12/08/2026 | Live & On Demand",
+   "2026년 OSSAA 슈퍼 스매시 브라더스 얼티밋 e스포츠 챔피언십 준결승 및 결승전이 2026년 12월 8일에 개최된다.",
+   "NFHS Network",
+   "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5pVUtsUzV1MXhWcmR0MXdEN1pmX2tVb052Yldjc01JaWxuak5wVDJXTEF4YVMwQjRRLW10TGZWaFNhVmo5TEFaWTNRWmR3eVJrUW1Jb2NEQTNYSTAxZk1zVjRxQzc?oc=5"
   ],
   [
    "메타 NASDAQ:META",
    "$625.70 ▼0.29% · 12/04",
    "★",
-   "Meta Platforms Has Been Dead Money This Year. Here's Why You Should Buy the Dip.",
-   "메타 플랫폼스(META)는 올해 주가 흐름이 정체된 모습을 보였으나, 현재의 주가 하락은 오히려 매수 기회라는 분석이 제기되었다.",
+   "Meta (META) Charged By EU Over Digital Services Act Scam Ads",
+   "유럽연합(EU)이 디지털 서비스법(DSA) 위반 혐의로 메타(META)를 공식 기소했다.",
    "Yahoo Finance",
-   "https://news.google.com/rss/articles/CBMinAFBVV95cUxQVkZ6SmJ3cXhvQlN1aUFGVVpSNVUzM0J1UllkMEJETnRHSDlKX245UFFxQjNMc3dUYmhGMXhuMTJMQW1RN2Fqd1VDYS1NTDlZd3hOdjBtaTNoMF93aGFscjhMNHlBUFZHMzlHbTZhSkxFOUxWNmpmYU9WRG5TU0hVOFVQR0t5UV9keU1GVnFuM2NlLWxaRFppRl9zN20?oc=5"
+   "https://finance.yahoo.com/technology/ai/articles/meta-meta-charged-eu-over-200604787.html?.tsrc=rss"
   ],
   [
    "메타 NASDAQ:META",
    "$625.70 ▼0.29% · 12/04",
    "★",
-   "Meta’s Muse Puts Britain’s Banks on the Offensive Over AI Agents",
-   "메타의 AI 에이전트 기술인 '뮤즈(Muse)'가 영국 금융권에 도입되면서 기존 은행들의 대응 전략에 변화를 요구하고 있다.",
+   "Billionaire Louis Bacon’s Moore Capital Opened a $206 Million Meta Stake and Raised Its Microsoft Shares 710.9%",
+   "루이스 베이컨이 이끄는 무어 캐피털 매니지먼트가 9월 30일 기준 13F 공시를 통해 메타 플랫폼스 주식 28만 4천 주를 신규 매수했다고 밝혔다.",
    "Yahoo Finance",
-   "https://finance.yahoo.com/technology/ai/articles/meta-muse-puts-britain-banks-121500921.html?.tsrc=rss"
+   "https://247wallst.com/investing/2026/12/06/billionaire-louis-bacons-moore-capital-opened-a-206-million-meta-stake-and-raised-its-microsoft-shares-710-9/?.tsrc=rss"
   ],
   [
    "알파벳 NASDAQ:GOOGL",
    "$285.39 ▼2.17% · 12/04",
    "★★",
-   "GoGuardian Unveils Granular Google Search Controls for School Districts",
-   "교육 기술 기업 고가디언(GoGuardian)이 학교 교육구의 관리자가 구글 검색 결과를 더욱 세밀하게 통제할 수 있는 새로운 기능을 공개했다.",
-   "Campus Security Today",
-   "https://news.google.com/rss/articles/CBMixwFBVV95cUxNaDgwQThuWENvdHBQa2x3Mk03TlVmMElscEVNODVfaHdicjVoTElGUGYyWGlEUjlBenJuWGloQ0ZrWDBvblREM3FJUGhoODdodzhrWDB4LUszc28zMnpYa3Y2dmtORWRwbGoxZlZMc0ZnUU1hdWRMYWlNUDJuZHl0bWZkS3NDbS0wZUh3eGVQMWViXzRMQW42QVVzM1dXandQOEw3dUt4UjFHOXZuUF9jalZZeEdXWDhhdXlmamZ5cjhHWllXWUow?oc=5"
+   "AWS CEO Sees “50 to 90%” of Workloads on Open-Weights Models. That’s Good News for Amazon and Alphabet",
+   "아마존(AMZN)의 AWS CEO 맷 가먼은 향후 기업 워크로드의 50~90%가 오픈 가중치 모델로 전환될 것이라고 전망했다.",
+   "Yahoo Finance",
+   "https://www.tikr.com/blog/aws-ceo-sees-50-to-90-of-workloads-on-open-weights-models-thats-good-news-for-amazon-and-alphabet?ref=yahoofinance&tlnk=yf-261206-rhcxw6h5&.tsrc=rss"
   ],
   [
    "알파벳 NASDAQ:GOOGL",
    "$285.39 ▼2.17% · 12/04",
-   "★",
-   "Epic CEO Tim Sweeney calls Google's Gemini 4 Neon 'wildly intelligent,' calling himself the bottleneck",
-   "에픽게임즈의 팀 스위니 CEO가 구글의 제미나이 4 네온(Gemini 4 Neon) 모델을 매우 지능적이라고 평가하며, 오히려 자신의 작업 속도가 인공지능의 성능을 따라가지 못하는 병목 현상을 겪고 있다고 밝혔다.",
-   "Notebookcheck",
-   "https://news.google.com/rss/articles/CBMi3AFBVV95cUxQODdzTVd5eTRzNnpHbVdSTTliVmhHV0FYc3E3N2FtUmpIbTNXQ21zbDIzT2lKVGczMndvRmlBd19nQzNQT1ZuZWlNbXNaU2pDank5WTNzWnBuVk1VX2hjX1lyT3hHVFg0TmpmOHpxeVVjekZINHJuU1F1Z1lWdjY4cVVYSW85Y1NGZm9uUERfTEVnT1NmR3VBXzMwZG5FMmx6RzJYOVB2aXBITmdtX1J5WVZPR3BqTVpiTXlIUHRjbERNUzhzYWNjSjFwelhsdzdJbEdDRWoyS1h0VVJp?oc=5"
-  ],
-  [
-   "코인베이스 NASDAQ:COIN",
-   "$91.32 ▼6.22% · 12/04",
    "★★",
-   "Coinbase Sinks 15% in a Week to a 52-Week Low, but Its CEO Says “No Immediate Threat”. Time to Buy?",
-   "코인베이스 주가가 양자 암호화 위협에 따른 비트코인 급락 여파로 일주일 새 15% 하락하며 52주 신저가를 기록했다.",
+   "Constellation’s Google Deal Is Large. The First Added Power Is Still Years Away",
+   "콘스텔레이션 에너지와 구글(GOOGL) 간의 대규모 전력 공급 계약이 체결되었으나, 실제 전력 공급이 시작되기까지는 수년의 시간이 소요될 전망이다.",
    "Yahoo Finance",
-   "https://www.tikr.com/blog/coinbase-sinks-15-in-a-week-to-a-52-week-low-but-its-ceo-says-no-immediate-threat-time-to-buy?ref=yahoofinance&tlnk=yf-261205-qx53hcc8&.tsrc=rss"
+   "https://finance.yahoo.com/energy/articles/constellation-google-deal-large-first-004510213.html?.tsrc=rss"
   ],
   [
    "코인베이스 NASDAQ:COIN",
    "$91.32 ▼6.22% · 12/04",
    "★",
-   "BofA, Coinbase in losers; Goldman Sachs, Hut 8 among gainers: week's financials wrap (XLF:NYSEARCA)",
-   "BofA가 코인베이스 주가 하락을 주도한 반면, 골드만삭스와 헛 에이트는 상승세를 보이며 이번 주 금융 섹터 내 엇갈린 흐름을 나타냈다.",
-   "Seeking Alpha",
-   "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQOXV6VGg1TlptcE94TE5uT3pyRENUZm9wbDFxTnVVVUJVWW5sSXFrZVhlN1Q2N1J3OEpMb3JvaXBBaW10dTd5blRSY2RYeU9GOEo2M2I0WTV0MHJvbWNpUk1WeHZZV3NsN3JJeW02WVBnWnc4VjFGSEh0bjBjbFVyeUVqVUFfdzJsb2l0SW5LdklXdS11dVM2OFZyT2w0UFFobmgwLV9nLXAtRkwtdGRNMHF5NzdsYjR5?oc=5"
-  ],
-  [
-   "어플라이드 옵토일렉트로닉스 NASDAQ:AAOI",
-   "$39.25 ▼10.24% · 12/04",
-   "★",
-   "Applied Optoelectronics Just Dropped 34% in a Month. Is It Time to Sell, or Load Up?",
-   "어플라이드 옵토일렉트로닉스(AAOI)는 3분기 매출 2억 6,990만 달러로 전년 대비 두 배 이상 성장했음에도 불구하고, 4분기 매출 가이던스를 시장 예상치인 4억 2,700만 달러에 못 미치는 3억 8,500만~4억 2,000만 달러로 제시하며 주가가 급락했다.",
+   "Coinbase Global (COIN) Issued A $250 Million Bitcoin Backed Loan That Draws Scrutiny",
+   "코인베이스(COIN)가 비트코인을 담보로 2억 5천만 달러 규모의 대출을 실행한 사실이 알려지며 규제 당국의 면밀한 조사를 받고 있다.",
    "Yahoo Finance",
-   "https://www.tikr.com/blog/applied-optoelectronics-just-dropped-34-in-a-month-is-it-time-to-sell-or-load-up?ref=yahoofinance&tlnk=yf-261205-p625ffj8&.tsrc=rss"
+   "https://news.google.com/rss/articles/CBMinAFBVV95cUxNeGUySE5PX0RIRkVUV0lSMU1JcGlrX0w5bC1MYXRZalJIQ2h5WGZ4X2JVY1c4eE5ka2E5UHVlY2ZoRFhoYVdhSWdBUll0SG5sX0NaX1Q0dGdWeUFWNUd6MFRPdHJaUXNweUJJcC1ZNV9VZ09CckZwYm9GTTY3LXU5OE9TeS1sR2doekdTbmVpeEt2engxaDhmNkJaU2c?oc=5"
   ],
   [
-   "피겨 NASDAQ:FIGR",
-   "$26.34 ▲1.07% · 12/04",
-   "★★",
-   "Figure Technology Solutions, Inc. (6M7.MU) analyst ratings, estimates and forecasts",
-   "피규어 테크놀로지 솔루션(Figure Technology Solutions, Inc., 6M7.MU)에 대한 증권가 애널리스트들의 투자의견, 실적 추정치 및 향후 전망 자료이다.",
+   "코인베이스 NASDAQ:COIN",
+   "$91.32 ▼6.22% · 12/04",
+   "★",
+   "Coinbase trading unavailable system upgrade UK time",
+   "코인베이스가 시스템 업그레이드 작업으로 인해 영국 시간 기준으로 거래 서비스가 일시적으로 중단될 예정이다.",
+   "Startup Fortune",
+   "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQbDNKblRTem5YbUpkcU4xbGpHc2x5c01WNlk1UHBmYlZ5a2ZRclJDMk1qZGRWVll4MFVPTGZOZk9VWjZuWGlnclhMTmZ4Tmk0YVhDaUlmZDE5Z0xNcmlSMGs1SDhDUDA0RFVWWlhqWmNxYm5SUXp6dnpyendPanpCaWFZU3Q3TW90TWtr?oc=5"
+  ],
+  [
+   "로빈후드 NASDAQ:HOOD",
+   "$69.06 ▼5.66% · 12/04",
+   "★",
+   "Anthropic (Robinhood) USD (ANT42896-USD) interactive price chart",
+   "로빈후드 플랫폼에서 거래되는 앤스로픽(ANT)의 인터랙티브 가격 차트 정보이다.",
    "Yahoo Finance UK",
-   "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5CTUZIX0R1ZjdmUVNZYkV3NmFIRno3YlV1amprY1VhcDBvek9HRHZ0Tk5PYVlZaF92bjNBVWdQa19FamVMZHZndjNXUV8xbjQ4RWdWUy02WmNGZ3lPcGlUUw?oc=5"
-  ],
-  [
-   "피겨 NASDAQ:FIGR",
-   "$26.34 ▲1.07% · 12/04",
-   "★",
-   "Form 4 Figure Technology Solutions Ltd: Minchung Kgil (CFO) For: 2 December By Investing.com",
-   "Figure Technology Solutions의 최고재무책임자(CFO)인 Minchung Kgil이 12월 2일 자로 Form 4 공시를 통해 주식 관련 거래를 신고했다.",
-   "Investing.com South Africa",
-   "https://news.google.com/rss/articles/CBMizAFBVV95cUxOc096RHdzeDRzc1duM2RablA3YzlValFjUUlIYVZBc0RGcEd3OTRtWElZcEFqUFRkdGl5Y3hvRTJfZGdKdmtTMnRRaXl4d1BqX3poRFJlRzB5RzY2UG4zRjJ6d2pZX2Z6WmdQcGR1R25zWUZQelhLWXdXejRPeWZaUFJ2TE55TzVkd1ZTc0dYWE1Qc2xEOFFSbXRnNEdmLXBqaWQ4TkNRLXNfV1ZyTVVsX2Z0ZVVxNVd4RHM2Yld0eVUxRmVJRExZXzgzV2Y?oc=5"
+   "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBBckwwaGpHQ2ZOZDVXNjluWC16R2JNMXdOd0ZrYzBNMjRKX290SFFjTUhZZkdDR1VTV1czN0VXVU9XNWVmWkpLUmwxMEZ5SDhnaEQzd3pTZkRITkdDcGhyVWpqa3Y?oc=5"
   ],
   [
    "로빈후드 NASDAQ:HOOD",
    "$69.06 ▼5.66% · 12/04",
    "★",
-   "Form 4 Robinhood Markets Inc: Shiv Verma (CFO) For: 1 December",
-   "로빈후드 마켓(Robinhood Markets, HOOD)의 최고재무책임자(CFO)인 쉬브 버마(Shiv Verma)가 12월 1일 자로 Form 4 공시를 통해 주식 관련 거래를 신고했다.",
-   "Investing.com India",
-   "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQMTNOX01ST191SG9kM3JxdUdDQ05HdGNqQnF6OVNFX1E1bEdzOVNVU3F4TWhyUFJrb3VCSVotUkszX2EzX2VhdllGa3BZaGpCRmxZelc5ZlBiZEtBY2tBWnk0bTFsZVhaYUVNUllSZFhDaTMyajNlVG1qUldfVzhZTHltZjV0QTV6aHZFNkRFc1U4ZGtTYU53bElWR2t4RzRzYm9xem5NSWtGclpEenJ2bjJkMHFuVVRLREsw?oc=5"
+   "Robinhood Markets Inc (7KY.MU) Seasonal returns chart",
+   "로빈후드 마켓(HOOD)의 계절적 수익률 차트를 분석한 자료이다.",
+   "Yahoo Finance Australia",
+   "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1BcENlLXhfenRkdEZ1VnJYQXdLMjFRVXoweFBoU05WMUNpRjRFYUtLMmF1a0ZoaDdPSk52R280dWNwTlc2T09jMmtWZkdLXzBRTWpTdnhCZjlhUGFrT2hxSG1KX0I?oc=5"
   ],
   [
-   "로빈후드 NASDAQ:HOOD",
-   "$69.06 ▼5.66% · 12/04",
-   "★",
-   "Robinhood Is Down 50% From Its 52-Week High. Morgan Stanley Still Sees $160",
-   "로빈후드(HOOD) 주가가 52주 고점 대비 50% 하락한 가운데, 모건스탠리는 이를 매수 기회로 보고 목표주가 160달러와 '비중 확대' 의견을 유지했다.",
-   "Yahoo Finance",
-   "https://www.tikr.com/blog/robinhood-is-down-50-from-its-52-week-high-morgan-stanley-still-sees-160?ref=yahoofinance&tlnk=yf-261205-vq6p44h6&.tsrc=rss"
+   "인텔 NASDAQ:INTC",
+   "$58.51 ▼7.22% · 12/04",
+   "★★",
+   "ROSEN, GLOBAL INVESTOR COUNSEL, Encourages Intel",
+   "글로벌 투자자 법률 대리인인 로젠 로펌이 인텔 주주들을 대상으로 권리 행사를 독려하는 공지를 발표했다.",
+   "GlobeNewswire",
+   "https://news.google.com/rss/articles/CBMiygJBVV95cUxOU2xCblBKeHpOb082VTRWSmtpSTlhQ01GU2dBb2lsM3FWSi1mOU9NaUlrOUpLR1R2eVJLOFJSemdrN1p2bjdscC1iZ2xwUkQyVnBiWmZlWW50ckNDQXZ6TjlfTWxreEtIMEVYSjZJZUotakdCTFh3S1RkM2czM1BfYkdCdl9TN1V5ZlZVWmphXzhib1g1SWNWMXdnSF9XY2VWVTZyZjdnQmQxa3Y3MWg3WHhSdGtYd3BSTEtNbU15VkFpRHFzZDI1bFRPYXpKQ0JJUXozTjR4Tkt4U1hsX3JRWjBFOElueUNTaDZXYXBIenBDdEtNVkhwWXVJcEJoZEI5VUFfak9EQnBxTlFhMlV2WnJRSzRXeGpSZ3VOVlllanpFUWFNMTlKc00yQXhsNVR0Y05hQy1QajhkSUpSWlIybUdVV0VXMVRBZnc?oc=5"
   ],
   [
    "인텔 NASDAQ:INTC",
    "$58.51 ▼7.22% · 12/04",
    "★",
-   "Intel Is Up 45% in a Year. Doubling Its Server Chip Capacity Is “Still Not Enough.” Time to Buy?",
-   "인텔은 서버용 칩 수요 급증에 대응해 2027년까지 제온(Xeon) 서버 칩 생산 능력을 두 배 이상 확대할 계획이나, 여전히 수요를 충족하기엔 부족한 상황이다.",
+   "Intel Stock Faces Softer AI Demand Questions What's Changed",
+   "인텔(INTC) 주가가 AI 수요 둔화에 대한 시장의 의구심으로 인해 압박을 받고 있다.",
    "Yahoo Finance",
-   "https://news.google.com/rss/articles/CBMimgFBVV95cUxORVBTUWZjV29Scm1wMVk2dTlqbVpWOWRFbnFONjlGbHpyaGlodDk5aTk5YVVDaHZsdUVjQ1RkOXF5ek41RktCSVlOU296RjJhUmpPcjB5Mm5yX0tBeGh4YTh6cHB1Um85bXhPNmFIa2pUbVN2aUVXZUNlWjRfM1dMUVItdFZKd1B6M0lTVUhTNnBHNjFkSktQUC13?oc=5"
-  ],
-  [
-   "인텔 NASDAQ:INTC",
-   "$58.51 ▼7.22% · 12/04",
-   "★",
-   "Intel Lost 39% in Three Months. Its Data Center Sales Just Grew 78%",
-   "인텔 주가가 최근 3개월간 39% 하락했으나, 데이터 센터 및 AI 부문 매출은 전년 대비 78% 급증한 73억 달러를 기록하며 성장세를 보였다.",
-   "Yahoo Finance",
-   "https://www.tikr.com/blog/intel-lost-39-in-three-months-its-data-center-sales-just-grew-78?ref=yahoofinance&tlnk=yf-261205-p538jj4h&.tsrc=rss"
+   "https://news.google.com/rss/articles/CBMilwFBVV95cUxPeTZlVk5pTl9tSDJJTDVMdjBwQk9obXJfeGtZanhpdXdhUFZhUFZLaU1xTUhBN2xKV2pULUx0TEJRVGE4NXVwRkN6QU40ZnRIWVp4LUpremU5ZV9yVWh1YTBPYUw2dTRacHB1ZElwTGI0UVJBQm5yZVcxdnRMUm1Eb0tncDFUMGZ4VkxMTnRvbzkwTExWV0tR?oc=5"
   ]
  ],
  "note": "투자 참고용. 최종 판단은 본인 책임"
