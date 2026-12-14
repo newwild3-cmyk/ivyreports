@@ -2,21 +2,21 @@
  "bot": "news_us",
  "export_version": "1.0",
  "bot_version": "1.7.0",
- "asof": "2026-12-13 06:46",
- "edition": "2026-12-13",
+ "asof": "2026-12-14 06:46",
+ "edition": "2026-12-14",
  "run_location": "gh",
  "kpis": [
   [
    "후보 기사",
-   "239건"
+   "223건"
   ],
   [
    "게재 종목",
-   "9개"
+   "8개"
   ],
   [
    "게재 기사",
-   "16건"
+   "14건"
   ]
  ],
  "cols": [
@@ -31,146 +31,128 @@
   [
    "테슬라 NASDAQ:TSLA",
    "$349.17 ▲0.37% · 12/11",
-   "★★★",
-   "After SpaceX-Tesla Merger Talks Fail, Musk’s Biggest Fans Are Feeling Betrayed",
-   "테슬라와 스페이스X의 합병 논의가 가격 협상 결렬로 인해 무산되었다는 소식이 전해졌다.",
-   "WSJ",
-   "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPR0ZSWVJhdzk1bk5tZ1hzcTJyMmoyRTNRQndxdk9zdWI5UHNlVWlUYm5TWG4yNFI0cDhkaHVxMS1vcnBnX21FaWR5TUJvTWNqcU04XzhQYjRQSW55a0cxM3B1VEU4NFAtOW5Yd3V4Q3EyV1A4UzNxTW1SVGFQLUcwcXFHZW9BLUZnNjFn?oc=5"
+   "★★",
+   "Jesus, Taylor Swift Have a Message for Tesla, SpaceX Investors",
+   "테슬라와 스페이스X 투자자들 사이에서 두 기업의 합병 가능성에 대한 논의가 지속적으로 회자되고 있다.",
+   "Barron's",
+   "https://news.google.com/rss/articles/CBMikwFBVV95cUxONmpJVHBHUy0takdteXJNUExjdE5EcmxIN2h4bG5TOE5GaGFhNTl2TlRONTJ5T0N1UVMzN1pOekRQNGlfOEFqajVXSTRyT09sTlJjR1NvX3RVeWVNVGlaaUZIVVlBWGlwZVRINzFlTXJEb2l5MzNOM2JOOG5oTkVKVWJsSURQRGJuNXZMZExkajZYUVU?oc=5"
   ],
   [
    "테슬라 NASDAQ:TSLA",
    "$349.17 ▲0.37% · 12/11",
    "★★",
-   "Is SpaceX Stock a Buy Now That a Merger With Tesla Is Off the Table?",
-   "테슬라와 스페이스X의 합병 논의가 공식적으로 종료되면서, 투자자들 사이에서는 스페이스X 주식에 대한 투자 매력도를 재평가하는 움직임이 나타나고 있다.",
+   "Is a Tesla/SpaceX Mega-Merger Imminent?",
+   "테슬라와 스페이스X의 메가 합병이 임박했는지에 대한 시장의 의구심이 커지고 있다.",
    "Yahoo Finance",
-   "https://www.fool.com/investing/2026/12/12/is-spacex-stock-buy-now-that-merger-tesla-is-off-the-table/?.tsrc=rss"
+   "https://www.fool.com/investing/2026/12/13/is-a-teslaspacex-mega-merger-imminent/?.tsrc=rss"
   ],
   [
    "서클 NYSE:CRCL",
    "$44.08 ▼3.92% · 12/11",
    "★",
-   "USDC USDC (USDC-USD) Live Price, News, Chart and Price History",
-   "스테이블코인 USDC의 실시간 가격, 관련 뉴스, 차트 및 가격 변동 이력에 대한 정보를 제공한다.",
-   "Yahoo Finance Singapore",
-   "https://news.google.com/rss/articles/CBMiV0FVX3lxTE9HS2VGdlhTZ0ZOUlRhcU1DU1dJODZRSE9HdElubjRuNU5IaEVaUTd1OFNSQUdkUHF2akJGSUVjRzZpd3RlM3JzMmhGLXh6a19jbkRwZl9Ebw?oc=5"
+   "Circle issues $1.2 billion in net USDC in a week after a year of redemptions",
+   "서클(Circle)이 1년간의 USDC 상환 추세를 뒤로하고, 최근 일주일 동안 12억 달러 규모의 순발행을 기록하며 유동성 공급을 확대했다.",
+   "PrimeXBT",
+   "https://news.google.com/rss/articles/CBMipAFBVV95cUxNWFFyU0dpenNyMm5QTHdfdW9jRE9Wc3FINzNkMk12TEltVnZTZDNuTnduZ2RGMGlsR25ROVZjT1U1UDF6SlpRaTVCejY5M2tVU1RpckZYSmhXYUJEN2FHWXM2UV8wZHJFTGg0VFkyRVJsTmo5d1VsQ0JjWUhEcnhTM3pGam9nbDgxSjhFRzZXWEI2c0dzQWVEZjJyR0NlNDlrcEFqRg?oc=5"
   ],
   [
    "서클 NYSE:CRCL",
    "$44.08 ▼3.92% · 12/11",
    "★",
-   "Circle Internet Group (CRCL) Becomes First Design Partner In Digital Asset Compliance Project",
-   "Circle Internet Group(CRCL)이 디지털 자산 규제 준수 프로젝트의 첫 번째 디자인 파트너로 선정되었다.",
-   "Yahoo Finance",
-   "https://finance.yahoo.com/markets/crypto/articles/circle-internet-group-crcl-becomes-051716789.html?.tsrc=rss"
+   "EU Risk Watchdog Wants to Ban the Way Circle Issues USDC",
+   "유럽연합(EU)의 위험 관리 당국이 서클(Circle)의 USDC 발행 방식에 대해 금지를 검토하고 있다.",
+   "Coindoo",
+   "https://news.google.com/rss/articles/CBMigwFBVV95cUxQZlQwRm93NkpaRElFM1ktNlR0ZnlsNmdiYVlWOExPZGRaSEE2T0JZNXZLV2g1dFc4ckI1bUZCQXZCR0JTdEY1V1dlMXMycVFHRW9Jb1hsbmQzaDE4bldxejVlLTRwMnQtdnJvWF9ONE9yVjlFc2dUV2IwWFlaWVJlZUJaTQ?oc=5"
   ],
   [
    "더치 브로스 NYSE:BROS",
    "$33.83 ▲2.11% · 12/11",
-   "·",
-   "New Springfield Dutch Bros opens this weekend; 2nd stand, 7 Brew coming early next year",
-   "더치 브로스(BROS)가 이번 주말 스프링필드에 신규 매장을 오픈하며, 내년 초에는 두 번째 매장과 7 브루(7 Brew)가 추가로 들어설 예정이다.",
-   "Springfield News-Sun",
-   "https://news.google.com/rss/articles/CBMihwJBVV95cUxNdXJobjhPcl91UGRrc05SZDE1ZmVXb2lzdzNfSEpHOU83ZHlHcEhMb3U3NHhDdFpSWk5sd3BnMTk4azNVdEN3M2RVTDVScGJJZm1XYi1xYXIzU3JGNUJDZEVJOWZ2Q3Zfb2ZNcWFpVV9wb3VGend3Wkp0b2UxU2N0WklYTkw0cXR1UnhJalB0eXJyMGgwZGNMekJUN2tsWXY0Q1UwSjJ3TEhXTzc0dnFtOFI1dWpRdjRzd09sSW13WDFERkttV0FLYlRGbnY0Y21oMThnZXlyYVVZam11VEtFX0pHRF8tSmdLZ3NzRnN5dk03RWo4akJlZFl6djBYZDVyZVpBQVZBdw?oc=5"
-  ],
-  [
-   "메타 NASDAQ:META",
-   "$687.34 ▲5.85% · 12/11",
-   "★",
-   "Dow Jones Futures: Market Damaged With Oracle, Micron Due; Anthropic, Meta Lead 7 Strong Stocks",
-   "메타(META)가 오라클, 마이크론 등과 함께 시장의 주목을 받는 7대 강세주로 선정되었다.",
-   "Yahoo Finance",
-   "https://finance.yahoo.com/m/c098a5d0-5f18-3ad3-9746-2afd63666f0d/dow-jones-futures%3A-market.html?.tsrc=rss"
-  ],
-  [
-   "메타 NASDAQ:META",
-   "$687.34 ▲5.85% · 12/11",
-   "★",
-   "Meta Stock Rose 10% in a Week the Market Fell. Time to Take Profits?",
-   "메타(META) 주가가 S&P 500 지수가 하락한 주간에 10% 가까이 급등하며 12월 11일 687.34달러로 마감했다.",
-   "Yahoo Finance",
-   "https://247wallst.com/investing/2026/12/12/meta-stock-rose-10-in-a-week-the-market-fell-time-to-take-profits/?.tsrc=rss"
-  ],
-  [
-   "알파벳 NASDAQ:GOOGL",
-   "$268.85 ▼1.15% · 12/11",
-   "★",
-   "Google may have paused its work with data labeling startup Mercor",
-   "구글이 데이터 라벨링 스타트업인 머커(Mercor)와의 협업을 일시 중단했을 가능성이 제기되었다.",
-   "TechCrunch",
-   "https://news.google.com/rss/articles/CBMiogFBVV95cUxNTHpCYkxpT19IeXNySjNXa0owOGk5alJKUzN4NXZTcVZxd1NPcmplMXRsczY0OEdlOHRHMzFKY3oxWkhJVmNGRXdFclgyTkY4Z0pXUjA3VGhFNGh2d1JSRkpSMHI4cEJOS2dIdjZ6Sm9USGdkRy00NWFWWEF0TjBGb0xVU1FhWUdmR3NZdXJtWjNWRmlkVjhTMmlxUTVFVHdKdVE?oc=5"
-  ],
-  [
-   "알파벳 NASDAQ:GOOGL",
-   "$268.85 ▼1.15% · 12/11",
-   "★",
-   "Google wins one page on the evidence behind rivals' price for its results",
-   "구글이 검색 결과의 가격 책정 방식과 관련하여 경쟁사들의 증거에 대응하는 법적 절차에서 유리한 고지를 점했다.",
-   "PPC Land",
-   "https://news.google.com/rss/articles/CBMilAFBVV95cUxPS1o1TXVQTVBvQTdWQjZPNFhiY09FV0d2WU0tOUVvbzhNZXgwNEpXUGd0dTdZOVVPRUFLaTY5VHdhd3RJNWJlY3NVUkdNQV9Ob2RKazdGSzM2eFVkRjc3S2RObUNPMHIxTkFPWFlGZ1l0SnZzR0JLRW84WVFWaHRjRW5IQnUxQUpBbWVhQ3B6Ymh4ZzBD?oc=5"
-  ],
-  [
-   "코인베이스 NASDAQ:COIN",
-   "$97.53 ▼3.04% · 12/11",
-   "★",
-   "Why Coinbase’s Base Wants to Ship a Hard Fork Every Two to Four Weeks Next Year",
-   "코인베이스의 레이어2 네트워크인 베이스(Base)가 내년부터 2주에서 4주 간격으로 하드포크를 진행할 계획이라고 밝혔다.",
-   "Yahoo Finance",
-   "https://unchainedcrypto.com/why-coinbases-base-wants-to-ship-a-hard-fork-every-two-to-four-weeks-next-year/?.tsrc=rss"
-  ],
-  [
-   "코인베이스 NASDAQ:COIN",
-   "$97.53 ▼3.04% · 12/11",
-   "★",
-   "Coinbase CEO Says Bitcoin Could Become a Preferred Currency for AI Systems",
-   "코인베이스(Coinbase)의 브라이언 암스트롱 CEO는 인공지능(AI) 시스템이 법정 화폐보다 비트코인을 선호하는 통화로 채택할 가능성이 높다고 전망했다.",
-   "gadget.qoo10.co.id",
-   "https://news.google.com/rss/articles/CBMijwFBVV95cUxOV21XcWhqdVpCVmFnQzM0Rm9MQkdvbFA4cXctY1d3c0Qwc1F4YUh4VnZlV1ZBSDU0TE11ZHFOQ3VpVUVSelZGT1drVkVaVDRmNjBqMlJYQVFQYlRMQ29fb1hld2RHaVI0N2FBOWJnQnNuWk1PaTBvTXBBQnZJUG9IX0ZKWmgydFBkZ0ZzOEVWbw?oc=5"
-  ],
-  [
-   "어플라이드 옵토일렉트로닉스 NASDAQ:AAOI",
-   "$34.99 ▲1.54% · 12/11",
    "★★",
-   "Is Applied Optoelectronics (AAOI) A Bargain On Long Term Hyperscale Deals And Factory Delays?",
-   "어플라이드 옵토일렉트로닉스(AAOI)가 데이터 센터 수요 급증에 대응하기 위해 생산 능력 확장을 추진 중이나, 공장 가동 지연 문제가 발생하며 투자자들의 우려를 낳고 있다.",
-   "Yahoo Finance",
-   "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNUW1XSE1tNUN0aFpITlVnSFBCRHpCOXluLWZwQUxPbHphTUtuREdGaEVrU2RuaVhxMFFwZVd2S3NFNmxWcTRoYThnWHNjYURHOE9iVVJJSW01dUo2NENXRGlZUDhMWHhyWEVpQ0hTVldCQzRhYVZSN3czeDlQemJlajhra0sxdE9lNE1oRDFkdFR1QXZWS3l0MkxicGlVc2Zpdk5IQURkWmEwUQ?oc=5"
+   "Dutch Bros CEO says Gen Z and Alpha staffers don’t want to be ‘micromanaged by 1,000 little rules’",
+   "더치 브로스(Dutch Bros)의 크리스틴 바론 CEO는 Z세대와 알파 세대 직원들이 수많은 세부 규칙으로 관리받는 것을 원치 않으며 자율성을 선호한다고 밝혔다.",
+   "Fortune",
+   "https://news.google.com/rss/articles/CBMilwFBVV95cUxNTnZHZHNIcWtzRmZycjZUejBhb1lLX2pFR3pEenp5RWE5bkVIa2l1N0QzOHlTaEtlclhEVVZMSGx0R1luVEpLVmR5WUw5TUl0Wlh6Zl95UzU1d3pLZnVFMW9KbmJiLXVsZ0pVc2R5OFMwbkd2ZkF0Z3BWS2E2cVY3Z19xOWtPdmhHVDZ1UGh0YUdRUUM2M1hn?oc=5"
   ],
   [
-   "어플라이드 옵토일렉트로닉스 NASDAQ:AAOI",
-   "$34.99 ▲1.54% · 12/11",
-   "★",
-   "Applied Optoelectronics (AAOI) Flags U.S. Capacity Expansion Delays",
-   "어플라이드 옵토일렉트로닉스(AAOI)가 미국 내 생산 시설 확장 과정에서 지연 문제를 겪고 있음을 공식적으로 인정했다.",
+   "메타 NASDAQ:META",
+   "$687.34 ▲5.85% · 12/11",
+   "★★",
+   "Meta Platforms (META) Draws UK Antitrust Probe As Muse Rolls Across Services",
+   "메타 플랫폼스(META)의 서비스인 '뮤즈(Muse)'가 유럽 전역으로 확장되면서 영국 당국의 반독점 조사 대상에 올랐다.",
    "Yahoo Finance",
-   "https://news.google.com/rss/articles/CBMiowFBVV95cUxNLWVIb0d6MVlEQUwyODVZTEFOY2FUaGxSSURmYjdlOHZWRjFuUU52cXFRczdEYWZHMUhaQ0MyTlgyOUV5NFpIc3VWVUZGdmhPYXU1anpTZkhjZFRVTHp5Z0dCQWJ1dmJ6cmdsOXBZRENrajBrQUtxM2ktdUk1ZU13TUNLcmZIbFdFVVNTV1dVR3JvLXNmTlhuODZrZUpmNGptYjRn?oc=5"
+   "https://news.google.com/rss/articles/CBMilwFBVV95cUxQX3NGOXBhOGh3UWNLWEN1bjZLUFJVY0JsTXRLYjBTSEp3UGFfZ0RtT045alEtLTYxUFdlMFNmU1A4WHp1V3haVkZFY3ktUlhVeGkxaGphTFE2NVUxMjg4anFob2l0YzdMdHFrVnJDalQtZU5lVHlmMksxZlJUM0FzNzFLRWZWTHlaLU1paHdnTnlNcmhOeWlV?oc=5"
+  ],
+  [
+   "메타 NASDAQ:META",
+   "$687.34 ▲5.85% · 12/11",
+   "★",
+   "Anthropic's Dario Amodei says $348B titans Jensen Huang and Mark Zuckerberg don't truly understand AI",
+   "앤스로픽(Anthropic)의 다리오 아모데이 CEO가 젠슨 황 엔비디아 CEO와 마크 저커버그 메타 CEO를 겨냥해 AI에 대한 진정한 이해가 부족하다고 비판했다.",
+   "Yahoo Finance",
+   "https://finance.yahoo.com/technology/ai/articles/anthropics-dario-amodei-says-348b-180000878.html?.tsrc=rss"
+  ],
+  [
+   "알파벳 NASDAQ:GOOGL",
+   "$268.85 ▼1.15% · 12/11",
+   "★★",
+   "No Google, Amazon or Nvidia: Why One Value Investor Looks Abroad",
+   "한 가치 투자자가 구글, 아마존, 엔비디아와 같은 대형 기술주를 배제하고 해외 시장으로 눈을 돌리는 투자 전략을 취하고 있다.",
+   "WSJ",
+   "https://news.google.com/rss/articles/CBMimwJBVV95cUxOdng5N2tDNGtDRHVNZGtWQXZkMHRmNllNM2xWUWtRUjZ4Qmt1R0EzanptN0k4ZWpRMlVweDNDWEdObnduWjdTbGpfM1lzVmI3YVlUdlRwbDBVVzdmWlFaTzliT1MtMGhpRFUySUtENlFxck1LOFlkeExndkx0VmZXYUFaSUYyb0hqNGdjYnRUUjRQMmt0WV9XTENGQjFYWlpRdXNNWW43ZFpQWU9HOW1pbG45MHd6eHhjQjNaTlkwRk50NDdQeTd5NEJPWWtFNXd4NHFtay1GSktYRFM2bjktSjVXRTVMVlJWbXBDVklQV2V4QnpCYjU2eUNUblpLaVVfYVU0QUNiUG0xNlVVbHlyTlFPWWtGQW1SSTlr?oc=5"
+  ],
+  [
+   "알파벳 NASDAQ:GOOGL",
+   "$268.85 ▼1.15% · 12/11",
+   "★",
+   "Mark Zuckerberg Passes Google’s Larry Page To Become World’s Third-Richest",
+   "마크 저커버그 메타 CEO가 구글의 래리 페이지를 제치고 세계 3위 부호 자리에 올랐다.",
+   "Forbes",
+   "https://news.google.com/rss/articles/CBMixwFBVV95cUxPUHA3SFNpS1VOV0pNMFRNbEZ3RXBsWWtsSWFuY3MtLXV5eDZ1X244N0k0TVUyQl9WVWE2bHlkN2hZODhzallhZGMzZDRyOU42Y1MxQ09zU0Z6OEgxeW5ySzgwY1d3UzYzclFyVDZzZktNVFV4bVBWdnhXc2NjNWJUV2wzdXRGWkQxRFVDM29UQ3Roem9RTmQ0bGE1WmlZS1B4WklqODZKOTNUZVVsYXdyY2RzOFNvbTRaU0ppU3hQVmIxd2Y0Q2pN?oc=5"
+  ],
+  [
+   "코인베이스 NASDAQ:COIN",
+   "$97.53 ▼3.04% · 12/11",
+   "★",
+   "Coinbase CEO Says AI Could Drive Crypto Adoption Over Traditional Currencies",
+   "코인베이스의 CEO는 인공지능(AI)이 기존 법정화폐보다 암호화폐의 채택을 가속화하는 핵심 동력이 될 것이라고 전망했다.",
+   "Analytics Insight",
+   "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQajBsbjR3cm1vSEZ4WGpSa1lRdGpURVZiZU85azQ2MEZhWEpvMlo0VlJhLTdrYWlQdy1iMzBpdHExTVJwSWFib2VZaTJ3MlNlVzBudlJCeEpMZmNCZmRjSWhLbmpnQkNfcWN5R2VzOVVWRkYtZG1tWlRsSHFMV240T09aV05HODkzYnd6R183R1VGZGhDMm9wR1RxZkVyNGFodWFLYXk5NW1zOHJJeGxFYlpzemNldHF2RjlGOEFnMGJ3d9IBwgFBVV95cUxQajBsbjR3cm1vSEZ4WGpSa1lRdGpURVZiZU85azQ2MEZhWEpvMlo0VlJhLTdrYWlQdy1iMzBpdHExTVJwSWFib2VZaTJ3MlNlVzBudlJCeEpMZmNCZmRjSWhLbmpnQkNfcWN5R2VzOVVWRkYtZG1tWlRsSHFMV240T09aV05HODkzYnd6R183R1VGZGhDMm9wR1RxZkVyNGFodWFLYXk5NW1zOHJJeGxFYlpzemNldHF2RjlGOEFnMGJ3dw?oc=5"
+  ],
+  [
+   "코인베이스 NASDAQ:COIN",
+   "$97.53 ▼3.04% · 12/11",
+   "★",
+   "Coinbase lifts crypto borrowing caps to $15 million against Bitcoin",
+   "코인베이스가 비트코인 담보 대출 한도를 기존 대비 3배인 1,500만 달러로 상향 조정했다.",
+   "Yahoo Finance",
+   "https://www.coinspeaker.com/coinbase-raises-crypto-borrowing-limits-15m-bitcoin/?.tsrc=rss"
   ],
   [
    "로빈후드 NASDAQ:HOOD",
    "$67.13 ▼2.99% · 12/11",
    "·",
-   "Happening now: Hood Morning | Robinhood NFTS | Saturday Cartoons",
-   "로빈후드(HOOD)가 NFT 관련 서비스와 토요일 만화 콘텐츠를 포함한 'Hood Morning' 방송을 진행하고 있다.",
-   "X",
-   "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBPVzVZeVM5VUJxb0plWFA4OWEwOUZnRHFiSzh5eUxhOWdrSThELVB6QVFCT1N5RU5Mbm5vRnlDcmotMjdNOWx0bFVtZGZSaVowTzBOVQ?oc=5"
+   "Is Robinhood Safe? Your Account Is Protected – Margin, Options & Outages Are the Risks",
+   "로빈후드(Robinhood) 계좌는 보호 조치가 마련되어 있으나, 마진 거래와 옵션 투자 및 시스템 장애 발생 시에는 투자 손실 위험이 존재한다.",
+   "Money Crashers",
+   "https://news.google.com/rss/articles/CBMiW0FVX3lxTE93MUxra3FuS1BFenZVWW1mclM5R1NWS3ZjNXdUQ0xGVnN2LUNWd1p1cjVxaFNKRHlyVXVmUU91a2ZrUWZqajV6dkNJRDNILU9XVGQxZHNYd18xZlE?oc=5"
   ],
   [
    "인텔 NASDAQ:INTC",
    "$54.65 ▲2.57% · 12/11",
    "★",
-   "Intel Core Ultra 9 4970K BFC: First Geekbench Results",
-   "인텔의 차세대 CPU인 Core Ultra 9 4970K BFC의 초기 긱벤치(Geekbench) 성능 테스트 결과가 처음으로 공개되었다.",
-   "KarloBag.eu",
-   "https://news.google.com/rss/articles/CBMivgFBVV95cUxNZzBhR1FJVzZJVENlc192UGxibFM1NlJKdGZBbnhQR1BCMTF1aWVGcU4ySXptUzBVdjVxZDRBbXkzYWZzeml5M2FKZTBiNDN0cFlGUXRIWnllVU9DUnVTOG5qMVJDdEVjYUNZN2xSa2UtNEpsZmRzUzY2T2VYcVUxMVQ5bXF6VHhGellPblFDOGdoZVotWk5kUVhCYmU4VlZ4ZFAxREpVU2w0dm5tY2hMc050cktmTGhITHpqUkNn?oc=5"
+   "GeForce RTX 5060 Ti gaming PC deal with Intel Core i5-14400F is just $1,299.99 plus comes with 2 free games!",
+   "인텔 코어 i5-14400F 프로세서를 탑재한 지포스 RTX 5060 Ti 게이밍 PC가 게임 2종을 포함해 1,299.99달러에 판매된다.",
+   "PC Guide",
+   "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQSEprX2dwenlfSVNaNGJrYkEtUFFoTFljOF9xcWlqT2JVQVZqOEVXc2FfR2pwblNaYURjUUtLUzY5SkNoenZlTjU1TWRmelRmS0JqVlhPOGpCTjRqLXVjYTByaFlYOF9aMHR2b1ZUR3JuM0JtRnVHM2ZkSTkxd080bHBuWXlxLURVSm5KNThTMDVEMHFGcHpJTHdwQWZZUW9qbGdNblZjU2psMHFNTE43cUZhaEE2QXZoWE1ZWkNOaGVWOHcwdzV4dE1IZlBfNWJJblE?oc=5"
   ],
   [
    "인텔 NASDAQ:INTC",
    "$54.65 ▲2.57% · 12/11",
    "★",
-   "Intel's first gaming-optimized chip with massive L3 cache breaks cover in early Geekbench results, challenges AMD's X3D — unreleased next-gen Core Ultra 9 4970K BFC CPU chip leads AMD's 9950X3D2 in single-threaded perf but trails in multi-threaded w",
-   "인텔의 게이밍 최적화 CPU인 Core Ultra 9 4970K BFC가 긱벤치 테스트에서 AMD 9950X3D2와 비교되었다.",
-   "Tom's Hardware",
-   "https://news.google.com/rss/articles/CBMixwJBVV95cUxPb0tBSlZoQzlubE5DRnJPcHQ2WFI2RDJXdkpyV1cyeVFLYXJtNnpQdmpJWUxaZ19HTEhrLVFLb2lwc3dtOXdHNVk0Mm9CaUl4MlktR1BGUUlUaXlJSHlDZjdPemZsRDVXekNxY0NNanlKN1dYQm1OejdaaUxWX29CaU1tWGUweWtJaGlPMHJ2ZWhHemI1NW5ZaVRqVmNLVlJIVmJsODNqTThJajV1SDRWeHVicDMwUHVVdzVJOWtwWTJNQk5DU1pNMnR3aGxwdzhzUTZTVDhmQU9odnpTdFlpZWd0cTl1R084ZDA3azJPbjRhWDhWRzB5ZU1Gdzh0VHFfcmhxdHdKdjV2YmVEVTRkV1c0aU9IYTB6X1ZKSVpvT0VIbVdMMEs0UlJUdE92OVlkZXgzdThlRmdVOXlacmtYQ25sMU83cjA?oc=5"
+   "INTEL DEADLINE: ROSEN, A LEADING LAW FIRM, Encourages Intel",
+   "로펌 로젠(Rosen)이 인텔 투자자들을 대상으로 집단 소송 참여를 독려하는 안내를 게시했다.",
+   "GlobeNewswire",
+   "https://news.google.com/rss/articles/CBMi1AJBVV95cUxPT2M3czV4anFCYWV0dWw5SlBvZDlOSXZrcEVmTUNIZGNXbkxfUFNzTkRsYW5ueDZpbmdhOVQ2M2ZTN1dKTkpNT1ZvbE93UmZLRDMxc0ZoVi1fM3BPZ0VhVWlXaTNNUGdPZzMtVDVKanZZRURyb3AxN0tCWW5nSURBNFlRVjZIaEtGYUN2T2pzYjVWR0gxVmc1clh6UWdWdndqZUw1WkZTQThHZlhDRTh4SzhfWWQ5X3JsNW1sT2J0WXNadFUyYWRxRkxmM3VwQUFuM0RfVm1fWU1yREkyQmoxWnVNVzhTdVp1OS1BZUpBSHVRdkxkNHdNWW54US1kck5uT19GZVNwRTRwTXN5X1VtU3h0T1IwWFc3Y2pPckE3WnlzNWtHdzQzbVNCX05uellLb21BaC1EcnFKM2ZpcDJTLWZvalZIZERjbU1zbG5iOTdESmlh?oc=5"
   ]
  ],
  "note": "투자 참고용. 최종 판단은 본인 책임"
