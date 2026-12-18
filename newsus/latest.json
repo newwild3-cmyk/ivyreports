@@ -2,21 +2,21 @@
  "bot": "news_us",
  "export_version": "1.0",
  "bot_version": "1.7.0",
- "asof": "2026-12-17 06:47",
- "edition": "2026-12-17",
+ "asof": "2026-12-18 06:47",
+ "edition": "2026-12-18",
  "run_location": "gh",
  "kpis": [
   [
    "후보 기사",
-   "318건"
+   "392건"
   ],
   [
    "게재 종목",
-   "10개"
+   "11개"
   ],
   [
    "게재 기사",
-   "19건"
+   "20건"
   ]
  ],
  "cols": [
@@ -30,174 +30,183 @@
  "rows": [
   [
    "테슬라 NASDAQ:TSLA",
-   "$363.56 ▼0.72% · 12/16",
+   "$376.03 ▲3.43% · 12/17",
    "★★",
-   "Dow Jones Futures: AI Leads Market Bounce With Micron Earnings, Lutnick Testimony Due; Tesla's Big California Move",
-   "다우존스 선물 지수가 마이크론의 실적 발표와 Lutnick의 증언을 앞두고 AI 관련주 주도로 반등세를 보이고 있다.",
+   "Tesla Rises 4% as AI Rally Lifts Nasdaq Ahead of Micron Earnings",
+   "테슬라 주가가 별도의 회사 뉴스 없이도 AI 랠리에 힘입어 4% 상승하며 나스닥 지수 상승을 견인했다.",
    "Yahoo Finance",
-   "https://finance.yahoo.com/m/2b3ea87e-8660-3ccb-bb2f-48b8b6b3efc3/dow-jones-futures%3A-ai-leads.html?.tsrc=rss"
+   "https://www.tikr.com/blog/tesla-rises-4-as-ai-rally-lifts-nasdaq-ahead-of-micron-earnings?ref=yahoofinance&tlnk=yf-261217-m3gj9g9c&.tsrc=rss"
   ],
   [
    "테슬라 NASDAQ:TSLA",
-   "$363.56 ▼0.72% · 12/16",
+   "$376.03 ▲3.43% · 12/17",
    "★★",
-   "Off-Grid Power System Market Forecast to Grow from $8.06 Billion (2026) to $12.13 Billion by 2032, Profiling Schneider Electric, Tesla, SMA Solar & 21 Other Key Players",
-   "전 세계 오프그리드 전력 시스템 시장 규모가 2026년 80억 6천만 달러에서 2032년 121억 3천만 달러까지 성장할 것으로 전망된다.",
+   "Musk: “The Only Solution to Not Going Bankrupt Is Superintelligence Robots.” Tesla’s Optimus Has to Deliver",
+   "일론 머스크는 미국의 국가 부채 위기를 해결할 유일한 방안으로 초지능 로봇을 꼽으며 테슬라의 휴머노이드 로봇 '옵티머스'의 중요성을 강조했다.",
    "Yahoo Finance",
-   "https://finance.yahoo.com/energy/articles/off-grid-power-system-market-203800708.html?.tsrc=rss"
+   "https://www.tikr.com/blog/musk-the-only-solution-to-not-going-bankrupt-is-superintelligence-robots-teslas-optimus-has-to-deliver?ref=yahoofinance&tlnk=yf-261217-57pjrj26&.tsrc=rss"
   ],
   [
    "서클 NYSE:CRCL",
-   "$40.71 ▼0.15% · 12/16",
-   "★",
-   "Cathie Wood Just Bought Circle for the Second Time This Month. Here’s the Catch",
-   "캐시 우드가 이끄는 아크 인베스트먼트가 12월 15일 서클 인터넷(CRCL) 주식 19만 8,403주를 추가 매수했다.",
+   "$44.86 ▲10.19% · 12/17",
+   "★★",
+   "Extended agrees deal with Circle covering USDC settlement on Arc",
+   "파생상품 거래소 Extended가 Circle의 Arc 블록체인 기반 USDC 결제 및 자산 활용을 위한 파트너십을 체결했다.",
    "Yahoo Finance",
-   "https://www.tikr.com/blog/cathie-wood-just-bought-8-million-of-circle-internet?ref=yahoofinance&tlnk=yf-261216-72vpgfqm&.tsrc=rss"
+   "https://thepaypers.com/crypto-web3-and-cbdc/news/extended-agrees-deal-with-circle-covering-usdc-settlement-on-arc?.tsrc=rss"
   ],
   [
    "서클 NYSE:CRCL",
-   "$40.71 ▼0.15% · 12/16",
+   "$44.86 ▲10.19% · 12/17",
    "★",
-   "Circle applies for VASP licence in Brazil",
-   "서클 인터넷 그룹이 브라질 중앙은행에 가상자산 서비스 제공자(VASP) 라이선스를 신청했다.",
+   "KG Financial joins Circle Alliance Program for stablecoin payments",
+   "한국의 결제 기업 KG Financial이 Circle의 'Circle Alliance Program(CAP)'에 가입하며 스테이블코인 기반 결제 시장 진출을 공식화했다.",
    "Yahoo Finance",
-   "https://thepaypers.com/crypto-web3-and-cbdc/news/circle-applies-for-vasp-licence-in-brazil?.tsrc=rss"
+   "https://thepaypers.com/crypto-web3-and-cbdc/news/kg-financial-joins-circle-alliance-program-for-stablecoin-payments?.tsrc=rss"
   ],
   [
    "더치 브로스 NYSE:BROS",
-   "$32.15 ▼2.72% · 12/16",
+   "$32.51 ▲1.12% · 12/17",
+   "★★",
+   "Dutch Bros Names Tana Davila Brand President – Company Announcement",
+   "더치 브로스(Dutch Bros)가 타나 다빌라(Tana Davila)를 브랜드 사장으로 임명했다.",
+   "Financial Times",
+   "https://news.google.com/rss/articles/CBMipgFBVV95cUxNTWp1bVB3ODdIUzBQYzlwbl9sU0xHeHlvTUpwMUtVUmFjbGNUeDlzdjlWWmJyZmY5ZVBFOFF1OElrVkdoQzVIMWZYV0hJenVPTlhQTEwydnAwUTljLTNPeEVCLUh4dHRZakNWTVRlSE5XeUppTHQ5SkNhLWwxRTFaR2wxcnQ5N3BnUUQ4NWtRbC00QUtKb052aWUwTGp3NlRlZERDdElR?oc=5"
+  ],
+  [
+   "더치 브로스 NYSE:BROS",
+   "$32.51 ▲1.12% · 12/17",
    "★",
-   "Can BROS Defend Its 28.1% Shop Margin as Expansion Costs Rise?",
-   "더치 브로스(BROS)가 매장 확장 비용 증가라는 과제에 직면한 가운데, 28.1%에 달하는 기존 매장 마진율을 유지할 수 있을지 시장의 관심이 집중되고 있다.",
-   "Yahoo Finance",
-   "https://finance.yahoo.com/markets/stocks/articles/bros-defend-28-1-shop-144700624.html?.tsrc=rss"
+   "BROS: Dutch Bros Inc. filed SEC Form 8-K: Leadership Update...",
+   "더치 브로스(Dutch Bros Inc.)가 미국 증권거래위원회(SEC)에 리더십 업데이트와 관련된 8-K 서류를 제출했다.",
+   "Quantisnow",
+   "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNV1V4QzdlVlZQOTR4WWcycGpzN3hTNU1FLUpZbTE2Y3Fndy1EUDhIRzhRM1c3amR2eVFqZktMcVpNMVVoODNZS2xDdVdRUDM4YXFGRVA1SGY4LXdfUHJwei1QaHNfSEFJQWRkSGpFbjJTYlRKWDc0MWtlYi1JYzdWSmFYRmE4cWJfU2lHUFZ2Qlo0MjRraUE3M1U2ODhScDllV0FSN3BxNHo?oc=5"
   ],
   [
    "메타 NASDAQ:META",
-   "$677.91 ▲3.07% · 12/16",
-   "★",
-   "Meta Stocks Rise 1.84% as Muse AI Agent Reaches India's 500 Million WhatsApp Users",
-   "메타(META)의 주가가 1.84% 상승했다.",
+   "$703.80 ▲3.82% · 12/17",
+   "★★",
+   "Meta Quest Expands 3D Film Offerings Via NBCU Partnership",
+   "메타가 NBC유니버설과의 파트너십을 통해 퀘스트(Quest) 헤드셋에서 시청 가능한 3D 영화 콘텐츠를 20여 편 이상으로 확대했다.",
    "Yahoo Finance",
-   "https://finance.yahoo.com/technology/ai/articles/meta-stocks-rise-1-84-184046702.html?.tsrc=rss"
+   "https://www.mediapost.com/publications/article/420190/meta-quest-expands-3d-film-offerings-via-nbcu-part.html?.tsrc=rss"
   ],
   [
    "메타 NASDAQ:META",
-   "$677.91 ▲3.07% · 12/16",
+   "$703.80 ▲3.82% · 12/17",
    "★",
-   "Four States Sue Anthropic, Meta, Other AI Firms to Suspend Advanced Model Development",
-   "미국 내 4개 주 정부가 메타와 앤스로픽 등 주요 AI 기업들을 상대로 첨단 AI 모델 개발을 중단할 것을 요구하는 소송을 제기했다.",
+   "Meta's Alexandr Wang 'spices' things up with Dune-inspired Muse Video 2 launch",
+   "메타(Meta)가 알렉산드르 왕(Alexandr Wang)과 협력하여 영화 '듄'에서 영감을 받은 '뮤즈 비디오 2(Muse Video 2)'를 출시했다.",
    "Yahoo Finance",
-   "https://finance.yahoo.com/technology/ai/articles/four-states-sue-anthropic-meta-164424357.html?.tsrc=rss"
+   "https://finance.yahoo.com/video/metas-alexandr-wang-spices-things-up-with-dune-inspired-muse-video-2-launch-212305415.html?.tsrc=rss"
   ],
   [
    "알파벳 NASDAQ:GOOGL",
-   "$266.00 ▲1.31% · 12/16",
-   "★★★",
-   "EXCLUSIVE: Google to pay $1 billion, let schools opt out of AI mode in FTC settlement",
-   "구글(Google)이 연방거래위원회(FTC)와의 합의를 통해 10억 달러를 지불하고, 학교가 AI 모드를 선택적으로 거부할 수 있도록 허용하기로 했다.",
-   "Reuters",
-   "https://news.google.com/rss/articles/CBMirAFBVV95cUxQMTFXUjJ6Rk5iaE5mZURmWVdrNnZDMm14XzB1UDVwak11YUM2cXFpd1RiQ2tVMGNsay1VdThYSks0RU1xeWx2TVVGakxrQmhaQVFiNklfa1kyV1pXUWhVQmhmNVh0R1VoeVVUSDRSU3Nmb2I4aXg0WFA0c19KenVlMmZnOUtFN1g1VURBdFVudkV3cWdoeHFjVzZPLTdLdDVXMHBxaUxDQ1QwZjZK?oc=5"
+   "$279.92 ▲5.23% · 12/17",
+   "★★",
+   "Alphabet: Why Its Nearly 8% Preferred Dividend Is A Strong Buy (GOOGN) (GOOGM)",
+   "알파벳의 우선주가 약 8%에 달하는 배당 수익률을 제공하고 있어 강력한 매수 기회로 평가된다.",
+   "Seeking Alpha",
+   "https://news.google.com/rss/articles/CBMinAFBVV95cUxQUWFBMlRlYUtISktBVTBmWFFmc25CZzhVYWhoRWI3Z3VtbXBhZEJ1Z2RGdUFnekRwR3RPc3NUUXBucXVvQVR5dG9vdmZTeF9HUUVLN281Ti1zaF9wbmhENHJTR29OUlNHN3ViNUNSQzFIT0JsTUo0WHZNRGNSOGtuQm5CUW9pWF9wQVJ6TW1IOU1MbWtHbWNETDI5alA?oc=5"
   ],
   [
    "알파벳 NASDAQ:GOOGL",
-   "$266.00 ▲1.31% · 12/16",
-   "★★★",
-   "Google to Let Schools Opt Out of AI in Search Under FTC Deal",
-   "구글이 미국 연방거래위원회(FTC)와의 합의에 따라 학교들이 검색 서비스 내 AI 기능을 선택적으로 차단할 수 있도록 허용하기로 했다.",
-   "Bloomberg",
-   "https://news.google.com/rss/articles/CBMisAFBVV95cUxQd0FtRGxYSklZVmlFTlk3NmVxdkU3bTI2X1ZjYWQ4XzlSOFRhREVkQ3k5UTV5VU8xbUx0Z0tneWM1LS1wcVhmMzRPRzZJTnFTSDQydVo4c2VfRm1JeEE5NFRibjBnWGV5eURPU29qSVFzd1h4Y05QaV90QnZHSjNDQTgxbWJnVEdtQ3pBdmY5UjhUc2lPZlBmSHFxZ1RmcUdjZl9rUno4NkpVOGZ3R2RoTg?oc=5"
+   "$279.92 ▲5.23% · 12/17",
+   "★★",
+   "Alphabet (GOOGL) Stock Could Be Undervalued After $1 Billion FTC Settlement",
+   "알파벳이 10억 달러 규모의 FTC 합의를 마친 이후, 시장의 우려와 달리 주가가 저평가 상태에 놓여 있다는 분석이 제기되었다.",
+   "Yahoo Finance",
+   "https://news.google.com/rss/articles/CBMipgFBVV95cUxNT0t2ZjYxUkJQZ2lSYWJNTjltTWo1LUZSSENnU25BU0xHUzdPUy0xZDdVeFFZcm9kcVpmVjBBZVFJSndfTVhrLXZNQ2xUZnFKdHdpeXRudHpvb2M0UVFnaTJyNVJfbmc2d2V3YTB1MXd4cDdCenFtT25DX3FRWXFPdThpVkFfbU9PZW53Wl95aVlYdkY2ZzhUaUU3Mm9sRnRvd0FnV2FB?oc=5"
   ],
   [
    "코인베이스 NASDAQ:COIN",
-   "$86.57 ▼4.13% · 12/16",
+   "$92.87 ▲7.28% · 12/17",
    "★★",
-   "Coinbase Adds 11 BlackRock ETFs to Its Tokenized Stock Offering",
-   "코인베이스가 블랙록의 iShares ETF 11종을 자사 토큰화 주식 상품에 추가했다.",
+   "U.S. Commodities and Futures Contracts Investors and Traders Industry Revenue Forecast to Reach $17.82 Billion by 2033, Profiling StoneX, Coinbase, Circle & Other Key Players",
+   "미국 상품 및 선물 계약 시장의 매출 규모가 2033년까지 178억 2천만 달러에 이를 것으로 전망된다.",
    "Yahoo Finance",
-   "https://news.google.com/rss/articles/CBMinAFBVV95cUxOc2hZNkx1cWJXS19ucTV6eXZTS1B3b2FwTHFja1RSYWtuSjNqeVlYYU9qUm5HRmE5UnE0Z0Q1bkszcWxSSVJxMmJKZDBOSmI2ZGNFeGxiMHF6U2pRcEZQempRbG05SFdVRWFqR1FuSTNHNWN5RzBTdkV2ZnZoWU14RVhmMk5YZDdFTmJLcm92VXhZTWxHMmxqbXZlLUI?oc=5"
+   "https://finance.yahoo.com/markets/commodities/articles/u-commodities-futures-contracts-investors-164000102.html?.tsrc=rss"
   ],
   [
    "코인베이스 NASDAQ:COIN",
-   "$86.57 ▼4.13% · 12/16",
+   "$92.87 ▲7.28% · 12/17",
    "★",
-   "Cathie Wood Buys the Dip Again: ARK Adds $16M of Coinbase and Circle at One-Year Lows",
-   "캐시 우드가 이끄는 아크 인베스트먼트가 코인베이스 주가가 1년 내 최저치 수준으로 하락하자 약 1,600만 달러 규모의 추가 매수를 단행했다.",
+   "Coinbase lists 57 stock perpetual futures for US traders, adds seven abroad",
+   "코인베이스가 미국 내 거래자를 대상으로 57개의 주식 영구 선물 상품을 상장하고, 해외 시장에도 7개의 상품을 추가했다.",
    "Yahoo Finance",
-   "https://decrypt.co/385253/cathie-wood-buys-dip-again-ark-16m-coinbase-circle?.tsrc=rss"
+   "https://cryptonews.com/news/coinbase-stock-perpetual-futures-seven-stocks/?.tsrc=rss"
   ],
   [
    "어플라이드 옵토일렉트로닉스 NASDAQ:AAOI",
-   "$33.25 ▲4.82% · 12/16",
-   "★★",
-   "Applied Optoelectronics Is the Real Loser in Amazon’s Multibillion-Dollar Laser Deal With STMicro",
-   "아마존이 ST마이크로일렉트로닉스(STM)와 다년간의 레이저 칩 공급 계약을 체결하면서 ST마이크로 주가는 7% 상승했다.",
-   "Yahoo Finance",
-   "https://www.tikr.com/blog/applied-optoelectronics-is-the-real-loser-in-amazons-multibillion-dollar-laser-deal-with-stmicro?ref=yahoofinance&tlnk=yf-261216-h535w79j&.tsrc=rss"
-  ],
-  [
-   "어플라이드 옵토일렉트로닉스 NASDAQ:AAOI",
-   "$33.25 ▲4.82% · 12/16",
+   "$37.24 ▲12.00% · 12/17",
    "★",
-   "Could Applied Optoelectronics Actually Climb 42%? Or Is Piper Sandler Totally Wrong?",
-   "파이퍼 샌들러는 어플라이드 옵토일렉트로닉스(AAOI)에 대해 '비중 확대' 의견과 목표주가 45달러를 제시하며 42% 상승 가능성을 시사했다.",
+   "Applied Optoelectronics Sinks 10% in a Week: “How You Finance Growth Matters Just as Much as Underlying Demand”",
+   "어플라이드 옵토일렉트로닉스(AAOI) 주가가 지난주 10% 하락하며 시장 대비 부진한 흐름을 보였다.",
    "Yahoo Finance",
-   "https://www.tikr.com/blog/could-applied-optoelectronics-actually-climb-37-or-is-piper-sandler-totally-wrong?ref=yahoofinance&tlnk=yf-261216-2xq834f5&.tsrc=rss"
+   "https://www.tikr.com/blog/applied-optoelectronics-sinks-10-in-a-week-how-you-finance-growth-matters-just-as-much-as-underlying-demand?ref=yahoofinance&tlnk=yf-261217-v7mvg59x&.tsrc=rss"
   ],
   [
    "나비타스 NASDAQ:NVTS",
-   "$6.92 ▲3.59% · 12/16",
-   "★★",
-   "NVTS 8-K & SEC Filings",
-   "나비타스 세미컨덕터(NVTS)와 관련하여 8-K 및 SEC 공시가 제출되었다.",
-   "Yahoo Finance",
-   "https://news.google.com/rss/articles/CBMiekFVX3lxTE9OVGswMVhSNFdUOGRYbjBzblNDajNETUVoNDducDVzaHpfOXV1ckdLalVzUExCeGFiSjZfcE5EdkZ6bzBSOUJmcFEtSWRaSnhJblR3Z0NCbVl4S2RLR0lMMHZhVF84UXFMLVlhb3UxTWJqekhrS015Q09n?oc=5"
+   "$7.66 ▲10.69% · 12/17",
+   "★",
+   "Navitas Semiconductor advances 11% alongside broad market gains (NVTS)",
+   "나비타스 세미컨덕터(NVTS)의 주가가 시장 전반의 상승세에 힘입어 11%가량 급등했다.",
+   "Seeking Alpha",
+   "https://news.google.com/rss/articles/CBMirAFBVV95cUxPOE9zaDZvcWJjX2RaVFoweWgzd21FcDNVby1HSmllX0FGUGpOQ1dYd0tacm5Sc0RRN2c1TTBVZldDQTcyS1VNUW5VVU5vZXE1czFZd2padGJTa2l6ZEhmR1VTLThhMVd2eHpoaEFWU0kyc3NwYkU1WnBpeDR0SEpreHJadlZ3VG5UbHhCVU9tUjNXLVNCTmJfS0FnTW5XWkxyN1RJTnY0NC1uQVp6?oc=5"
   ],
   [
    "나비타스 NASDAQ:NVTS",
-   "$6.92 ▲3.59% · 12/16",
+   "$7.66 ▲10.69% · 12/17",
    "★",
-   "Navitas Stock Rises as Analysts Split on Its 800V Bet",
-   "나비타스 세미컨덕터(NVTS)가 800V 전력 반도체 시장 공략을 본격화하면서 주가가 상승세를 보이고 있다.",
+   "Navitas Semiconductor Has Lost 80% Since May. Could It Actually Climb 88%? Or Is Rosenblatt Totally Wrong?",
+   "나비타스 세미컨덕터는 지난 5월 고점 대비 주가가 80% 하락했으나, 로젠블랫 증권은 매수 의견을 유지하며 목표가를 13달러로 제시했다.",
    "Yahoo Finance",
-   "https://finance.yahoo.com/markets/stocks/articles/navitas-stock-rises-analysts-split-134915443.html?.tsrc=rss"
+   "https://news.google.com/rss/articles/CBMiogFBVV95cUxPWUVrclNMQkVJdmVHM1NvcHhTUDhZbk5lZ0c0a2NlWEhQallYa2VDZExFT0luMnNFYUtaMzJjZWRHOVpkRjVjNEY2QmdIdU04SnJ0ckZCbHRRTnlUcm5udTY4ZkpFbGk1bkh5aEZESldTQ0x2dFlibmdPSTMzMml1ZEJxYkhGYWlxWVhEUTVLLXU3eG9FYndmTl9pcWVUWjdzUmc?oc=5"
+  ],
+  [
+   "피겨 NASDAQ:FIGR",
+   "$26.80 ▲6.65% · 12/17",
+   "·",
+   "Taxes of Figure Technology Solutions, Inc. Class A – SWB:6M7",
+   "Figure Technology Solutions, Inc. Class A 주식의 세금 관련 정보가 공시되었다.",
+   "TradingView",
+   "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPNnNGNFY0RXRNVlBMVFJJdmRtU0NOS2xfNmItMndnWUpYeVdqcTJnSXZIUnpiT2J0LXlBOFRHQUZUVWFURW5TMU1aT1E5dXZ3eUUxR1B5MW1tbEhYeXY2WS05VV81MW5EejVFUGVrencwWVUyN0NEQmd1MGhHazlTaGFEaVM4NjRKZHhn?oc=5"
   ],
   [
    "로빈후드 NASDAQ:HOOD",
-   "$64.60 ▲1.05% · 12/16",
+   "$72.43 ▲12.12% · 12/17",
+   "★",
+   "Is Robinhood a bank now? What its new charter bid would — and wouldn't do — for your money.",
+   "로빈후드(Robinhood)가 새로운 은행 인가(charter)를 신청하며 금융 서비스 영역 확장을 모색하고 있다.",
+   "Yahoo Finance",
+   "https://news.google.com/rss/articles/CBMi2wFBVV95cUxPM0cyX3RYS3VYd3BoRnZYQnNQMkpxUU9PN2FTT1hqNTNJTWZjeGRIRTEyYWE0eUVzaHhvMmxqckdhanhGV0lKLUYwanZXTW42WWpJNGVlVXcxTDFBR2tmMG9BLU80UTlMcGlnQmo1Y3p3d2xZVUFZWG1YSnZQTVhxdndPRWFKYWdhYXBzc1VmdWJwaDBOaG9WMW9EXzgyYzNia3hUV2w3QkN4OGFTeWNEazVFeGZmakszeUdvdEhoc2h4eDBSaXFoaGVUSTA1WUI2WGNKTGM0WWhzY0k?oc=5"
+  ],
+  [
+   "로빈후드 NASDAQ:HOOD",
+   "$72.43 ▲12.12% · 12/17",
+   "★",
+   "ROBINHOOD MARKETS INC (HOOD.NE) holdings",
+   "로빈후드 마켓(Robinhood Markets Inc, HOOD.NE)의 보유 지분 현황에 관한 정보이다.",
+   "Yahoo Finance UK",
+   "https://news.google.com/rss/articles/CBMiYkFVX3lxTFBCVDkwMF95TmxyY1luVzMyeS1JaFlabHQtbzVNQk1yLUY4VXVNdEFWUE1GMGpzRl9TRUtzdm9EbWY4ZHdQR0VoaGFzYzlBREYzWlNwcV9pc3c2N3JYQURWRUVB?oc=5"
+  ],
+  [
+   "인텔 NASDAQ:INTC",
+   "$58.59 ▲9.21% · 12/17",
    "★★",
-   "Robinhood seeks US regulatory approval for national trust bank",
-   "로빈후드(Robinhood)가 미국 내 전국 단위 신탁 은행(National Trust Bank) 설립을 위해 규제 당국의 승인을 추진한다.",
-   "Reuters",
-   "https://news.google.com/rss/articles/CBMisAFBVV95cUxOX2ZxRDNocjlwZW9qVjdMb0k5RGxtNlgzYnRER0NCbTRwR3BfdGdscjZ3WGdHV1dTbDlGeXpEdzRoYTJRemtDZVhScmk2c3l3Y0lZZ1pPNnhQTkdlYW5kOEhaNnJ6UGh5OHpnMEdkSUtKcTAyX2U2d3R1YldyRENoN1ZSRjZrYkFSa1N4WjRrRjBWSm9OSU41ZVlYV016Um9temNKa21MOGJWREVOSFF4bA?oc=5"
-  ],
-  [
-   "로빈후드 NASDAQ:HOOD",
-   "$64.60 ▲1.05% · 12/16",
-   "★",
-   "HOOD vs COIN pair trade: valuation gap, setup, and timing risks",
-   "로빈후드(HOOD)와 코인베이스(COIN) 간의 페어 트레이딩 전략이 주목받고 있다.",
-   "Yahoo Finance",
-   "https://finance.yahoo.com/markets/stocks/articles/hood-vs-coin-pair-trade-210733226.html?.tsrc=rss"
+   "INTC Deadline Alert: SueWallSt Reminds Intel Corporation (INTC) Investors of Securities Class Action Deadline on January 12, 2027",
+   "SueWallSt가 인텔(INTC) 투자자들을 대상으로 2027년 1월 12일까지 증권 집단소송 참여를 위한 마감 기한을 상기시켰다.",
+   "PR Newswire",
+   "https://news.google.com/rss/articles/CBMijgJBVV95cUxOOTVudklHV3lzSlBFdm9Tb1JzVXdUUWsxOERpbF9VRkxtd0NmTGNMU3dMUkFtbjhIV2ZqeC1VYm8xa3JmWnJkNk1Pdm9qLW5kVTUtcFN3SUwtWThQRjFIVkNLai1CVzJDUkt1b1RRSVFNVVM2MGpMa0dUeVRLdHFyQ2ZyRC1jV0hEUUdldnZFblVlVjhHbDl3VDNValRpY3dZRlR3RGJOaE5wTmNJblFWM1ktWnlTcXJseDd2UGFMWEx3SVBrN3ZoLXFvZVdwMlpjWkdtaWZxbk9SSWFaSFhzY1BHVHU4bFctdjlqaUZaY0xUZmNJX3JDZnZXbVoyQkZfcDZYUVlCd0RQbWhsMWc?oc=5"
   ],
   [
    "인텔 NASDAQ:INTC",
-   "$53.65 ▲4.54% · 12/16",
-   "★",
-   "Intel Stocks Climb 3.52% With Chip Rally Though Export Readout Changes Little for It",
-   "인텔(Intel)의 주가가 칩 관련주 전반의 강세 흐름을 타고 3.52% 상승했다.",
+   "$58.59 ▲9.21% · 12/17",
+   "★★",
+   "Intel Climbs 6% on a Nikkei Report of a Toray Chip Packaging Deal, Despite Wells Fargo Cutting Its Price Target to $50",
+   "인텔이 일본 토레이(Toray)와 AI 칩 패키징 병목 현상을 해소하기 위한 맞춤형 본딩 장비 도입 계약을 체결했다는 니케이 보도에 힘입어 주가가 6% 상승했다.",
    "Yahoo Finance",
-   "https://finance.yahoo.com/markets/stocks/articles/intel-stocks-climb-3-52-165741596.html?.tsrc=rss"
-  ],
-  [
-   "인텔 NASDAQ:INTC",
-   "$53.65 ▲4.54% · 12/16",
-   "★",
-   "Assembly Vandalism: Sai Reviews Security, Orders Probe Into Intel Lapses",
-   "인텔 시설 내 발생한 기물 파손 사건과 관련하여 사이(Sai) 당국이 보안 체계를 재검토하고 인텔 측의 관리 소홀 여부에 대한 조사를 명령했다.",
-   "The Asian Age",
-   "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPR2FBQUVteWpibVBrNVh5dzlMQjlPRnFBb2pIRk5ZMU9Tc2VId0wtWEZHdy1WbTVIdWhkb09DZ3hSVHBxN2tVV1ZoVlZzVmszQWRFaENRRV9HYlBfNDVDWVJXY0pQLXVfWnA2bHhQcUR1MzR3X0NhdW1IZEdLakNFMmx3eGhYR2Y1ODlMZTlEUElJSEhnT0FGcW1mdkc1ZWhWYjVSNWprTmFySnRtQjVFd3VtX250TDRHZ3o40gHAAUFVX3lxTE5aNlVMem56am9CMmVRNFJmUnJPc3RnZFh4clNKVjc5SWZZaWM3cGkxSkQ2XzZEemxFNndSZTJzN0xaaHRmSzdDRXpEejV6RFJhazhhS21JVzctUVZRbkItLXEyLTg4RlRKRk1vODJ1M2JfakdJWU1MdzV3ejc5TmpFbjBYZFo5SVZtcFBoNktjakpvbkNuRVVZcldQdk9oSEVTY0VwN2xLRW1fc0xhTzAzMm1wTEdPaUstVDJTdlFPeA?oc=5"
+   "https://247wallst.com/investing/2026/12/17/intel-climbs-6-on-a-nikkei-report-of-a-toray-chip-packaging-deal-despite-wells-fargo-cutting-its-price-target-to-50/?.tsrc=rss"
   ]
  ],
  "note": "투자 참고용. 최종 판단은 본인 책임"
