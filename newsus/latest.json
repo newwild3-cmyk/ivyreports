@@ -2,21 +2,21 @@
  "bot": "news_us",
  "export_version": "1.0",
  "bot_version": "1.7.0",
- "asof": "2026-12-21 06:46",
- "edition": "2026-12-21",
+ "asof": "2026-12-22 06:47",
+ "edition": "2026-12-22",
  "run_location": "gh",
  "kpis": [
   [
    "후보 기사",
-   "214건"
+   "409건"
   ],
   [
    "게재 종목",
-   "9개"
+   "10개"
   ],
   [
    "게재 기사",
-   "15건"
+   "18건"
   ]
  ],
  "cols": [
@@ -30,138 +30,165 @@
  "rows": [
   [
    "테슬라 NASDAQ:TSLA",
-   "$393.33 ▲4.60% · 12/18",
+   "$391.54 ▼0.46% · 12/21",
    "★★",
-   "Tesla Stock Jumped 13% in a Week. At 432 Times Earnings, Time to Take Profits?",
-   "테슬라(TSLA) 주가가 최근 1주일간 12.6% 상승하며 12월 18일 393.33달러로 마감해 12월 4일 이후 최고치를 기록했다.",
-   "Yahoo Finance",
-   "https://news.google.com/rss/articles/CBMilgFBVV95cUxQZWNmaUtWZnBmTFRfMXFjbTJTeWRmU2Jmd1BueDd3T1FocTVXRmpHQWVMRTVvWXRMbFlyRnVTMFA2bkhkNURQSlRUTmVVV0o4TXFqd3h6dmFxeUdxT1NHS2JfRWtlQi0xVkxteTg5QUZMdnFWN1JvS1BUNG05clNaV0NoZjVuYkZ1NlBZZDQwb3hWRS1vYnc?oc=5"
+   "Let's See How Much Tesla Is Really Worth After The Failed SpaceX Merger (NASDAQ:TSLA)",
+   "테슬라와 스페이스X의 합병 무산 이후 테슬라의 기업 가치가 실제 어느 정도 수준인지에 대한 시장의 의구심이 제기되고 있다.",
+   "Seeking Alpha",
+   "https://news.google.com/rss/articles/CBMisAFBVV95cUxOZVd0Um1BY09YSEpQOWZkSC1qSlBBS1B6dXAtVWNEYzc3NktIMFRWNFNNME5FQld0UTV1WTY3cFhpcDhsZjZKNl9IZEE1Z29hVmdfeHZWNFUwSFgySTE3WERuWDNxd25qVXRCOWpyVERFOW5nVjR0VldHaFZfSUh1WWNjU0o4c2FoNXgzOWRBdE9PTDkxZGZqckxhUWV5SmxrZHRRR0pXMTR6a3FoQzZDWg?oc=5"
   ],
   [
    "테슬라 NASDAQ:TSLA",
-   "$393.33 ▲4.60% · 12/18",
+   "$391.54 ▼0.46% · 12/21",
    "★★",
-   "SpaceX-Tesla Merger Has a “Strong Likelihood” of Returning in 2027, per Gary Black. SpaceX Holders Would Foot the Bill",
-   "퓨처 펀드의 게리 블랙은 테슬라와 스페이스X의 합병 논의가 2027년에 재개될 가능성이 높다고 전망했다.",
-   "Yahoo Finance",
-   "https://www.tikr.com/blog/spacex-tesla-merger-has-a-strong-likelihood-of-returning-in-2027-per-gary-black-spacex-holders-would-foot-the-bill?ref=yahoofinance&tlnk=yf-261220-vjh5fwhr&.tsrc=rss"
+   "Tesla’s Cybercab deal is so bad, even a Tesla club president hesitated",
+   "테슬라의 사이버캡(Cybercab) 사업 모델에 대해 테슬라 클럽 회장조차 우려를 표할 정도로 부정적인 평가가 나오고 있다.",
+   "Electrek",
+   "https://news.google.com/rss/articles/CBMigwFBVV95cUxOb0U3VnFJWGJQRWpSUTU1cTB1ckhyZVFsX0FsMUhtRHlZUnlzSm9VMExYbklkeFY3WkRobkp2QVJaY0V5aktVLWNidWoyWUV5OHZsZ29lb2lNWGNIRjdiWTNyTGRvS3FlbldDNEpFai1GaWZTRldMNHpuU1NZV0ktLW1Ndw?oc=5"
   ],
   [
    "서클 NYSE:CRCL",
-   "$45.58 ▲1.60% · 12/18",
+   "$46.18 ▲1.32% · 12/21",
    "★",
-   "Circle Internet Group (CRCL) Could Be 48% Undervalued After Palantir Quicknode Partnership",
-   "서클 인터넷 그룹이 팔란티어 퀵노드와의 파트너십을 체결하며 기업 가치가 48% 저평가되었을 가능성이 제기되었다.",
-   "Yahoo Finance",
-   "https://finance.yahoo.com/markets/stocks/articles/circle-internet-group-crcl-could-160825200.html?.tsrc=rss"
+   "Circle USDC margin for crypto futures",
+   "서클(Circle)이 자사의 스테이블코인인 USDC를 암호화폐 선물 거래의 증거금으로 활용할 수 있도록 지원한다.",
+   "Startup Fortune",
+   "https://news.google.com/rss/articles/CBMieEFVX3lxTE56c0RYWEw2MVh1dWFoWUVDR29peEoxYWdfcHBEaVUzaTJUODRhVkd3WGsyZm1CNE9KRFVnNnlvVXNPWGV4T21TNTZHNWdMbXZfdXBGQ1BDNll5MnNZRll3ZnVLTW01cGpDeTVGSVNFSU5LeksxdFRGUA?oc=5"
   ],
   [
    "서클 NYSE:CRCL",
-   "$45.58 ▲1.60% · 12/18",
+   "$46.18 ▲1.32% · 12/21",
    "★",
-   "Circle Internet Group (CRCL) Becomes First Design Partner In Digital Asset Audit Push",
-   "서클 인터넷 그룹이 디지털 자산 감사 추진을 위한 첫 번째 디자인 파트너로 선정되었다.",
+   "RBI pilots cross-border payments using USDC",
+   "인도 중앙은행(RBI)이 USDC를 활용한 국가 간 결제 시스템 시범 운영을 시작했다.",
    "Yahoo Finance",
-   "https://news.google.com/rss/articles/CBMioAFBVV95cUxNczNiaGg5Rk1GNm1ib2d1MWRuWEEtbDZSSDhXdFRMU1Z1WWhfekxwNmhka1k0STRHZ2Z5bk9YMWdJNk02VUU2UWlySUQwQV9Eb2F0aW5KOWgxU21Ia3ZDMnBodGYzR1hRZ01McEQxby01TDd1d2I2dDNlOEhjN0FQSGNUWkNPVDlocmdhRGlGZkc5YllYTFlJQ3RCOHdPdnB4?oc=5"
+   "https://news.google.com/rss/articles/CBMihAFBVV95cUxNZXlxSWt3ZTMwMVBncUtySFVDRmh6UFZoYTF3MU5DMVNRNHlpbExfR1c1TkZtNjEwd0FORS1tVWVUMkxsc0owS3NXMi1jVzM3RjlEVUxMYkR3LUM3S3Z5MHdxYWdTQUxtbVJ6elhNYTBkVWg2SFlOVDJEaEZGdzdlbk5uLUg?oc=5"
   ],
   [
    "더치 브로스 NYSE:BROS",
-   "$33.29 ▲2.40% · 12/18",
+   "$32.97 ▼0.96% · 12/21",
    "·",
-   "Dutch Bros opened 137 coffee shops and counting in 2026 — and wants to open 250 more next year",
-   "더치 브로스(Dutch Bros)가 2026년에 137개의 커피 매장을 신규 오픈했으며, 내년에는 250개의 매장을 추가로 확장할 계획이다.",
-   "NewsBreak: Local News & Alerts",
-   "https://news.google.com/rss/articles/CBMi8AFBVV95cUxPSkJMTXhub0xMc1h4MmprbkNYYXg0RnJrVTBmcTQwT1pxQnd2S09pVC1NLUV5Uml6U2h2RExncXFENV9jNWhhYjI5UVBKZDJ1Z2hHN2FnMnVnYWVLdUxPZW91V3hBRWhyTTNCaEVHSGFpLXltUkZKUXprajFqOTVOME5hOHJLcVRDUnc4d1FScHZsVFpVVG5YcXVEZjBwSlF0QmxYMjIwLWNUU09kLXVJQ0JIQWEzdl9CTjNzU3hvM0ZiZFVxQWc1VElXNXptTENScFZpdDJMUDViWEtNdkE1bE9qY2lUQmg3SlRzUVFROUY?oc=5"
+   "Costco, Trader Joe's, Dutch Bros: Popular Chains Eye IL Expansion In 2027",
+   "더치 브로스(Dutch Bros)를 포함한 주요 유통 및 외식 체인들이 2027년 일리노이주 시장 확장을 계획하고 있다.",
+   "Patch",
+   "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPMWs3MURTdEplYmlRcElRczlEZGJlT0o0MXlWSWl0R2RYWGFfUjM3RzVKaFltVlBqcy04MC1CdjhkNDNpR3l4bngyWnIyMkRBdm53SFdrZS1qaTVxNTFxS2JvTk9sVU5pV0dOeVQyajItNVZ1cUEwNEQ5bDgzSDlWZEhsYnk4Z1ZLY3h1VUtfSVZBXzVmNTljRE9FZ085NDZ1a1dOelVqM1ZrZ9IBvwFBVV95cUxNRFpNRDNSaERReDRiWlN1ckhMVEplWjlya0E2SEhiejdYRDNKdWRZNmkweFVfMVpKMEk2VnkxX2RvZ3pLOURObTFraVFxYVA5b1lrZ2RGY21MVVh1bzFQekx5QUlLVnhNQzJtckZleXdKaE1LZ1l4VFhuUktJN21xQ0RaOHgxSGpCR1ZoVTVUa0puWEdOYmJzQUVQSHRGenF4dUNLMWdwRXF2OGI5LTE5a0RnRFVJYk0xUVYwbVcyQQ?oc=5"
   ],
   [
    "메타 NASDAQ:META",
-   "$712.46 ▲1.23% · 12/18",
-   "★★",
-   "From Mark Zuckerberg's $25 million to Elon Musk's $4.8 million: What it costs to protect tech's biggest CEOs",
-   "메타의 마크 저커버그와 테슬라의 일론 머스크 등 주요 기술 기업 CEO들의 신변 보호를 위해 연간 수백만 달러 규모의 막대한 비용이 지출되고 있다.",
-   "Fortune",
-   "https://news.google.com/rss/articles/CBMigwFBVV95cUxNVjlsMVhZUEtQVmdsNDhDejl5YTlzMTlhcndYdVRlWmNmcHBUakZzcXhSTW1SQXdnMnA4N2ZjSVRnNU9SX3BUVFBZNmlqWjBCSk9Ka2sxeVNkWkxDTnJZMFRYR3JPVWxlc0J6Z2RSVVhaLUpuejN4VkR1REctMnNXVlJpWQ?oc=5"
+   "$722.49 ▲1.41% · 12/21",
+   "★",
+   "Scott Galloway Says Data Center Crackdown Could Favor Microsoft, Meta Over OpenAI, Anthropic",
+   "스콧 갤러웨이 뉴욕대 교수는 데이터 센터 규제가 강화될 경우 마이크로소프트와 메타가 오픈AI나 앤스로픽보다 유리한 위치를 점할 것으로 전망했다.",
+   "Yahoo Finance",
+   "https://www.benzinga.com/markets/prediction-markets/26/12/64361938/data-center-curbs-microsoft-meta?utm_source=yahooFinance&utm_campaign=partner_feed&utm_medium=referral&.tsrc=rss"
   ],
   [
    "메타 NASDAQ:META",
-   "$712.46 ▲1.23% · 12/18",
+   "$722.49 ▲1.41% · 12/21",
+   "★",
+   "OpenAI's Skydive and Meta's Muse Charm Prove AI's Business Model Is Still a Work in Progress",
+   "오픈AI의 스카이다이브와 메타의 뮤즈 팜 프로젝트는 AI 기술의 비즈니스 모델이 여전히 발전 과정에 있음을 시사한다.",
+   "Yahoo Finance",
+   "https://www.fool.com/investing/2026/12/21/openai-s-skydive-and-meta-s-muse-charm-prove-ai-s-business-model-is-still-a-work-in-progress/?.tsrc=rss"
+  ],
+  [
+   "알파벳 NASDAQ:GOOGL",
+   "$290.16 ▲2.72% · 12/21",
    "★★",
-   "Meta Power Deal Might Change The Case For Investing In Vistra (VST)",
-   "메타의 전력 공급 계약이 비스트라(Vistra)의 투자 가치에 미칠 잠재적 영향이 주목받고 있다.",
+   "Sundar Pichai's Alphabet Just Got Hit With a $1 Billion FTC Penalty. Should Shareholders Be Worried?",
+   "알파벳(GOOGL)이 미국 연방거래위원회(FTC)로부터 10억 달러 규모의 과징금을 부과받았다.",
    "Yahoo Finance",
-   "https://finance.yahoo.com/energy/articles/meta-power-deal-might-change-041241881.html?.tsrc=rss"
+   "https://news.google.com/rss/articles/CBMingFBVV95cUxNTkE2NXNlMmcxMUxKb2llXzQtN0llR01RYzFYVUNsZEhnd1cxRmxVUWp2Y1NpMkFHWllMQzVvVzlWdVVMb2IzUDRmamdsdHhoTWROc0VON01fSzFhenlSXzdBSi04aUhGSXR2YTRYWlVaelItZGhVWnVmZW5rNnFycjVCV05qNEF6N25ldXhzcEE0NzRIQ1hZajBNbnIydw?oc=5"
   ],
   [
    "알파벳 NASDAQ:GOOGL",
-   "$282.49 ▲0.92% · 12/18",
+   "$290.16 ▲2.72% · 12/21",
    "★",
-   "What the Google–New York Times AI deal means for journalism",
-   "구글과 뉴욕타임스 간의 AI 관련 계약이 향후 저널리즘 산업과 뉴스 콘텐츠 생태계에 미칠 영향에 대한 논의가 이어지고 있다.",
-   "Latest news from Azerbaijan",
-   "https://news.google.com/rss/articles/CBMihwFBVV95cUxPM2RnX2dtQnpERXdGNUV4WXNBSzY5YWNMYVBPTXJvVVp2UVNfNjNBZldRY1FSbDBiWHVUR3pfQXh0ZkE5b0hQRWxYemhxWWdPSV9KeUY1WVl6S29DWkVZMXpNQlh0SXVsWVJxSnhpZlhaZ2JkUVdsVEg4YnhqZGxqZnV6U1premM?oc=5"
-  ],
-  [
-   "알파벳 NASDAQ:GOOGL",
-   "$282.49 ▲0.92% · 12/18",
-   "★",
-   "He studied AI’s inner mind at Google. He wants the world to know what he’s seeing.",
-   "구글에서 AI의 내부 작동 원리를 연구했던 전직 연구원이 자신이 목격한 AI 기술의 실체와 위험성에 대해 대중에게 알리려는 움직임을 보이고 있다.",
-   "The Washington Post",
-   "https://news.google.com/rss/articles/CBMitAFBVV95cUxOV0hkaG4zRndWRTExR2dxaTEwd2lTejMzc0c2dlZTVTk4UGhvN1ZVaER4UTg0VXBXLTJDcHpQWEVWYWhOLWVtWk94dFFKQXNLd3pvSGh1SFlHN1V3MlBMcEo5dFpYNUNzSHJINktac0xLNG1PYnFnYW1VLUJPVkFxZ3dnV3FsRVp1TVc3WmdIQkZXY0RYRVgtbnAzRU9KQXU4RU8tR29kbHNSVVhrV2ppWVFzU3Q?oc=5"
+   "Google blames ‘editorial lapse’ for deleted blog post on AI search and traffic declines",
+   "구글이 AI 검색과 트래픽 감소를 다룬 블로그 게시물을 삭제한 것에 대해 편집상의 실수라고 해명했다.",
+   "TechCrunch",
+   "https://news.google.com/rss/articles/CBMivAFBVV95cUxQVE5zcmhubFVVNzRFazdOSG9KSEJVbkRRNzk5U0w1ajJFX003a1hDM3E4ejM5Qkl6UmdsYmFqdFFRaE8zUTROYnIyTVdObEZ3RTRwbk5rOFdkWGVhdjVOOFdxTDNoNEJFUnhoYTRya0ZIMXlBd2gtT2duUGlscnlJX0hITmJsY2V2S3BITXlaY1ItbWVBS0pOSGNfWVFOYVY0d2laVWtGdVo3bElxTGluUU9LRnY2TkVxNksxUQ?oc=5"
   ],
   [
    "코인베이스 NASDAQ:COIN",
-   "$93.67 ▲0.86% · 12/18",
-   "★",
-   "BitGo Beats Coinbase, Keeper of BlackRock's Bitcoin, by 0.8 Points",
-   "암호화폐 커스터디 업체 비트고(BitGo)가 비인크립토 라이브 인덱스(BeInCrypto Live Index) 기준 21개 업체 중 코인베이스를 0.8포인트 차이로 앞서며 1위를 차지했다.",
+   "$96.83 ▲3.37% · 12/21",
+   "★★",
+   "Coinbase CEO believes speculative phase for crypto, bitcoin, DeFi is finally over",
+   "Coinbase의 CEO 브라이언 암스트롱이 암호화폐 시장의 투기적 시대가 끝났다고 선언했다.",
    "Yahoo Finance",
-   "https://news.google.com/rss/articles/CBMipgFBVV95cUxPejNRV0RQdy1BcDZKRERjSHgxdkloR2pmT01QejhqRjJ3RGs1M2pFeGExT1lIeVJSUGFvQTIxZ1pzOFlvdV9xRldvT1ZyUmVXTm1kSDNJWXRJTUpiX0lDQldEZUlIMy1hS3pjYzRMZEphdkI4YTdCZFdFSnRIS3RDVGNSOFFyMjE5V3dKMUFzWVZNUUJnblpyS0lXRDFrWWJOZmZhelhB?oc=5"
+   "https://news.google.com/rss/articles/CBMijwFBVV95cUxOcExmU0V3ODh2T0ZvWGtVNHVZTEpEQVI2dFpPcHNrZG1WNy1hWHJGUEY2bDVBNUdxNTFVR083MWR3alJac0JEenBkTkVUTk9adXBrUXU2LXpQc3JfWlhLbkNDd1RwUTNxa2pwdlVoek1rblZkYlY1V2RsaUxHb21mcVNZcUR4OEVuS1lCU2Rvdw?oc=5"
   ],
   [
-   "코인베이스 NASDAQ:COIN",
-   "$93.67 ▲0.86% · 12/18",
+   "나비타스 NASDAQ:NVTS",
+   "$7.82 ▼3.34% · 12/21",
+   "★★",
+   "Navitas Commits Up to $100 Million to a Texas Fab. Its Quarterly Revenue Is $14 Million",
+   "나비타스 세미컨덕터(NVTS)가 X-FAB의 텍사스 공장 내 실리콘 카바이드 생산 능력 확대를 위해 2028년까지 최대 1억 달러를 선지급하기로 합의했다.",
+   "Yahoo Finance",
+   "https://www.tikr.com/blog/navitas-commits-up-to-100-million-to-a-texas-fab-its-quarterly-revenue-is-14-million?ref=yahoofinance&tlnk=yf-261221-h42pr324&.tsrc=rss"
+  ],
+  [
+   "나비타스 NASDAQ:NVTS",
+   "$7.82 ▼3.34% · 12/21",
    "★",
-   "Nvidia, Micron, Broadcom, Coinbase, AeroVironment, and More Stocks That Explain Today’s Market",
-   "엔비디아, 마이크론, 브로드컴, 코인베이스, 에어로바이런먼트 등 주요 종목들이 금일 시장의 흐름을 주도하며 투자자들의 주목을 받고 있다.",
-   "Barron's",
-   "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBGOEQyRmZDUDlCbjJTQWc1S2t5Ym90a2pQZXNfRVJVNXkzWXdoZEtTTko4cEY5MURsbDUwTC1JazdYUWRwYTNCb19rRVFRNjB6RldabkVkZ1BIUlpjME0wM2pTNkU?oc=5"
+   "Weekly Recap: Navitas plans X-FAB expansion and forecasts revenue above consensus",
+   "나비타스 세미컨덕터는 X-FAB과의 생산 시설 확장 계획을 발표했으며, 향후 매출이 시장 컨센서스를 상회할 것으로 전망했다.",
+   "TradingView",
+   "https://news.google.com/rss/articles/CBMi2gFBVV95cUxQYVFHWkRnRXZXWFFTMFpqVHRmSXdrQnh5Uk5zdmNNOU5YM3hIZk91UUpZMjFTRTYxMkRaTHJNVkFHZlpyQjFLdlI4WmNwYmRfaVlfOUt6V0I4VkprdG91OGU2Z3RlRWRZQWlmMUNVUnFnMUxYTnpIcjJma1RsejhTcTJ3R19nLTZPb29hWUFZUk9XMGpCWkQyWTVuYVpHbWc4ejcwMlFlbXpqRzNfaEVUb3RVaGJnQ0VIODJBQXRpSEZOcndLMFdZSGlpUWRHSkJGRTRHZlBVMzY0UQ?oc=5"
   ],
   [
-   "어플라이드 옵토일렉트로닉스 NASDAQ:AAOI",
-   "$35.40 ▼4.94% · 12/18",
-   "·",
-   "AAOI Breaks Below $45.63 Support",
-   "어플라이드 옵토일렉트로닉스(AAOI)의 주가가 기술적 지지선인 45.63달러 아래로 하락하며 약세를 보였다.",
-   "Stock Traders Daily",
-   "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPRUlNY3d6anJ0STlfbVVwcXlyV0c1enlEOGhtUkJzbzJ6TGxaNWd3WnFZRnRNbWpWYklDQUI2YkJmZ1FxTEpuMVBQdWtLTDF3bUx6R3pVMkFvY21xbEJGbFNENUVCdU54UTBKMlZ3bmM0MUxieTgtSlZEM3NhU0xBVDNVWnphVHp5VG5TLVpxM2Q2UGYyWEFGV2c1dmhpMUN3LTN4WFkzYUJUSmFIaW56RWZxTDBwMzFBVTJoSXhrR1pZUQ?oc=5"
+   "피겨 NASDAQ:FIGR",
+   "$26.06 ▼1.85% · 12/21",
+   "★★",
+   "Figure Technology taps Pagaya to fill CFO role; reaffirms Q4 guidance (FIGR)",
+   "피규어 테크놀로지(Figure Technology)가 파가야(Pagaya) 출신의 에반겔로스 페로스(Evangelos Perros)를 신임 CFO로 선임하고 4분기 실적 가이던스를 재확인했다.",
+   "Seeking Alpha",
+   "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQYjNEbU03UUFmUlJJbFFVU0ViUE9CcmNWbHJoVXlBVkdLMmFGU3M1WFBySlZfcVNKbWFsS2xLYmVpOUwwMnNGMFZ3TXpBeG5lQmtiaWpFdUFBbjF3eUJoSFdlRjdJcFpnTXlrTy0xdU5nQ1AzSVByV3IzOHItVWxFQk44MjBjNTVUWTBYQjEzbHgtcy1MRExxYkc2LUlpTlhyNllqZ1JjdlZCUQ?oc=5"
+  ],
+  [
+   "피겨 NASDAQ:FIGR",
+   "$26.06 ▼1.85% · 12/21",
+   "★",
+   "$Figure Technology Solutions (FIGR.US)$ - big new hire + 8k re-affirms Q4 guidance >Hires Pagaya executive Evangelos Perros as CFO. Helped guide PGY to GAAP profitability before leaving in June. Previous Apollo & JPM. >Affirmed Q4 guidance including",
+   "Figure Technology Solutions(FIGR)가 Pagaya 출신의 Evangelos Perros를 신임 CFO로 영입했다.",
+   "Moomoo",
+   "https://news.google.com/rss/articles/CBMijgNBVV95cUxPM2VYQ0RKZG54N2pESFJCZUtNbW5DOFBHS0cwSURwbVJCOG1qME9uNVlLY3ZiOXAySzYtNWlLT054ZGtwalRoeEJNY2NQX3haYmFfUXhVQU1OQ1M4ZVo4YldPTUxsV2k3UTh6MEJMUDJhUkpwS1lYYUtpQi0tbG5rRTVZUWFqbWZGV3BhQk82OURNN2dfLVh1bkhicTVvSk9wWVdjTHdwcGlYSzNBRGZxUVBydHI3WEVNNDNZc1dTUEdkUlFyejg1QmFZb1hxOGZKQ0NkZktxN2VQSy1TeDdLNF9mR3VISWpKX3h5ZHNMREdjRkhmQ05FdlJnV2wzQlVBR091bE1IbTZvSUZnaV95bnc3bkZDVDNVa2h3al9LS2hoTEpaS3M4VHhPX0NTTV80bkp2Sk9DcmVhRjNUWnhVRlhnczBsbzNtU0dJWm9nQ040Z1ctWkZBMzBYSlFldDNSdUNLcWR5Z1AwbTR1cmsySXdfaHVkQ3ZGZlBxc1V5RjhoVjB2emlhdzM0NHVBZw?oc=5"
   ],
   [
    "로빈후드 NASDAQ:HOOD",
-   "$73.14 ▲0.98% · 12/18",
-   "★",
-   "Robinhood Applied to Become a National Trust Bank to Expand Crypto Custody Services. Here’s What to Know.",
-   "로빈후드가 암호화폐 커스터디 서비스 확장을 위해 미국 통화감독청(OCC)에 국가 신탁 은행(National Trust Bank) 인가를 신청했다.",
+   "$75.05 ▲2.61% · 12/21",
+   "★★",
+   "Robinhood CEO Tenev calls Trump accounts the 'new American Dream'",
+   "로빈후드의 블라디미르 테네프 CEO가 도널드 트럼프 전 대통령과 관련된 계좌들을 '새로운 아메리칸 드림'으로 지칭하며 주목받고 있다.",
    "Yahoo Finance",
-   "https://www.barchart.com/story/news/9371645/robinhood-applied-to-become-a-national-trust-bank-to-expand-crypto-custody-services-heres-what-to-know?.tsrc=rss"
+   "https://news.google.com/rss/articles/CBMirwFBVV95cUxQWXNFMEV6Tlk4dVpSUUpydl9nd2NCODBpRnNEZkF0VUJNVGMtckdYZHZ6dUFLWlcwcWJNbWRzWmxFUl9iMlpXQXB2S05DV0hmbE16QVVZSURfUEVhelNsSDlnOW1jb251ei1uMExSVERNRXN4ckRIZnNZRGpEMDJ5NkZoRjVRc19MMzk2bFpTa3lRQlVhN0xXMWxHV29uUnRMazNub0hpd3czQzRXVk5B?oc=5"
   ],
   [
-   "인텔 NASDAQ:INTC",
-   "$58.80 ▲0.36% · 12/18",
+   "로빈후드 NASDAQ:HOOD",
+   "$75.05 ▲2.61% · 12/21",
    "★",
-   "Intel CEO: One Customer Committed Almost $2.2B to Its AI GPU",
-   "인텔(Intel)의 CEO가 자사의 AI GPU 제품에 대해 한 고객으로부터 약 22억 달러 규모의 주문을 확보했다고 밝혔다.",
+   "Robinhood CEO Tenev Sold $221M of HOOD; Same Shares Now $146M",
+   "로빈후드(HOOD)의 블라드 테네프 CEO가 보유 지분을 매각하며 2억 2,100만 달러를 현금화했으나, 현재 해당 주식의 가치는 1억 4,600만 달러 수준으로 하락했다.",
    "FourWeekMBA",
-   "https://news.google.com/rss/articles/CBMijwFBVV95cUxQM3lPUF9hUGtldzdJaXhYUTJidW1KTzhfM0NGb3VXd29Nb2kwak1kN1hZd0c2YmdFQzM4eUFzSGZpUUpSTUNJRElyOThYY2RzUjdnYzU1dnZlUmdWeTZUU0NMM1VMNUVxaTVRRWpnR0VOdkF1c3l2NG1kMmFHQk03NnVDWlpORk96SXQxdldkUQ?oc=5"
+   "https://news.google.com/rss/articles/CBMijwFBVV95cUxOYS00ckNoRTFKTUtoVy1GaGRxSmV4MlZUcnltWGQ0OXQ0b2ptMzJqelJMN0o1TU5qV3lLclNuQXRIWko2NEl2WFFhTVhIMGpzalJvcDIxdm4za0Z3eXJ5OVJ5TUhFV1ZYTkZTb0lnOWFVTjRleXFfYUozcU5VV3NfLXJ2QjNLU3FfT1F2R2szcw?oc=5"
   ],
   [
    "인텔 NASDAQ:INTC",
-   "$58.80 ▲0.36% · 12/18",
-   "★",
-   "Intel GPU D270 specs release date",
-   "인텔의 GPU 신제품인 D270의 사양과 출시 일정에 대한 정보가 공개되었다.",
-   "Startup Fortune",
-   "https://news.google.com/rss/articles/CBMic0FVX3lxTE5KZk92a3gtMlByeE1DM3JNV05CQ0ZuX1hvWHN0WC0tbWpodTdLQ0RxUjFxNWJmSkVQcFgtQnk3NEhwQ0M3NUFKbXJPaHktZXktMUVXQXZwVHI2dVA1YmpoWVQ3Tlpic0ZUMjk4ekxaSVppMTQ?oc=5"
+   "$59.20 ▲0.68% · 12/21",
+   "★★★",
+   "Intel (INTC) Faces Expanded Class Period in Pending Securities Lawsuit",
+   "인텔(INTC)을 대상으로 진행 중인 증권 집단소송의 클래스 기간(Class Period)이 확대되었다.",
+   "GlobeNewswire",
+   "https://news.google.com/rss/articles/CBMi3AFBVV95cUxNMmdEeWIzajhiX2xoSkpvR0F1SE5tRUZOV2lVekJ4d1pjR1hlUUxLd3JQRUVpS0pOdVdZMEVSS2tZZTc2Tkc0b045aHpWWlIzODVoc2FUTTctWXYwMkNObDV3YzdibnZpZVZuWlg5b1NxdzRHZEpkSWc1TXp2N0J2NnJtZHUtSGRveE1nbkhhOTduUmJCSzcwWHBRV1IwRnBlVFJSLWg5R3JBRnF6d1FnVEg3QzdXWmlVQXZJVmVEY3BoSjV6UDY4YUxiYV9lYVhYSTd1T3pVYzY1U09T?oc=5"
+  ],
+  [
+   "인텔 NASDAQ:INTC",
+   "$59.20 ▲0.68% · 12/21",
+   "★★",
+   "What Does Intel (INTC) Need To Prove After Its Lawsuit And Fab 28 Disruption?",
+   "인텔(INTC)은 최근 증권 집단소송과 Fab 28 공장의 운영 차질 문제로 인해 경영상 불확실성에 직면해 있다.",
+   "Yahoo Finance",
+   "https://news.google.com/rss/articles/CBMimgFBVV95cUxNcEJaMC1ZOElDMVBPU3lkd2xaNDFFVjc5SUJTVlc3NXQwWTI4a3EydTMyZVYzQVE0bnBHT2tIanBHd2d5Vy1uTkNqQ3lCLWZkMFlqeHBoNWI1bEdVOEFob21wYVdmVk51N2NWa3U0OWk5YlhlTUw1VUx0RnVKaTQxQ0ZjYjZmTTNtUVhMb19tWTZSNmNDRXMzMTV3?oc=5"
   ]
  ],
  "note": "투자 참고용. 최종 판단은 본인 책임"
