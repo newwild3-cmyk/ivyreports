@@ -2,21 +2,21 @@
  "bot": "news_us",
  "export_version": "1.0",
  "bot_version": "1.7.0",
- "asof": "2026-12-23 06:47",
- "edition": "2026-12-23",
+ "asof": "2026-12-24 09:26",
+ "edition": "2026-12-24",
  "run_location": "gh",
  "kpis": [
   [
    "후보 기사",
-   "447건"
+   "573건"
   ],
   [
    "게재 종목",
-   "11개"
+   "14개"
   ],
   [
    "게재 기사",
-   "21건"
+   "26건"
   ]
  ],
  "cols": [
@@ -30,192 +30,237 @@
  "rows": [
   [
    "테슬라 NASDAQ:TSLA",
-   "$392.16 ▲0.16% · 12/22",
+   "$394.02 ▲0.63% · 12/23",
    "★★",
-   "Morgan Stanley’s 2027 Outlook: What’s Next for SpaceX and Tesla?",
-   "모건스탠리가 2027년 전망을 통해 테슬라와 스페이스X의 향후 사업 방향성을 분석했다.",
+   "Tesla buyers face surprising shift in year-end deals",
+   "",
    "Yahoo Finance",
-   "https://finance.yahoo.com/technology/articles/morgan-stanley-2027-outlook-next-193244986.html?.tsrc=rss"
+   "https://news.google.com/rss/articles/CBMikwFBVV95cUxQYXZJTEdkWTZseXRmQ2tmd3dNYkVrOTUycGcxVWVqa2JRNTB5Y0VaXzNHY2R5NXI1Skt1VWFscHhHaXNVaF8zUno0aDdMem1pV1VrcTh2M3dwZVZnZkhaSTZzUUtaRGlySHBBSjlySldua2d4cFp4Yy1TdzBXYUVueWV1M2ZFU2FjR3c2TDZNVVotaEk?oc=5"
   ],
   [
    "테슬라 NASDAQ:TSLA",
-   "$392.16 ▲0.16% · 12/22",
+   "$394.02 ▲0.63% · 12/23",
    "★★",
-   "Robotaxi Market Forecast to Grow from $0.7 Billion (2025) to $40 Billion by 2030, Profiling Tesla, Waymo, Baidu & 2 Other Key Players",
-   "로보택시 시장 규모가 2025년 7억 달러에서 2030년 400억 달러까지 급성장할 것으로 전망된다.",
+   "Elon Musk’s Tesla delivers first Cybercab to private customer, hitting major milestone despite probe",
+   "",
    "Yahoo Finance",
-   "https://finance.yahoo.com/technology/articles/robotaxi-market-forecast-grow-0-162200860.html?.tsrc=rss"
+   "https://nypost.com/2026/12/23/business/elon-musks-tesla-delivers-first-cybercab-to-private-customer-in-major-milestone/?.tsrc=rss"
   ],
   [
    "서클 NYSE:CRCL",
-   "$46.59 ▲0.89% · 12/22",
+   "$46.82 ▲1.39% · 12/23",
    "★★",
-   "Circle's (CRCL) $300M Variational deal targets booming perpetual futures market",
-   "서클(Circle)이 베리에이셔널(Variational)과 3억 달러 규모의 전략적 제휴를 체결하고 급성장하는 영구 선물 시장 공략에 나섰다.",
-   "CoinDesk",
-   "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNeHhjVXp3emVSM2dxOURlOF9COEVMeEFza09lNXVqUGhZeTNyUzE5UmpxMTYwc2h5NGNvWXZtNTRna3l5MXdOZXhLWnhCSzJhWnR4MUx1M2RnY3pONmRmNTRnYmJ5bk1CWGZDOHUzNXh0dndOc3doOHA1WU9RMDlhZXRyaVVyQlhta2tBT3NaLTFla0xWTDN6UGZLSTZneTlMajdqelIxZTUyb2lOdGVyRDM1UHYwQlBqV1RGQ0xpYU40ZGF3ZE5iX1dreEZPMERTZldheTFn?oc=5"
+   "Circle Internet Group (CRCL) Backs $300 Million Arc Deal With Omni Migration",
+   "",
+   "Yahoo Finance",
+   ""
   ],
   [
    "서클 NYSE:CRCL",
-   "$46.59 ▲0.89% · 12/22",
+   "$46.82 ▲1.39% · 12/23",
    "★",
-   "Circle Commits $300M to Variational and Moves Omni to Arc",
-   "서클은 베리에이셔널의 시리즈 B에 1억 달러를 투자하고, 기관용 거래 플랫폼 구축을 위한 합작법인에 2억 달러를 추가 투입한다.",
-   "Yahoo Finance",
-   "https://news.google.com/rss/articles/CBMipAFBVV95cUxQMWFlNXU1aUpGSDJiMk5aQ2g1X0ViRHJPNlZDYkxGWmN3WmpGUTRfQ3B0MFdzV2RTRnBtbE0zZ3BEblktNDdJNmpENThjZ3RjejE0akJlaUladmZlRVZydDN0eGt0bHY4YWVENjRCS0ZTYXp2cGNwQmcwdlZfcjJVSkZQQncyMzk5aHNsYXEyemsybHVoVExkTzVGZE41MllIM2pKZw?oc=5"
+   "Circle CFO Fox-Geen Gifts 25,000 Shares to Donor Advised Fund",
+   "",
+   "StockTitan",
+   ""
   ],
   [
    "더치 브로스 NYSE:BROS",
-   "$32.26 ▼2.15% · 12/22",
+   "$32.65 ▼0.97% · 12/23",
    "★",
-   "Dutch Bros: A Cautious Buy For This Once-Hot Coffee Stock",
-   "더치 브로스(Dutch Bros)는 한때 시장의 주목을 받았던 커피 주식으로서 현재 신중한 매수 의견이 제시되고 있다.",
-   "Seeking Alpha",
-   "https://news.google.com/rss/articles/CBMingFBVV95cUxNZ0VDUVl6YktDeWxnYnE2OFNlTDI2VTFmR0FWY1lZMzhTNjN6NWpvZTVJSDJTQnpNTUM1RGtZNVZZTWhyMTFTel9USm5PQWpadGx4S01mSFBkYXhGUEpMMGlrNTBabFY1VXBKUmFkRzZfNFB3R0FkSEpKTjliVGNwRlB6UmhuYVJrYUl6QlExdlNiUWs1SXljcWxWWFdQZw?oc=5"
-  ],
-  [
-   "더치 브로스 NYSE:BROS",
-   "$32.26 ▼2.15% · 12/22",
-   "★",
-   "Dutch Bros vs. On: Dutch Bros Is Growing 75% Faster Than On Holding. So Why Does On Look Like the Better Stock for 2027?",
-   "더치 브로스(BROS)는 온 홀딩(On)보다 75% 더 빠른 성장세를 보이고 있으나, 시장에서는 2027년까지의 투자 매력도 측면에서 온 홀딩을 더 높게 평가하는 시각이 존재한다.",
+   "Can Dutch Bros' Matcha Reset Strengthen Same-Shop Sales in 2027?",
+   "",
    "Yahoo Finance",
-   "https://www.fool.com/coverage/better-buy/2026/12/22/dutch-bros-vs-on-dutch-bros-is-growing-75-faster-than-on-holding-so-why-does-on-look-like-the-better-stock-for-2027/?.tsrc=rss"
+   "https://finance.yahoo.com/markets/stocks/articles/dutch-bros-matcha-reset-strengthen-143600980.html?.tsrc=rss"
   ],
   [
    "메타 NASDAQ:META",
-   "$732.04 ▲1.32% · 12/22",
-   "★★",
-   "Meta Faces Fresh Antitrust Heat Over WhatsApp AI Ban",
-   "메타(Meta)가 왓츠앱(WhatsApp) 내 AI 기능 도입과 관련하여 인도에서 새로운 반독점 조사를 받게 되었다.",
+   "$730.22 ▲1.07% · 12/23",
+   "★",
+   "Meta Stock: What the EU's TikTok Addictive-Design Fine Means for Meta Platforms",
+   "",
    "Yahoo Finance",
-   "https://finance.yahoo.com/technology/ai/articles/meta-faces-fresh-antitrust-heat-201914280.html?.tsrc=rss"
+   ""
   ],
   [
    "메타 NASDAQ:META",
-   "$732.04 ▲1.32% · 12/22",
+   "$730.22 ▲1.07% · 12/23",
    "★",
-   "Meta Platforms Bonds: Why Morgan Stanley Sees a Buying Opportunity",
-   "모건스탠리가 메타(Meta) 플랫폼의 회사채에 대해 매수 기회라는 분석을 내놓았다.",
+   "Meta Faces a Competition Review Over WhatsApp AI Access in a 500 Million-User Market",
+   "",
    "Yahoo Finance",
-   "https://finance.yahoo.com/markets/stocks/articles/meta-platforms-bonds-why-morgan-210342169.html?.tsrc=rss"
+   "https://finance.yahoo.com/technology/ai/articles/meta-faces-competition-review-over-202711797.html?.tsrc=rss"
   ],
   [
    "알파벳 NASDAQ:GOOGL",
-   "$289.92 ▼0.08% · 12/22",
-   "★★★",
-   "Google AI-Recorded Customer Call Lawsuit Voluntarily Dismissed",
-   "구글의 AI가 고객 통화를 녹음했다는 의혹과 관련하여 제기된 소송이 자발적으로 기각되었다.",
-   "Bloomberg Law News",
-   "https://news.google.com/rss/articles/CBMitAFBVV95cUxNWGJrWFpyTTVFY1pMS1hvZDdRdDNFMFE0NGU1b3dfdVJseHh4dDlodGJTQ0M2bnFpcEpjTVVYNzUzZnJNZnBBd29VSERLb0Ywb2NjbjBfcTV4Zy0tTmE1LTF3RFRSWWpabHg4SmlON0dnWmxPbG50Q01IdVQ4QU94Njk4QnlzbU1hUTFYdTFTdVVuWDJCUzNWUnVlQUEyd0RqVWFHZnRaZGp5X0VVX2FiQ0U0YnM?oc=5"
-  ],
-  [
-   "알파벳 NASDAQ:GOOGL",
-   "$289.92 ▼0.08% · 12/22",
-   "★",
-   "Gemini Passes OpenAI and Anthropic in Daily Developer Spending on OpenRouter. Alphabet’s Price Cuts Are Working",
-   "알파벳의 제미나이(Gemini)가 오픈라우터(OpenRouter) 내 일일 개발자 지출액에서 오픈AI와 앤스로픽을 추월했다.",
-   "Yahoo Finance",
-   "https://www.tikr.com/blog/gemini-passes-openai-and-anthropic-in-daily-developer-spending-on-openrouter-alphabets-price-cuts-are-working?ref=yahoofinance&tlnk=yf-261222-xvf94233&.tsrc=rss"
-  ],
-  [
-   "코인베이스 NASDAQ:COIN",
-   "$97.08 ▲0.26% · 12/22",
+   "$289.42 ▼0.26% · 12/23",
    "★★",
-   "KBW downgrades Coinbase, sees bitcoin under continued pressure from cybersecurity fear",
-   "KBW가 사이버 보안 우려로 인한 비트코인 가격 하락 압력을 이유로 코인베이스(Coinbase)에 대한 투자 의견을 하향 조정했다.",
-   "CNBC",
-   "https://news.google.com/rss/articles/CBMibEFVX3lxTFBqZE9rcXpPVFd1eWIyVXhCM1d6M1J1WHR3TVc5VklXUXRoM2Q1cWRIUURPZVdoVG12RmNBOF8ybjVnZ3ZGcDlkN0ZMeXBPaFNTN25fb3pBYUE5eGUyZ3VUeEVkaVh1X2NpMm9wVQ?oc=5"
+   "California Deals Alphabet's Waymo an Unexpected Blow",
+   "",
+   "Yahoo Finance",
+   "https://finance.yahoo.com/technology/ai/articles/california-deals-alphabets-waymo-unexpected-185549342.html?.tsrc=rss"
+  ],
+  [
+   "알파벳 NASDAQ:GOOGL",
+   "$289.42 ▼0.26% · 12/23",
+   "★★",
+   "Brookfield sells stake in Google-linked hydropower plants valued at $3.4 billion",
+   "",
+   "Reuters",
+   "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOUXNsamowMkI0dUhEMHAyRVRvNFhhblhmTmRBNXgydWticW8wbFJsZjY5VjJ2Y1dfVlc2R2tkRVRFUTZQTXNBVUN1aXZvVnc5QzNJS1oteVA5NnJlNVAzMzdqelE5U0JPZTllemZHZjIxMXdvUlA5VFM3NVFLY0hkQVQyWXYxWUcwUjE5Q0ZlZkpHVnhwSEdDNGg1VGQ0dExvaEMySzZoVTd2OFJ5THc3WmwtT090eDhuY19ac2VsOWc5cU0?oc=5"
   ],
   [
    "코인베이스 NASDAQ:COIN",
-   "$97.08 ▲0.26% · 12/22",
+   "$98.23 ▲1.45% · 12/23",
    "★",
-   "Coinbase is down 58% this year and it's not even the worst crypto stock",
-   "미국 주요 암호화폐 관련 주식들이 올해 들어 시장 상승세와 달리 가치 절반가량을 상실했으며, 코인베이스는 연초 대비 58% 하락했다.",
+   "Coinbase Global (COIN) Joins Post Quantum Alliance To Protect Ethereum Security",
+   "",
    "Yahoo Finance",
-   "https://www.thestreet.com/crypto/markets/coinbase-is-down-58-this-year-and-its-not-even-the-worst-crypto-stock?.tsrc=rss"
+   "https://news.google.com/rss/articles/CBMinAFBVV95cUxNLVU5bFF0djhDNTVLVUNhZGxqbGV3Mk45bjk3WVB0MnFQUUNPNVJyZnQ5OVNMTkVqRnRoeU5Tc09qdHhxSDdyQjZOYS1ZNEJJaUlPUjRESVVHSVVEUWFzRkdoOW9sZHpCNE44Vm1mejdKZWtfQnpyeDRWSkhUdFQ2cDdFRmVxSVIwbkQtQUFQd0tBY2s2TW5uNVhOTW4?oc=5"
+  ],
+  [
+   "코인베이스 NASDAQ:COIN",
+   "$98.23 ▲1.45% · 12/23",
+   "★",
+   "Binance Irish Holding Division Generates $3B Pretax Profit In Past Year, Nearly Doubling Coinbase Global Earnings",
+   "",
+   "Crowdfund Insider",
+   "https://news.google.com/rss/articles/CBMi8gFBVV95cUxNN29LY0h6dWhPZTJmX1ZGU2hzMFpVSkE5azlzclJfem9La3BMMnJPbE82OE5HNTF1NktYRmxLSjlvZDBKMFJUUjNkaS16ajRvWXRreFUtY0FnRGhNYjZhWjhjdzhsX3RnNnF0Qmhzb1ZsWmhSSi1Fem5tUlBwdzFKTHNDQ0N1d0s0WGs0UEp5ZWdySmRmTTNtQmQ4bWJLaWJablllYnowVmgxNWRab1dveV9tM0JZZ1FsajI3enFkNVRQbU9oYkFuSXYzVFE2QWpMcmlOTlVoYm5OY3NFeWFHR0czTnNzbEdHdHh1NHA4YU5NQQ?oc=5"
   ],
   [
    "어플라이드 옵토일렉트로닉스 NASDAQ:AAOI",
-   "$31.65 ▼7.99% · 12/22",
-   "★★",
+   "$32.34 ▼5.99% · 12/23",
+   "★",
    "CFO Stefan Murry Sold About $147,000 of Applied Optoelectronics Stock This Month. Today It’s Sinking 10% as China Chip Curbs Hit Optical Stocks",
-   "어플라이드 옵토일렉트로닉스(AAOI) 주가가 중국의 반도체 수출 규제 여파로 10% 급락하며 31달러 선까지 밀려났다.",
-   "Yahoo Finance",
-   "https://news.google.com/rss/articles/CBMilAFBVV95cUxNUkRNcU5rWW9YRlFOVmxRR3lTbmFkOU1YNzBLMXJiYW00SzZiVk1KVlhDc1R5bHlOeGF5WElmaUNkalNzdVdYNk11QUNlYkZyRzBjY2ZDV3U3cVBJcVJXNjVoUTQ4TmNPUWQyTzNBOHJyMnh1d09vRWRxbzBwZ0dyY2ZDSHF1amhyLV9jWEdHWGYtYnRJ?oc=5"
-  ],
-  [
-   "나비타스 NASDAQ:NVTS",
-   "$7.15 ▼8.57% · 12/22",
-   "★★",
-   "Wolfspeed Patent Infringement Lawsuit Against Navitas Paused for Patent Office Reexaminations",
-   "울프스피드(Wolfspeed)가 나비타스(Navitas)를 상대로 제기한 특허 침해 소송이 미국 특허청의 재심사 절차로 인해 일시 중단되었다.",
-   "Yahoo Finance",
-   "https://finance.yahoo.com/technology/articles/wolfspeed-patent-infringement-lawsuit-against-210500352.html?.tsrc=rss"
-  ],
-  [
-   "나비타스 NASDAQ:NVTS",
-   "$7.15 ▼8.57% · 12/22",
-   "★",
-   "Court pauses Wolfspeed patent lawsuit against Navitas (NASDAQ: NVTS)",
-   "미국 법원이 울프스피드(Wolfspeed)가 나비타스(Navitas)를 상대로 제기한 특허 소송을 일시 중단했다.",
-   "StreetInsider",
-   "https://news.google.com/rss/articles/CBMizgFBVV95cUxPcHBwVU9qNDVvMHpxUC1wRjdyNWp0ZHU2Q1Z6NThsU2EyN3dGaDVyc0JBcjBKb2RWX2NSU3lZUE1DbmRYb2JjcVNyM01OZzBKYlZxQkpwVE9WblcyN2lHUmdSTjRGUnk2cnVlTmpaSTUxV0xlRHYtbVNsUXJvN1JrN0YtVGhmWWRjUTdNVk93RU5hRkVnVUFybjQwTGt3RXhpb2plQjVjNlh4RExPYzV2MzhjQ2dGR3kyV2VxMHZhNU9rYXhpNnFKUlpMMGlkdw?oc=5"
-  ],
-  [
-   "피겨 NASDAQ:FIGR",
-   "$24.98 ▼4.14% · 12/22",
-   "★★",
-   "FIGR 8-K & SEC Filings",
-   "Figure Technology Solutions(FIGR)의 8-K 및 SEC 공시 자료가 발표되었다.",
-   "Yahoo Finance",
-   "https://news.google.com/rss/articles/CBMiekFVX3lxTE0zelV1MTUza1pCb3VlWkNtSFJNQXkyeVpCN1ZPSnd3dFY1ZEpuamNtTVR1dkVnc0ZRdDdjdktHcXp6bGU1QmE4SUVvaGY2SFVjNHU1UndDSUZla1d1OXl6cVB3RDVDeURJWFZ6Q1ZRU2kzeFg4OS0wbGV3?oc=5"
-  ],
-  [
-   "피겨 NASDAQ:FIGR",
-   "$24.98 ▼4.14% · 12/22",
-   "★",
-   "Figure Technology Solutions Names New CFO, Announces Executive Transition",
-   "Figure Technology Solutions(FIGR)가 신임 최고재무책임자(CFO)를 선임하고 경영진 교체 계획을 발표하였다.",
+   "",
    "The Globe and Mail",
-   "https://news.google.com/rss/articles/CBMi6AFBVV95cUxNbENQQjdxVlplVE85Tlpfa2trODRtd3oyX29kbl93emN0VVU1WHJ0enNVekJFWTFSeEc0ZERGRF85Sm9tNVZFeGdVT0t4V3V6VVY3VVVlOEpzcmJEWWVndGlSbTRHMmVybC1BanpueDJVYnFXMVcxbTZNZXJjR3FrZUhXMDJ2MDlfY2Z4bDF5emp3SHpyd2JKV3BqXzFvLXJ1SWtoM1F3Y2U1cE9GVjR3UFdpMXozS1JPTy0xVXN5OXVqbkVFdERmZV93dFlPZTNUV21GZjZvUkwxbWdMWm9ZUHNNVDI1alVt?oc=5"
+   ""
   ],
   [
-   "로빈후드 NASDAQ:HOOD",
-   "$75.31 ▲0.35% · 12/22",
-   "★★",
-   "At Mar-a-Lago event, Robinhood CEO says the new American Dream is a Trump Account you get at birth",
-   "로빈후드(Robinhood)의 블라드 테네프(Vlad Tenev) CEO는 마라라고(Mar-a-Lago) 행사에서 '트럼프 계좌(Trump Account)'를 태어날 때부터 갖게 되는 새로운 아메리칸 드림이라고 언급했다.",
-   "Yahoo Finance",
-   "https://finance.yahoo.com/markets/stocks/articles/mar-lago-event-robinhood-ceo-140032645.html?.tsrc=rss"
-  ],
-  [
-   "로빈후드 NASDAQ:HOOD",
-   "$75.31 ▲0.35% · 12/22",
+   "어플라이드 옵토일렉트로닉스 NASDAQ:AAOI",
+   "$32.34 ▼5.99% · 12/23",
    "★",
-   "Robinhood Soars [12%] in a Week as It Opens Trading to ChatGPT, Muse and Grok Bot",
-   "로빈후드는 12월 17일 챗GPT, 뮤즈(Muse), 그록 봇(Grok Bot) 등 AI 에이전트를 통한 거래 서비스를 도입하며 주가가 일주일간 12% 상승했다.",
+   "Trump Reportedly Says New Chip Export Legislation Could Harm US Industry — Photonic Stocks COHR, AAOI Worst Hit",
+   "",
    "Yahoo Finance",
-   "https://www.tikr.com/blog/robinhood-stock-ai-agent-trading?ref=yahoofinance&tlnk=yf-261222-ccf9v4x2&.tsrc=rss"
+   "https://stocktwits.com/news-articles/markets/equity/trump-reportedly-says-new-chip-export-legislation-could-harm-us-industry-photonic-stocks-cohr-aaoi-worst-hit/cNdK4ahRaIk?.tsrc=rss"
   ],
   [
-   "인텔 NASDAQ:INTC",
-   "$56.87 ▼3.94% · 12/22",
-   "★★★",
-   "INTC Investors Have Opportunity to Lead Intel Corporation Securities Fraud Lawsuit with SBS Law",
-   "인텔(INTC) 주주들은 SBS 로펌을 통해 제기된 증권 사기 집단 소송에 참여할 기회를 얻었다.",
-   "GlobeNewswire",
-   "https://news.google.com/rss/articles/CBMi-wFBVV95cUxPYml1UXJscnlGNTZLY2RPbFczVkFqbGlhSlBpWTRzWmwzLXEwRTBrZDUwUVdTejRPRlg3M01waFNMeFNXWUl2ZVMwMkY2bDFCNHYyR1hjbk1ZeFhpakRIbU9CdHdZcC01OGU4MDZZY1d4QlBwYzQ5TGVwOXVzVDRsNXNfX1lIdmhpdURRdUl1dmYzTW1NQy01MWlQdXNqdzFPODhMTnVTT091Z0xkLWRSdXJ4cFgwaWd4NkVOdW1raEtVZDA4T2xHb1JxWW1saDFfSWhpVnJlc2NCUDRwYUV1eUY4LTdqME9FUU41YkNMek43MDNZU0hja0tsTQ?oc=5"
+   "나비타스 NASDAQ:NVTS",
+   "$7.09 ▼9.34% · 12/23",
+   "★",
+   "Navitas Semiconductor Just Gained 18% in a Month: Take Profits, or Buy More?",
+   "",
+   "Yahoo Finance",
+   "https://www.tikr.com/blog/navitas-semiconductor-just-gained-18-in-a-month-take-profits-or-buy-more?ref=yahoofinance&tlnk=yf-261223-pg8238cx&.tsrc=rss"
   ],
   [
-   "인텔 NASDAQ:INTC",
-   "$56.87 ▼3.94% · 12/22",
+   "나비타스 NASDAQ:NVTS",
+   "$7.09 ▼9.34% · 12/23",
+   "★",
+   "NVTS Stock Gains 1% After-Hours: Court Freezes Wolfspeed’s Patent Suit Against Navitas",
+   "",
+   "Yahoo Finance",
+   "https://stocktwits.com/news-articles/markets/equity/nvts-stock-gains-1-after-hours-court-freezes-wolfspeed-s-patent-suit-against-navitas/cNdKPaiRaI0?.tsrc=rss"
+  ],
+  [
+   "피겨 NASDAQ:FIGR",
+   "$26.16 ▲0.38% · 12/23",
+   "·",
+   "Which of the Top 5 Crypto-Linked Stocks Is Least Exposed as Bitcoin Gives Back Gains: Figure Technology Solutions (NASDAQ:FIGR), BitMine (NYSE:BMNR), Strategy (NASDAQ:MSTR), CleanSpark (NASDAQ:CLSK) or MARA Holdings (NASDAQ:MARA)?",
+   "",
+   "kalkine.com",
+   ""
+  ],
+  [
+   "로빈후드 NASDAQ:HOOD",
+   "$75.76 ▲0.95% · 12/23",
    "★★",
-   "3D XPoint Technology Market Forecast to Grow from $1.96 Billion (2026) to $3.63 Billion by 2030, Profiling Intel, Micron Technology, Dell Technologies & Hewlett Packard Enterprise",
-   "3D XPoint 기술 시장 규모가 2026년 19억 6천만 달러에서 2030년 36억 3천만 달러까지 성장할 것으로 전망된다.",
+   "Robinhood just handed CEO Vlad Tenev an improbable Elon Musk-style pay package",
+   "",
    "Yahoo Finance",
-   "https://finance.yahoo.com/technology/articles/3d-xpoint-technology-market-forecast-145800155.html?.tsrc=rss"
+   ""
+  ],
+  [
+   "로빈후드 NASDAQ:HOOD",
+   "$75.76 ▲0.95% · 12/23",
+   "★",
+   "Robinhood CEO Tenev gets 20.75M stock units tied to $278-$834 targets",
+   "",
+   "MLQ.ai",
+   ""
+  ],
+  [
+   "인텔 NASDAQ:INTC",
+   "$58.00 ▼2.03% · 12/23",
+   "★★",
+   "Hong Kong, Five Asia Regulators Team Up to Share Cyber Intel",
+   "",
+   "Bloomberg.com",
+   "https://news.google.com/rss/articles/CBMirwFBVV95cUxQdlRpaWtfWmhSRFRnV04ybWdfaVNMQjdPcmR0eVpUSE5UdmwtVXFscmViZ1dmRXB1NWJLNjBuNzhSSG9VTHNrVFo5ckMyZHBqTjk5ckpkWS1lM0V6TnpCckN0UlhxVUhhS1dMX05QU0FMSzd1ZGlLd1I3S25sVFNEaU9aWGJsM2JHUWpLMnJyRF9rWElqdUQ3NDFlM3N0clJiUVltTGZyYmFva24zSVRv?oc=5"
+  ],
+  [
+   "인텔 NASDAQ:INTC",
+   "$58.00 ▼2.03% · 12/23",
+   "★",
+   "Congress blocking Intel Crescent Island chip sales",
+   "",
+   "Startup Fortune",
+   ""
+  ],
+  [
+   "앤트로픽 NASDAQ:ANT",
+   "$152.91 ▲2.97% · 12/23",
+   "★★",
+   "Anthropic safety concerns could resurface for investors: Burnham Park's Kulkarni",
+   "",
+   "CNBC",
+   ""
+  ],
+  [
+   "앤트로픽 NASDAQ:ANT",
+   "$152.91 ▲2.97% · 12/23",
+   "★",
+   "SEC pressed Anthropic to comply with Trump’s order renaming AI to super intelligence",
+   "",
+   "The Washington Post",
+   ""
+  ],
+  [
+   "스페이스X NASDAQ:SPCX",
+   "$154.91 ▲2.07% · 12/23",
+   "★★★",
+   "SpaceX-Nvidia deal signals AI power consolidation, risks: Big Technology's Kantrowitz",
+   "",
+   "CNBC",
+   ""
+  ],
+  [
+   "스페이스X NASDAQ:SPCX",
+   "$154.91 ▲2.07% · 12/23",
+   "★★",
+   "SpaceX, Bracing For Investigations, Admits Throttling Starlink In Ukraine",
+   "",
+   "Investor's Business Daily",
+   ""
+  ],
+  [
+   "앱러빈 NASDAQ:APP",
+   "$496.49 ▲0.07% · 12/23",
+   "★★",
+   "AppLovin to Acquire Criteo in $1.5 Billion All-Cash Deal",
+   "",
+   "Yahoo Finance",
+   ""
+  ],
+  [
+   "앱러빈 NASDAQ:APP",
+   "$496.49 ▲0.07% · 12/23",
+   "★",
+   "Weekly Recap: AppLovin reports $1.4 billion free cash flow and expands buyback authorization",
+   "",
+   "TradingView",
+   ""
   ]
  ],
  "note": "투자 참고용. 최종 판단은 본인 책임"
