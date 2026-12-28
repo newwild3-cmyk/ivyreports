@@ -2,13 +2,13 @@
  "bot": "news_us",
  "export_version": "1.0",
  "bot_version": "1.7.0",
- "asof": "2026-12-27 06:47",
- "edition": "2026-12-27",
+ "asof": "2026-12-28 06:47",
+ "edition": "2026-12-28",
  "run_location": "gh",
  "kpis": [
   [
    "후보 기사",
-   "391건"
+   "429건"
   ],
   [
    "게재 종목",
@@ -16,7 +16,7 @@
   ],
   [
    "게재 기사",
-   "20건"
+   "19건"
   ]
  ],
  "cols": [
@@ -32,181 +32,172 @@
    "테슬라 NASDAQ:TSLA",
    "$393.52 ▼0.13% · 12/24",
    "★★",
-   "Tesla (TSLA) Could Top 500,000 Deliveries In Q4 2026",
-   "테슬라(Tesla)가 2026년 4분기 차량 인도량 50만 대를 돌파할 가능성이 제기되었다.",
+   "Tesla Sold Its First Cybercab for $29,990. Now January 2 Deliveries Have to Clear 477,000",
+   "테슬라가 12월 23일 자사 첫 사이버캡(Cybercab)을 외부 고객에게 인도했다.",
    "Yahoo Finance",
-   "https://finance.yahoo.com/markets/stocks/articles/tesla-tsla-could-top-500-030825077.html?.tsrc=rss"
+   "https://www.tikr.com/blog/tesla-sold-its-first-cybercab-for-29990-now-january-2-deliveries-have-to-clear-477000?ref=yahoofinance&tlnk=yf-261227-386gqwwf&.tsrc=rss"
   ],
   [
    "테슬라 NASDAQ:TSLA",
    "$393.52 ▼0.13% · 12/24",
-   "★★",
-   "Elon Musk's Net Worth Nears $1 Trillion Again as Investors Move Past the Tesla and SpaceX Merger",
-   "일론 머스크의 순자산이 다시 1조 달러에 근접했다.",
-   "Yahoo Finance",
-   "https://finance.yahoo.com/markets/stocks/articles/elon-musks-net-worth-nears-023007112.html?.tsrc=rss"
+   "★",
+   "Fatal crash involving driver assistance technology leads to Tesla lawsuit",
+   "운전자 보조 기술이 연루된 치명적인 충돌 사고로 인해 테슬라를 상대로 한 소송이 제기되었다.",
+   "WTRF",
+   "https://news.google.com/rss/articles/CBMiogFBVV95cUxNXzBBMUZtOVh0c25INGs0Z25kT0MxYkozd0lEYUhrYXpBSU9RVU1IRVplXzcyaHIxWEsxZC1sS1RxOFRVbHBMZ01lMnpFa2VwU3JSSmxJM3hnZzVVTFozalROOTEtSHZwUDV6MUkxVVVFT0gyN0R0TWxHZ2hEOW5PdERQdE5yRUhpTjFzVDM0bFBKTUczYV9ScHpzcGMxZzZaeEHSAacBQVVfeXFMTy0xUExqc1VqVTBDbEVubEh2X0NzbFVZTjRaWFhadjZUeDlkbWpkVlZtOUpFdkJkNHBHaFhFVEJUampzS2RNb2tRUmg3ZXc3SzNwc2VITHBmNE51YTJmUWN3b3pmeW1NN2lVWjBoMjdpUE5TT3JqMlVXUWNFSUU5WVNFRl9VMk9fbUhtUDdsaFQ1WmJzT0FFTWU2RUtnUnAxeU5EQVI0NEE?oc=5"
   ],
   [
    "서클 NYSE:CRCL",
    "$47.91 ▲2.33% · 12/24",
    "★",
-   "USDC Treasury Issues 250 Million USDC",
-   "USDC 트레저리(USDC Treasury)가 2억 5,000만 달러 규모의 USDC를 신규 발행했다.",
-   "Coinfomania",
-   "https://news.google.com/rss/articles/CBMib0FVX3lxTE5GRFFUUHNfVzk5NHB0aGZvRTNLMnI2RG5LYjhHdzJXUFQtZ1cyNTF3aFFyNW53dk9jNXpqdk5OWllTQldGUUVCZlpPdFV1Zlg4VTZCVnI1X0ZJblZwMk4zY1BaaGpsb0JqdU45WkJCcw?oc=5"
+   "Circle’s $300 million Variational deal comes with a moving plan for Omni",
+   "스테이블코인 발행사 서클(Circle)이 베리에이셔널(Variational)을 3억 달러에 인수하며 옴니(Omni)를 위한 이전 계획을 포함했다.",
+   "Digg",
+   "https://news.google.com/rss/articles/CBMiREFVX3lxTFBnZEExTmdZckN4SnlRRUd3MXhCT29TUnkzM3BUYXdzY1dUYlA3VDJSeVdNNDJ3WE9QY19Pb0xrMEEtVFp5?oc=5"
   ],
   [
-   "더치 브로스 NYSE:BROS",
-   "$32.54 ▼0.34% · 12/24",
+   "메타 NASDAQ:META",
+   "$736.89 ▲0.91% · 12/24",
+   "★★",
+   "Pixelworks Signs TrueCut Licensing Deal With Meta",
+   "픽셀웍스(Pixelworks)가 메타(Meta)와 트루컷(TrueCut) 기술 라이선스 계약을 체결했다.",
+   "Yahoo Finance",
+   "https://www.fool.com/earnings/takeaways/2026/12/27/pixelworks-3-key-takeaways-for-long-term-investors/?.tsrc=rss"
+  ],
+  [
+   "메타 NASDAQ:META",
+   "$736.89 ▲0.91% · 12/24",
+   "★",
+   "Meta Is Up 13.3% in 2026 on Muse Hype. Evercore Sees $45 Billion a Year From It by 2030",
+   "메타 플랫폼스(META)의 개인용 AI 에이전트 '뮤즈(Muse)'가 10월 기준 계정 1,000만 개를 돌파하고 유럽 시장에 진출하며 주가 상승을 견인하고 있다.",
+   "Yahoo Finance",
+   "https://www.tikr.com/blog/meta-is-up-13-3-in-2026-on-muse-hype-evercore-sees-45-billion-a-year-from-it-by-2030?ref=yahoofinance&tlnk=yf-261227-8gpq4ch6&.tsrc=rss"
+  ],
+  [
+   "알파벳 NASDAQ:GOOGL",
+   "$292.91 ▲1.21% · 12/24",
+   "★★",
+   "Google Is Offering A Free 5-Day AI Course In January 2027—How To Join",
+   "구글(Alphabet)이 2027년 1월 중 5일간 진행되는 무료 AI 교육 과정을 제공할 예정이다.",
+   "Forbes",
+   "https://news.google.com/rss/articles/CBMivwFBVV95cUxQQkxVNlZHNEdOOXpnSXY3TjRmdnIzMkRUQ0lycWhXb0J2Wmx6UUVwQ1dMa1BnRG8xUG5MSGNxZHZtQmVJbmtyTFpLdDRsM3Z2YWhwREVnd1hRdERhOUtJSXc3MmtKVDdhZ2Z5MVlkZUFQZzFOUjZWVFJCd09PTFk2c2stUW84bHR2bVM4MzViZlZ0ZVVOaHRMMnExRjhFNW5qVHF5cHROSTJNcUJEYWF2UjdxTlpNSnN4Z3hQUEZNTQ?oc=5"
+  ],
+  [
+   "알파벳 NASDAQ:GOOGL",
+   "$292.91 ▲1.21% · 12/24",
+   "★",
+   "Google rolls out Gemini safeguards to curb cryptography risks",
+   "구글이 암호화 관련 위험을 억제하기 위해 자사 AI 모델인 제미나이(Gemini)에 새로운 안전장치를 도입했다.",
+   "Reuters",
+   "https://news.google.com/rss/articles/CBMisAFBVV95cUxNdjF2RVdsdlg0TVhHUHo1cmt3aWZzQzkzOEl5U2NEd0V6MXhZdFd0bFk4akVBUElNOUhRaFJVUGQ5ajBwUHVFcGFMNEFRbmhPZ1U5UDl1dXFRUGQ4ZGxOaGRMMXdjOUNaVjNGRzhpdThES0dvdERWOEtnX1pFX09IVmlnRE83di1PMGNQNmFGcXNwQU9hVnJGbmJPSGRTQTJ4ZGxXb20tV21HWDBYZEFucg?oc=5"
+  ],
+  [
+   "코인베이스 NASDAQ:COIN",
+   "$101.72 ▲3.55% · 12/24",
+   "★★",
+   "Coinbase says hackers exploited bug to steal corporate cash",
+   "코인베이스(Coinbase)가 시스템 내 버그를 악용한 해커들에 의해 기업 자금을 탈취당하는 보안 사고가 발생했다.",
+   "Reuters",
+   "https://news.google.com/rss/articles/CBMirgFBVV95cUxNZG5RcHp2MGN4WWRwUFVHenktWHhSUndiNVlOX3ptZzBHSnhsRENqcEJ3czY5Y0V6MnhrX0dFdEd0dldna0JneDNMdkZLb0JXM08xaWpYZVdBaEpiS1dmSWk1dnctVU5tcU9iRS1WNlB6czV5ZThSLWpPNmVHeldNS1JRVnB5WG9YbGw4Z2djeWhYQjEycUlXdUtHZDl2cHpXUE9CbkxyUUpKdVo2Q2c?oc=5"
+  ],
+  [
+   "코인베이스 NASDAQ:COIN",
+   "$101.72 ▲3.55% · 12/24",
+   "★",
+   "Not Good: Coinbase Lost an Estimated $80 Million of Corporate Cash to a Bug. Customer Trust Is the Bigger Bill",
+   "코인베이스(COIN)가 크리스마스 당일 발생한 예치금 처리 버그를 악용한 공격으로 약 8,000만 달러 규모의 회사 자금을 탈취당했다.",
+   "Yahoo Finance",
+   "https://news.google.com/rss/articles/CBMingFBVV95cUxNR19VbEJRY2xxcXNLSWtNX0Fna3gwTnVMQWluRGtDVDduRG9aLVRybDlyZzJfRE9CVVBUY19VU1B0YlVTWjE4U3ZmZVFnc2h3ZzBNVS1nTWVvVklMWm9VUHFueVR6Y2t5bmQ3eEd6NmF1RWJVekNpNWNMSy0ydy01Mkp6SHQ2b052NU9mdF91Y0h2VW5lY2FMdDVRc1RPQQ?oc=5"
+  ],
+  [
+   "어플라이드 옵토일렉트로닉스 NASDAQ:AAOI",
+   "$32.19 ▼0.46% · 12/24",
    "·",
-   "Dutch Bros Plans New Jackson Township Coffee Shop",
-   "커피 체인 업체인 Dutch Bros(BROS)가 잭슨 타운십(Jackson Township) 지역에 신규 매장을 출점할 계획이다.",
-   "Hoodline",
-   "https://news.google.com/rss/articles/CBMingFBVV95cUxQOUQxVVBGMk1vVTdfLUFnQmVyZXFVWWpLbC1abjhMbGZrZHhTX3ZTUTRUQjNnR2lMYmIydUNVeUVoUVhwYUJxdV9FMjVRV1RWNUw1YzVBa2wwYkZLQlRPLWp4Z0VaRHFKVVhMcXQ3cXBldmJxdkZrN1AyRWNHVnJmZlVmOVpnUmdPZkZLMUFXNmVWMFNQUUJpTlQxd0VMdw?oc=5"
+   "Applied Optoelectronics Inc Tokenized Stock (Coinbase) USD Price (AAOIC-USD)",
+   "어플라이드 옵토일렉트로닉스(Applied Optoelectronics Inc)의 코인베이스 토큰화 주식 가격 정보이다.",
+   "Yahoo! Finance Canada",
+   "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1LQkdsNEVSQUdsWm02UW9WdzBJX2tSVGVucG5aMGxNZzJGNFp1dm1nSFd5anRRWE5sVmpVc0hvd0NJSWRCNDVsTUt0QVpIYVZUNG9mekVLUDZLbFl1ZDdaSXBSQQ?oc=5"
   ],
   [
-   "메타 NASDAQ:META",
-   "$736.89 ▲0.91% · 12/24",
-   "★",
-   "Apple Made Twice as Much Free Cash Flow as Microsoft, Meta, Alphabet and Amazon Combined",
-   "애플(Apple)은 지난 회계연도에 1,361억 달러의 잉여현금흐름을 창출하며 마이크로소프트, 메타, 알파벳, 아마존 4개 사의 합산액인 615억 달러보다 2.2배 많은 현금을 확보했다.",
-   "Yahoo Finance",
-   "https://247wallst.com/investing/2026/12/26/apple-made-twice-as-much-free-cash-flow-as-microsoft-meta-alphabet-and-amazon-combined/?.tsrc=rss"
+   "어플라이드 옵토일렉트로닉스 NASDAQ:AAOI",
+   "$32.19 ▼0.46% · 12/24",
+   "·",
+   "NVTS Between $5.44 Support and $11.40 Resistance",
+   "나비타스 세미컨덕터(NVTS)의 주가는 현재 5.44달러의 지지선과 11.40달러의 저항선 사이에서 움직이고 있다.",
+   "Stock Traders Daily",
+   ""
   ],
   [
-   "메타 NASDAQ:META",
-   "$736.89 ▲0.91% · 12/24",
-   "★",
-   "Meta’s Muse Network Is “Running Its FB Moat Playbook” on AI Agents. That’s Great News for Meta’s Ad Business",
-   "메타(Meta)는 지난 12월 21일 사용자의 사회적 관계망을 AI 에이전트에 연결하는 '뮤즈 네트워크(Muse Network)'를 출시했다.",
-   "Yahoo Finance",
-   "https://www.tikr.com/blog/metas-muse-network-is-running-its-fb-moat-playbook-on-ai-agents-thats-great-news-for-metas-ad-business?ref=yahoofinance&tlnk=yf-261226-453wm25f&.tsrc=rss"
-  ],
-  [
-   "알파벳 NASDAQ:GOOGL",
-   "$292.91 ▲1.21% · 12/24",
-   "★★★",
-   "GOOGL, GOOG, GOOGM, GOOGN Investors Have Opportunity to Lead Alphabet Inc. Securities Lawsuit",
-   "Alphabet Inc. 주주들을 대상으로 한 증권 관련 집단 소송이 제기되었으며, 투자자들은 해당 소송을 주도할 기회를 얻게 되었다.",
-   "PR Newswire",
-   "https://news.google.com/rss/articles/CBMi3gFBVV95cUxPajBoSEtKcEN2Wm9zUjl1VVhvY2xSRTVUalpydGw2MUcxVjhOek45RFE2ZXBjcGluVFBwNndaeEdYREIzQmdnbnl1RWJBa2xlaXItQ2l0S2RQMDU3cXV2WXVNb2RORnd6Mzk0WFRWREVSeUpDSmFzeEtqOHBDblRIeUc5UGZVQkJKMDFIOEF6WkY4QU12TWY3a1dpNS04RWtJZnRLWUY2STdFLXJJbGM0MHNjNTBNSUJ3WVVuWXBlN1Nma3ZGT1J2TWRocS1jQlhWalZWZnNBeUhYMWEycnc?oc=5"
-  ],
-  [
-   "알파벳 NASDAQ:GOOGL",
-   "$292.91 ▲1.21% · 12/24",
-   "★",
-   "Buffett's Berkshire Holds Both Apple and Alphabet. One Is 22 Times Earnings, the Other 36.",
-   "워런 버핏이 이끄는 버크셔 해서웨이가 애플과 알파벳 주식을 모두 보유한 가운데, 두 기업의 주가수익비율(PER)은 각각 22배와 36배로 차이를 보이고 있다.",
-   "BigGo Finance",
-   "https://news.google.com/rss/articles/CBMidkFVX3lxTE9uTUZzWXRTYUNhYXczNUN3S1RPdEFUR3MySlFKVkhHNXdCeUd4UEQtMngtWEhjT0FPb2wzQXA0QjVkQ3ZLWXNjczhFdFdNdW43NlFqMk9rOEg3a0NlbEQzZXBhajNWMUd6R2hkN1RmX3k4cTJJVFE?oc=5"
-  ],
-  [
-   "코인베이스 NASDAQ:COIN",
-   "$101.72 ▲3.55% · 12/24",
+   "로빈후드 NASDAQ:HOOD",
+   "$76.64 ▲1.16% · 12/24",
    "★★",
-   "Coinbase loses $86 million, more than last quarter's operating income, to Christmas Day hack: onchain data",
-   "온체인 데이터에 따르면 코인베이스(COIN)가 크리스마스 당일 발생한 해킹 사고로 인해 8,600만 달러의 손실을 입었으며, 이는 지난 분기 영업이익을 상회하는 규모이다.",
-   "The Block",
-   "https://news.google.com/rss/articles/CBMi7gFBVV95cUxORUZXaGFZQTFON1hVMVNiMWZMdXdDYTNyclBjVl9fMVJpZnFka2d0SFdNU0JxV2dQRlQwck9sR2o3Y0IwZWhwUTRwZVZLbTNYVVVLX2dzLUJlUk9Sdk5NbVgtakZ2UHRYcmJ3R1hEVzNiUWthWUw3dEQ3MnBiSXRWRzMyc1J4a0dEcWFZZU5YOEwyOTgyNk9VQzZLX1ZUSmduZmNiT2Q3clNWVVloQndEYkJLQU9rd3RxaE1qTUtzbWNXVkhFNEhUczJUT2lldzd3SlFIQ1hCSk5VVDR1eEUyYW02NWZKZWNuMGZfbUZ3?oc=5"
-  ],
-  [
-   "코인베이스 NASDAQ:COIN",
-   "$101.72 ▲3.55% · 12/24",
-   "★",
-   "Coinbase CEO Brian Armstrong Takes On Stock Exchanges With Trades That Stay Open Overnight",
-   "코인베이스의 CEO 브라이언 암스트롱이 야간 거래가 가능한 새로운 서비스를 도입하며 기존 주식 거래소들과의 경쟁을 본격화했다.",
-   "Observer",
-   "https://news.google.com/rss/articles/CBMivAFBVV95cUxPSi0wOXQyYkR3bUtIaGhrTVZYb1czTDBkbmd5bEN0UHZFN0d6RTNkcEZWaV85aEc1aHg3UVQ0elNJM0xjel9ERDRuSnpTRkpxelUtcEYtUVdLUWhhQnYwQy0wbk9WdFd6S3BEbkFnQkRDb2dyWTV4OEtiLU01SHNCVVp2YnZaWVFrS3BJNnktX0s3S2xPZTRINEczMFFNbUUwQjZndWFrQm9IWEJzMUx6ekhRNWJBb0hOTVFfbg?oc=5"
-  ],
-  [
-   "로빈후드 NASDAQ:HOOD",
-   "$76.64 ▲1.16% · 12/24",
-   "★",
-   "The Supreme Court Could Take Up Robinhood’s $173 Million Betting Business on Jan. 8",
-   "로빈후드(HOOD)의 스포츠 이벤트 계약 관련 사업이 미국 연방 대법원의 심리 대상이 될 가능성이 커졌다.",
+   "Robinhood's CEO Could Get $17.3 Billion. Buy The Stock?",
+   "로빈후드(HOOD)의 CEO 블라드 테네프가 향후 주가를 834달러까지 끌어올릴 경우 최대 173억 달러 규모의 주식 보상을 받을 수 있는 성과급 구조가 공개되었다.",
    "Yahoo Finance",
-   "https://247wallst.com/investing/2026/12/26/the-supreme-court-could-take-up-robinhoods-173-million-betting-business-on-jan-8/?.tsrc=rss"
-  ],
-  [
-   "로빈후드 NASDAQ:HOOD",
-   "$76.64 ▲1.16% · 12/24",
-   "★",
-   "A $1,000 IPO stake would need to become $1 million to match Home Depot’s return, Robinhood CEO says",
-   "로빈후드(HOOD)의 CEO는 홈디포(Home Depot)의 역사적 수익률을 달성하기 위해서는 초기 IPO 투자금 1,000달러가 100만 달러로 불어나야 한다는 견해를 밝혔다.",
-   "JournalArta",
-   "https://news.google.com/rss/articles/CBMizgFBVV95cUxOMFVqMmpnVjJfV09OcVROb3pkOU83ZGRkVnotWlZLR3FVVGMyeFU3ME81YkJaRDRieUhNY1Bjc2F1T0RZdkZ0R3RkYlBxZTRNMGVRVTJaRldBUlhHMWR1Rndsek50YnZwbWFSZFpISVROZHQtVk1JTE8wLTdsaVJYOFlEOWVSaG1TWmVRRERZOEJZU2FVY3BPczRXM2ppYTJoTWt6aTgtengwRW5LcGJ3THFHV3ZiMi1iWmtQTDBJbEI4YkJyVldJT2JiX3l2QQ?oc=5"
+   "https://www.trefis.com/stock/hood/articles/638463/robinhood-s-ceo-could-get-17-3-billion-buy-the-stock/2026-12-27?.tsrc=rss"
   ],
   [
    "인텔 NASDAQ:INTC",
    "$57.07 ▼1.60% · 12/24",
    "★★",
-   "Intel Stock Is Having Its Worst Quarter Since at Least 1980",
-   "인텔(INTC) 주가가 이번 분기에만 52% 급락하며 1980년 이후 최악의 분기 성적을 기록했다.",
+   "Is It Better to Buy Intel Stock Before or After Its Next Earnings Report?",
+   "인텔(Intel)의 차기 실적 발표를 앞두고 투자자들 사이에서 실적 발표 전후 매수 시점에 대한 고민이 깊어지고 있다.",
    "Yahoo Finance",
-   "https://247wallst.com/investing/2026/12/26/intel-stock-is-having-its-worst-quarter-since-at-least-1980/?.tsrc=rss"
+   "https://www.fool.com/investing/2026/12/27/is-it-better-to-buy-intel-stock-before-or-after-its-next-earnings-report/?.tsrc=rss"
   ],
   [
    "인텔 NASDAQ:INTC",
    "$57.07 ▼1.60% · 12/24",
    "★",
-   "Intel CEO Tan Put In $45M of His Own; It’s Worth $74M Now",
-   "인텔의 CEO 탄이 자사주 매입에 4,500만 달러를 투자했으며, 현재 해당 지분의 가치는 7,400만 달러로 상승했다.",
-   "FourWeekMBA",
-   "https://news.google.com/rss/articles/CBMigwFBVV95cUxOT1lKYkNHZVlaRG5YSzhoeHNzUVNQNmd1VFJxSXFER0t5SnUzSjBLS0RJekZnUmVUZ3JXUXE5UGZ3dENzSENPNlBmUURPN180Ylg3cGhmX3R6RHNwbWJ2R3M0ZU1jaWs2R1NpQ3ZrckJ1Zy1RWFEzSEtfVEZBOV9nWVJzRQ?oc=5"
+   "Intel Shares Face Record Quarterly Decline as Outlook Weakens",
+   "인텔의 주가가 실적 전망치 하향 조정의 여파로 사상 최대 분기 하락세를 기록하며 약세를 면치 못하고 있다.",
+   "Peradaban.id",
+   "https://news.google.com/rss/articles/CBMibEFVX3lxTE5Db2VHWDNWS3VOR3d1bW1Cby00cFE5WVlhcnNnUFVYMVJpMnlOYzhmUkRKNUtZUXY5Tm1rVnBBMTdKb3JnajJoMERMVnJzRU15OXRPcm9ISVBBb01pdy1Vd0xyWnBUOGVaOEZnTQ?oc=5"
   ],
   [
    "앤트로픽 NASDAQ:ANT",
    "$157.05 ▲2.71% · 12/24",
-   "★",
-   "Anthropic OSS Scanner Early Results",
-   "Anthropic이 오픈 소스 소프트웨어(OSS) 스캐너의 초기 결과를 발표했다.",
-   "App Developer Magazine",
-   "https://news.google.com/rss/articles/CBMieEFVX3lxTE9XZUdHX0hTYXoxSTF3SlRTMVJTSjY5dERORTV4NVhOQ1oyclo3VlE4b3ZxVkxVczNFRjJGMDJRZzJ6eXJvYXRKeWJvTmNzbXBwMWFycTV1ZEpXOG5FSFREWHY3dlBoUzd3RW1nejhDT0xCZ3lNXzY4cQ?oc=5"
-  ],
-  [
-   "앤트로픽 NASDAQ:ANT",
-   "$157.05 ▲2.71% · 12/24",
-   "★",
-   "Best of 2026: U.S. Officials Consider Three-Day Patch Rule in Wake of Anthropic’s Mythos",
-   "Anthropic의 Mythos 사건 이후 미국 당국이 3일 이내 패치 의무화 규정을 검토하고 있다.",
-   "Security Boulevard",
-   "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQQTNPY0Vmck1zOWJYOFlSODh3TURqbkY2OVlDY1hpQjNZV01KRjJxMkp0cFo4TGUxbklJclBxMjRGeFhJdDZ1LVpnWTdsOUhuZFhnWkpncmM4eVJnSkxMd1I2c0NYWnRCWkFiSmhOQzFfX3M1eUlGbERuc0VUNng2Ulc2bUVPVTJzbEVkRUxEQXpoTnMxMHdadW1BNG5wZVpHbDJJM2JCUERMN1Rhazh5SFJKZ1dkU1pxNkVrYXNZX3JYUQ?oc=5"
-  ],
-  [
-   "스페이스X NASDAQ:SPCX",
-   "$155.15 ▲0.15% · 12/24",
-   "★",
-   "Musk’s SpaceX-Tesla merger plan reportedly shelved over valuation disputes",
-   "일론 머스크의 스페이스X와 테슬라 간 합병 계획이 기업 가치 평가에 대한 이견으로 인해 사실상 보류된 것으로 알려졌다.",
-   "Crypto Briefing",
-   "https://news.google.com/rss/articles/CBMiowFBVV95cUxNaDBuWk00dHVNM29WU2h0TWRoSTFHeUZqcUNxeV9tWVpVanJTYU1CcHpjdk4tb0prcV96WkYxNlFzWWNuV2ExUWNNa2NTU1UxcUxkQUp6QXI2NVFkN3FZRkNBNzVzendrREpZTUxFcTBTelJrRURRQU12NVc5d1p1UlJVRC02Nng4LUZ5Mk15QmVMU0RyRkVCUlhia0ZKTW9GbkhN?oc=5"
-  ],
-  [
-   "스페이스X NASDAQ:SPCX",
-   "$155.15 ▲0.15% · 12/24",
-   "★",
-   "SpaceX Is Worth $2 Trillion but Isn't in the S&P 500. Here's What It Needs to Get In.",
-   "스페이스X의 기업 가치가 2조 달러에 달함에도 불구하고 현재 S&P 500 지수에 포함되지 않은 상태이다.",
-   "Yahoo Finance",
-   "https://news.google.com/rss/articles/CBMimAFBVV95cUxNcXRmU201alNmU2pXRFZLaVNoV1g1enpVUDBLTG5CaXdiaHZYbUF3LVVSc19UQlh0VV9yRU1LaXBWRi04ZGpoTm9faXpYQUN4VlJxY1lJemNabDNUeUhVU1FNeWtMdlM0V2VfNGV1VXp0eUdPZHFYbzhKdU1wZDBkWXJCQ1NhSTNGTzNBbEZQbTNfUWZUR3NROQ?oc=5"
-  ],
-  [
-   "앱러빈 NASDAQ:APP",
-   "$505.65 ▲1.84% · 12/24",
    "★★",
-   "AppLovin vs. Pinterest: What Revenue Trends Over the Past Eight Quarters Tell Investors",
-   "앱러빈(AppLovin)과 핀터레스트(Pinterest)의 최근 8분기 매출 추이를 분석한 결과, 두 기업의 성장세와 수익 구조에서 뚜렷한 차이가 확인되었다.",
+   "As Data Center Backlash Grows, OpenAI And Anthropic Are Offering Community Managers Large Salaries to Assuage Concerns",
+   "앤스로픽(Anthropic)과 오픈AI 등 주요 AI 기업들이 데이터 센터 건설에 따른 지역 사회의 반발을 무마하기 위해 고액 연봉의 지역 사회 참여 관리자를 채용하고 있다.",
    "Yahoo Finance",
-   "https://www.fool.com/coverage/charts/2026/12/26/applovin-vs-pinterest-what-revenue-trends-over-the-past-eight-quarters-tell-investors/?.tsrc=rss"
+   "https://www.ibtimes.com/anthropic-openai-data-center-community-engagement-jobs-3811311?.tsrc=rss"
+  ],
+  [
+   "앤트로픽 NASDAQ:ANT",
+   "$157.05 ▲2.71% · 12/24",
+   "★★",
+   "Barclays Sees Anthropic’s Quarterly Growth Slowing to About 14%: “We See 4Q as the Trough.” Time to Buy?",
+   "바클레이즈는 앤스로픽(ANT)의 분기별 매출 성장률이 3분기 약 47%에서 4분기 14%로 급격히 둔화할 것으로 전망했다.",
+   "Yahoo Finance",
+   "https://www.tikr.com/blog/barclays-sees-anthropics-quarterly-growth-slowing-to-about-14-we-see-4q-as-the-trough-time-to-buy?ref=yahoofinance&tlnk=yf-261227-f3mp242x&.tsrc=rss"
+  ],
+  [
+   "스페이스X NASDAQ:SPCX",
+   "$155.15 ▲0.15% · 12/24",
+   "★★",
+   "Billionaire Carl Icahn Slashed His Stake in a Company With a $20 Billion SpaceX Deal by 64%",
+   "억만장자 칼 아이칸이 이끄는 아이칸 캐피털이 3분기 중 에코스타(ECHO) 지분을 64.4% 축소했다.",
+   "Yahoo Finance",
+   "https://247wallst.com/investing/2026/12/27/billionaire-carl-icahn-slashed-his-stake-in-a-company-with-a-20-billion-spacex-deal-by-64/?.tsrc=rss"
+  ],
+  [
+   "스페이스X NASDAQ:SPCX",
+   "$155.15 ▲0.15% · 12/24",
+   "★★",
+   "2027 Market Outlook: Fed, SpaceX, Anthropic Could Take S&P 500 Down 18% (NYSEARCA:IWM)",
+   "연준의 통화 정책과 SpaceX, Anthropic 등 주요 기업의 동향이 2027년 S&P 500 지수를 최대 18% 하락시킬 수 있다는 시장 전망이 제기되었다.",
+   "Seeking Alpha",
+   "https://news.google.com/rss/articles/CBMivAFBVV95cUxQZEh4T2JySGFONk1fY0tkSDdqQkRBaG1mcV9nS2JKNWw0NFlFUk9LczB4RVJocXA1bzN2bVZodnc0WkN6WVlZOVhaQ2xjSGtmd3VIdjBjbnF0WW1YRUlxMHdPd2NDMG5GMHN3NV9ySDlJMmx0SkhTVGJTY3BnOVZGb1k2eHg0RWlLT2p3aGR6NVE3b01aZlhIVXUtNHhRTmxDN2lXRy1FRXJGelhVU19FRWd1UmNfZ0dOMFEwWA?oc=5"
   ],
   [
    "앱러빈 NASDAQ:APP",
    "$505.65 ▲1.84% · 12/24",
-   "★",
-   "AppLovin’s quarterly revenue surpassed Pinteres...",
-   "앱러빈의 분기 매출이 핀터레스트의 실적을 상회하며 시장의 주목을 받고 있다.",
-   "Pluang",
-   "https://news.google.com/rss/articles/CBMimwFBVV95cUxPSjNYLWZsdjlRZUIzNHQtV0VKbGI3VVNMNzVjWmxReHhGYUg1STZyM0FIMWF2RDV3RldYcTlPWGg5LTR5WGNnV2YyWFlfMTNTaWFYNHREUWxPMzJnN3JISXdpM1hNV2hIaVRYM3QzdUFDX2VzTlJVRDh0SEdnSjdqMkdldElsR3NnT3FzUjltRWo0Qk9KVkt1RUpBRQ?oc=5"
+   "·",
+   "Citi: E-commerce is expected to take over from mobile gaming as the primary driver of revenue growth; maintains a \"Buy\" rating on AppLovin (APP.US) with a target price of $500.",
+   "씨티(Citi)는 앱러빈(AppLovin)의 매출 성장 동력이 모바일 게임에서 전자상거래로 전환될 것으로 전망하며 투자의견 '매수'와 목표주가 500달러를 유지했다.",
+   "富途牛牛",
+   "https://news.google.com/rss/articles/CBMimwFBVV95cUxQTkpTR0x0NlpZMzdvTUt1UUx3VGNybmliVlRrc3dRaE5LNmVybjJHajVWVHdURy1UcHlQMDFfZ0dDR1czUWtZWlFaeEplVGc4a2NWLXdxa193R1FiWTNCdkFlaWpURUpwOFEteTZVOGtvNUl4bTBJSFAxOTFHSEtCSGQzWnM4Z1lGMXNYR0pVTW9teTdZUTBtaE1sRQ?oc=5"
   ]
  ],
  "note": "투자 참고용. 최종 판단은 본인 책임"
