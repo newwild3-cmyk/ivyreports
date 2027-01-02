@@ -1,0 +1,31 @@
+<!doctype html><html lang="ko"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>유행 레이더 지난 보고서</title><style>
+:root{color-scheme:light;--bg:#f3f4f7;--card:#fff;--ink:#191919;--ink2:#5d6270;--line:#e3e5ea;--s-1:#257de0;--s-2:#f47230;--s-3:#00b894;--mute:#b9bdc7;
+--c3:#dff5e2;--c2:#ffe3d3;--c1:#ffeec2;--c0:#d9e9fd;--cp:#e6e7ea;--cw:#f0f1f4;--h:37,125,224;--hero:#141a33}
+@media(prefers-color-scheme:dark){:root{color-scheme:dark;--bg:#101114;--card:#191919;--ink:#efefef;--ink2:#a3a7b0;--line:#2e3036;--s-1:#338ced;--s-2:#e76624;--s-3:#00a888;--mute:#565b66;
+--c3:#173d1e;--c2:#4d2814;--c1:#473708;--c0:#14335a;--cp:#33353a;--cw:#26282c;--h:51,140,237;--hero:#171d38}}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--bg);color:var(--ink);font:15px/1.6 system-ui,-apple-system,"Apple SD Gothic Neo","Malgun Gothic","Noto Sans KR",sans-serif;word-break:keep-all;overflow-wrap:anywhere}
+main{max-width:1400px;margin:0 auto;padding:0 16px 48px}a{color:var(--s-1)}h2{font-size:20px;margin:36px 0 4px}h2+p{margin:0 0 12px;color:var(--ink2);font-size:14px}
+.hero{background:radial-gradient(900px 300px at 85% -40%,#3d5be0 0,transparent 70%),radial-gradient(700px 300px at 0 130%,#b0448a 0,transparent 65%),var(--hero);color:#fff;padding:28px 16px 26px}
+.hero>div{max-width:1368px;margin:0 auto}.hero h1{margin:0;font-size:28px;letter-spacing:-.02em}.hero p{margin:4px 0 18px;color:#cdd3ea;font-size:14px}
+.pipe{display:grid;grid-template-columns:repeat(5,1fr);gap:8px}.pipe a{display:block;background:rgba(255,255,255,.1);border-radius:12px;padding:12px 14px;color:#fff;text-decoration:none}
+.pipe b{display:block;font-size:32px;line-height:1.1}.pipe span{font-weight:600;font-size:14px}.pipe small{display:block;color:#c3cae6;font-size:12px;line-height:1.4;margin-top:2px}
+.chg{background:var(--card);border-radius:12px;padding:12px 16px;margin-top:16px}.chg p{margin:0}.chg p+p{margin-top:4px}
+.pill{display:inline-block;border-radius:99px;padding:1px 10px;font-size:13px;font-weight:600;white-space:nowrap;color:var(--ink)}
+.s3{background:var(--c3)}.s2{background:var(--c2)}.s1{background:var(--c1)}.s0{background:var(--c0)}.sp{background:var(--cp)}.sw{background:var(--cw)}
+.scroll{overflow-x:auto;background:var(--card);border-radius:12px;-webkit-overflow-scrolling:touch}
+table{border-collapse:collapse;width:100%;font-size:14px}th{font-weight:600;color:var(--ink2);font-size:13px;text-align:left;white-space:nowrap}th,td{padding:10px;border-bottom:1px solid var(--line);vertical-align:top}
+tr:last-child td{border-bottom:0}.n{text-align:right;font-variant-numeric:tabular-nums;white-space:nowrap}
+.main td:first-child{min-width:150px;font-weight:700}.main td small{display:block;font-weight:400;font-size:12.5px;color:var(--ink2);line-height:1.45}.main th{white-space:normal;min-width:62px;vertical-align:bottom}.main td:first-child a{color:inherit}.main .w{min-width:118px}.main .j{min-width:270px}.main .x{min-width:180px}
+.heat td,.heat th{text-align:center;padding:8px 6px;min-width:66px}.heat td:first-child,.heat th:first-child{text-align:left;min-width:132px;position:sticky;left:0;background:var(--card);font-weight:600}
+.heat .c{border-radius:6px;padding:4px 2px;font-variant-numeric:tabular-nums}.heat .on{outline:2px solid var(--ink);outline-offset:-2px;font-weight:700}
+.cards{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,352px),1fr));gap:12px}.card{background:var(--card);border-radius:12px;padding:14px 16px;scroll-margin-top:12px;min-width:0}
+.card h3{margin:0;font-size:17px;display:flex;gap:8px;justify-content:space-between;align-items:flex-start}.card .d{color:var(--ink2);font-size:13px;margin:0 0 8px}
+.kv{display:flex;gap:18px;margin:4px 0 6px}.kv div{font-size:12px;color:var(--ink2)}.kv b{display:block;font-size:19px;color:var(--ink);font-variant-numeric:tabular-nums}
+.leg{display:flex;flex-wrap:wrap;gap:4px 12px;font-size:12px;color:var(--ink2)}.leg i{display:inline-block;width:14px;height:3px;border-radius:2px;margin-right:5px;vertical-align:middle}
+svg{display:block;width:100%;height:auto;overflow:visible}svg text{fill:var(--ink2);font-size:11px}.card p{margin:8px 0 0;font-size:14px}.card .nx{color:var(--ink2)}.card ul{margin:8px 0 0;padding-left:18px;font-size:13px}
+#tip{position:fixed;pointer-events:none;background:var(--ink);color:var(--bg);border-radius:8px;padding:6px 10px;font-size:12px;line-height:1.5;display:none;z-index:9;white-space:pre}
+.foot{color:var(--ink2);font-size:13px;margin-top:32px}.foot li{margin:3px 0}
+@media(max-width:640px){.pipe{grid-template-columns:repeat(2,1fr)}.pipe a:last-child{grid-column:span 2}.hero h1{font-size:24px}
+.main thead{display:none}.main,.main tbody,.main tr,.main td{display:block;width:100%;min-width:0!important}.main tr{padding:12px 14px;border-bottom:1px solid var(--line)}.main td{border:0;padding:2px 0;text-align:left!important;white-space:normal}
+.main td[data-l]:before{content:attr(data-l) " ";color:var(--ink2);font-size:12px;margin-right:4px}.main td:empty{display:none}.main td:first-child{font-size:16px}}
+</style></head><body><header class="hero"><div><h1>유행 레이더</h1><p>지난 보고서 · <a style="color:#fff" href="latest.html">최신 보고서 열기</a></p></div></header><main><div class="scroll" style="margin-top:16px"><table><tr><td><a href="2027-01-02.html">2027-01-02</a></td><td>투자 검토 1 · 확산 2 · 점화 5 · 언급 증가 1 · 정점 지남 2</td><td></td></tr></table></div><p class="foot">투자 참고용입니다. 최종 투자 판단과 책임은 본인에게 있습니다.</p></main></body></html>
